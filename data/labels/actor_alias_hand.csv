@@ -1,0 +1,21 @@
+alias,canonical,state,source
+gchq,AGENCY_GCHQ,GBR,hand
+mss,AGENCY_MSS,CHN,hand
+msssupportedhackers,AGENCY_MSS,CHN,hand
+mssjssd,AGENCY_MSS,CHN,hand
+nsa,AGENCY_NSA,USA,hand
+nsaequationgroup,Equation,USA,hand
+pla,AGENCY_PLA,CHN,hand
+uscycom,AGENCY_USCYBERCOM,USA,hand
+uscybercommand,AGENCY_USCYBERCOM,USA,hand
+cybercommand,AGENCY_USCYBERCOM,USA,hand
+gru,AGENCY_GRU,RUS,hand
+fsb,AGENCY_FSB,RUS,hand
+svr,AGENCY_SVR,RUS,hand
+isi,AGENCY_ISI,PAK,hand
+iranrevolutionaryguardcorps,AGENCY_IRGC,IRN,hand
+islamicrevolutionaryguardcorps,AGENCY_IRGC,IRN,hand
+irgc,AGENCY_IRGC,IRN,hand
+kimusky,Kimsuky,PRK,hand
+winntiumbrella,Winnti Group,CHN,hand
+yemencyberarmy,Yemen Cyber Army,,hand

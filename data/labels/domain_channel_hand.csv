@@ -1,0 +1,72 @@
+domain,channel,note
+securonix.com,V,
+tripwire.com,V,
+lookingglasscyber.com,V,
+gdata.de,V,
+prodaft.com,V,
+netresec.com,V,
+novetta.com,V,
+resources.fox-it.com,V,
+cdn.area1security.com,V,
+blog.reversinglabs.com,V,
+blog.prevailion.com,V,
+blog.cyberint.com,V,
+blog.confiant.com,V,
+cyfirma.com,V,
+cycraft.com,V,
+akamai.com,V,
+boozallen.com,V,
+401trg.com,V,
+onapsis.com,V,
+opswat.com,V,
+venafi.com,V,
+quointelligence.eu,V,
+pwc.blogs.com,V,
+baesystemsai.blogspot.ca,V,
+cybersecurity.att.com,V,
+sans.org,V,SANS analysis
+ics.sans.org,V,SANS ICS analysis
+virusbulletin.com,V,conference papers by vendor researchers
+operationblockbuster.com,V,Novetta-led industry report
+rt-solar.ru,V,
+countuponsecurity.com,X,personal blog
+cysinfo.com,X,personal blog
+blog.certfa.com,C,Certfa Lab (Iranian digital rights)
+citizenlab.org,C,
+intrusiontruth.wordpress.com,X,anonymous attribution blog; source unverifiable
+malpedia.caad.fkie.fraunhofer.de,X,reference database
+verfassungsschutz.de,G,
+canada.ca,G,
+politie.nl,G,
+polisen.se,G,
+pst.no,G,
+bmeia.gv.at,G,
+sbu.gov.ua:80,G,
+nksc.lt,G,Lithuanian National Cyber Security Centre
+bis.cz,G,Czech intelligence service
+thaicert.or.th,G,
+rewardsforjustice.net,G,US State Department program
+about.usps.com,X,victim statement
+saipem.com,X,victim statement
+wada-ama.org,X,victim statement
+aha.org,X,
+carnegieendowment.org,X,think tank commentary
+rand.org,X,think tank
+css.ethz.ch,X,think tank
+ccdcoe.org,X,research centre commentary
+cyberlaw.ccdcoe.org,X,reference
+nsarchive.gwu.edu,X,document archive
+refworld.org,X,document archive
+researchgate.net,X,
+books.google.de,X,
+translate.google.com,X,translation wrapper
+prnewswire.com,X,press release wire
+netblocks.org,X,network measurement; no attribution evidence
+en.greatfire.org,X,censorship monitor
+attack.mitre.org,X,reference
+collaborate.mitre.org,X,reference
+us-east-1-02810029-inspect.menlosecurity.com,X,link wrapper
+dd80b675424c132b90b3-e48385e382d2e5d17821a5e1d8e4c86b.ssl.cf1.rackcdn.com,X,unidentifiable file host
+d2538mqrb7brka.cloudfront.net,X,unidentifiable file host
+undocs.org,G,UN documents
+not available,X,missing URL

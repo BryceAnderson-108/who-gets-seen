@@ -1,0 +1,2567 @@
+alias,canonical,state,source
+05716nnm,NoName057(16),,MISP
+0ktapus,Scattered Spider,,MISP
+1937cn,1937CN,CHN,MISP
+1phpgroup,APT6,CHN,MISP
+313team,313 Team,IRQ,MISP
+4hcrew,Putter Panda,CHN,MISP
+8220gang,Water Sigbin,CHN,MISP
+8220mininggroup,Returned Libra,,MISP
+ababilofminab,Ababil of Minab,IRN,MISP
+actinium,Gamaredon Group,RUS,MITRE
+actor210426,MurenShark,,MISP
+actor240524,Actor240524,,MISP
+actor240820,ChainedShark,,MISP
+adeptlibra,TeamTNT,,MISP
+admin338,admin@338,CHN,MITRE
+adrastea,Adrastea,,MISP
+aeroblade,AeroBlade,,MISP
+againstthewest,BlueHornet,,MISP
+agedlibra,Rocke,,MISP
+agentserpens,Magic Hound,IRN,MISP
+aggah,Hagga,,MISP
+aggressiveinventoryzombies,Aggressive Inventory Zombies,,MISP
+agonizingserpens,Agrius,IRN,MITRE
+agrius,Agrius,IRN,MITRE
+aguilaciega,APT-C-36,,MITRE
+aiz,Aggressive Inventory Zombies,,MISP
+ajaxsecurityteam,Ajax Security Team,IRN,MITRE
+ajaxtm,Ajax Security Team,IRN,MITRE
+akira,Akira,,MITRE
+alibaba,Cleaver,IRN,MISP
+allanite,Dragonfly,RUS,MISP
+alloytaurus,GALLIUM,CHN,MISP
+alphaspider,Velvet Tempest,,MISP
+alphvransomwaregroup,Velvet Tempest,,MISP
+altahreateam,Altahrea Team,IRQ,MISP
+altdos,ALTDOS,,MISP
+alteredspider,TeamPCP,,MISP
+altoufanteam,Altoufan Team,,MISP
+aluminum,APT14,CHN,MISP
+aluminumsaratoga,Molerats,PSE,MISP
+amaranthdragon,Amaranth-Dragon,CHN,MISP
+ambiorx,PIZZO SPIDER,USA,MISP
+americium,Agrius,IRN,MITRE
+amethystrain,Volatile Cedar,LBN,MISP
+amoeba,APT41,CHN,MISP
+anchorpanda,APT14,CHN,MISP
+andariel,Andariel,PRK,MITRE
+andromedaspider,ANDROMEDA SPIDER,,MISP
+angerbear,TeamSpy Crew,RUS,MISP
+angrylikho,Angry Likho,RUS,MISP
+animalfarm,SNOWGLOBE,FRA,MISP
+anonymous64,Anonymous64,TWN,MISP
+anonymousksa,Anonymous KSA,,MISP
+anonymoussudan,Anonymous Sudan,,MISP
+anthropoidspider,ANTHROPOID SPIDER,,MISP
+antlion,Antlion,CHN,MISP
+anunak,Carbanak,,MITRE
+aoqindragon,Aoqin Dragon,CHN,MITRE
+apothecaryspider,Storm-1113,,MISP
+applejeus,AppleJeus,PRK,MITRE
+appleworm,Lazarus Group,PRK,MISP
+appmilad,AppMilad,IRN,MISP
+apt1,APT1,CHN,MITRE
+apt10,menuPass,CHN,MITRE
+apt12,APT12,CHN,MITRE
+apt14,APT14,CHN,MISP
+apt15,Ke3chang,CHN,MITRE
+apt16,APT16,CHN,MITRE
+apt17,APT17,CHN,MITRE
+apt18,APT18,CHN,MITRE
+apt19,APT19,CHN,MITRE
+apt2,Putter Panda,CHN,MITRE
+apt20,APT20,CHN,MISP
+apt21,APT21,CHN,MISP
+apt22,Suckfly,CHN,MISP
+apt23,Tropic Trooper,CHN,MISP
+apt24,APT24,CHN,MISP
+apt26,APT26,CHN,MISP
+apt27,Threat Group-3390,CHN,MITRE
+apt28,APT28,RUS,MITRE
+apt29,APT29,RUS,MITRE
+apt3,APT3,CHN,MITRE
+apt30,APT30,CHN,MITRE
+apt31,ZIRCONIUM,CHN,MITRE
+apt3102,APT.3102,CHN,MISP
+apt32,APT32,VNM,MITRE
+apt33,APT33,IRN,MITRE
+apt34,OilRig,IRN,MITRE
+apt35,Magic Hound,IRN,MITRE
+apt36,Transparent Tribe,PAK,MITRE
+apt37,APT37,PRK,MITRE
+apt38,APT38,,MITRE
+apt39,APT39,IRN,MITRE
+apt4,APT18,CHN,MISP
+apt40,Leviathan,CHN,MITRE
+apt41,APT41,CHN,MITRE
+apt42,APT42,IRN,MITRE
+apt43,Kimsuky,PRK,MITRE
+apt44,Sandworm Team,RUS,MITRE
+apt45,APT45,PRK,MISP
+apt49,BlueHornet,,MISP
+apt5,APT5,CHN,MITRE
+apt6,APT6,CHN,MISP
+apt73,APT73,,MISP
+apt9,APT9,CHN,MISP
+aptc00,APT32,VNM,MITRE
+aptc06,Darkhotel,KOR,MISP
+aptc08,BITTER,IND,MISP
+aptc09,Patchwork,IND,MISP
+aptc12,APT-C-12,,MISP
+aptc17,Sidewinder,IND,MISP
+aptc20,APT28,RUS,MISP
+aptc23,APT-C-23,PSE,MITRE
+aptc26,Lazarus Group,PRK,MISP
+aptc27,APT-C-27,SYR,MISP
+aptc28,APT37,PRK,MISP
+aptc34,APT-C-34,,MISP
+aptc35,Patchwork,IND,MISP
+aptc36,APT-C-36,,MITRE
+aptc38qianxin,COBALT JUNO,,MISP
+aptc39,Longhorn,USA,MISP
+aptc41,PROMETHIUM,TUR,MISP
+aptc43,Machete,,MITRE
+aptc50,Domestic Kitten,IRN,MISP
+aptc60,APT-C-60,,MISP
+aptiran,APTIran,IRN,MISP
+aptq12,APT-C-60,,MISP
+aptq20,GreenSpot,TWN,MISP
+aptq27,DragonBreath,,MISP
+aptq58,Caracal Kitten,,MISP
+aptq95,NightEagle,USA,MISP
+aptq98,APT-C-36,,MITRE
+aquablizzard,Gamaredon Group,RUS,MITRE
+aquaticpanda,Aquatic Panda,,MITRE
+arcanedoor,ArcaneDoor,,MISP
+arcanewerewolf,Mythic Likho,,MISP
+aridviper,APT-C-23,PSE,MITRE
+armageddon,Gamaredon Group,RUS,MITRE
+armoredlikho,Armored Likho,,MISP
+armorycastle,UTA0178,CHN,MISP
+ashenlepus,WIRTE,PSE,MITRE
+aslanneferlertim,Aslan Neferler Tim,TUR,MISP
+asnark,Asnarök,,MISP
+atesh,Atesh,UKR,MISP
+atk1,Lotus Blossom,CHN,MISP
+atk103,TA505,RUS,MISP
+atk11,Patchwork,IND,MISP
+atk113,FIN8,,MISP
+atk116,Inception,RUS,MISP
+atk117,Lazarus Group,PRK,MISP
+atk13,Turla,RUS,MISP
+atk17,APT32,VNM,MISP
+atk233,HAFNIUM,CHN,MISP
+atk236,TA551,,MISP
+atk29,Leviathan,CHN,MISP
+atk3,Lazarus Group,PRK,MISP
+atk32,FIN7,RUS,MISP
+atk33,PLATINUM,,MISP
+atk35,APT33,IRN,MISP
+atk4,APT37,PRK,MISP
+atk40,OilRig,IRN,MISP
+atk41,menuPass,CHN,MISP
+atk5,APT28,RUS,MISP
+atk51,MuddyWater,IRN,MISP
+atk52,Darkhotel,KOR,MISP
+atk6,Dragonfly,RUS,MISP
+atk7,APT29,RUS,MISP
+atk78,Lotus Blossom,CHN,MISP
+atk8,SNOWGLOBE,FRA,MISP
+atk80,APT-C-27,SYR,MISP
+atk88,FIN6,,MISP
+atk91,TEMP.Veles,,MISP
+atk92,Gorgon Group,,MISP
+atlascross,AtlasCross,,MISP
+attor,Attor,,MISP
+aurorapanda,APT17,CHN,MISP
+avivore,Avivore,CHN,MISP
+awakenlikho,Awaken Likho,,MISP
+axiom,Axiom,,MITRE
+ayyldztim,Ayyıldız Tim,TUR,MISP
+azzasec,AzzaSec,ITA,MISP
+backdip,BackdoorDiplomacy,,MISP
+backdoordiplomacy,BackdoorDiplomacy,,MITRE
+badbullz,VENOM SPIDER,,MISP
+badbullzvenom,VENOM SPIDER,,MISP
+badmagic,RedStinger,,MISP
+badrory,BadRory,,MISP
+bahamut,Windshift,,MITRE
+balikbayanfoxes,TA2722,,MISP
+bamboospider,BAMBOO SPIDER,,MISP
+banishedkitten,VOID MANTICORE,IRN,MITRE
+barium,APT41,CHN,MITRE
+basaltcastle,APT5,CHN,MISP
+basin,Mustang Panda,CHN,MISP
+basincastle,Mustang Panda,CHN,MISP
+batshadow,BatShadow,VNM,MISP
+bazacall,BazarCall,,MISP
+bazarcall,BazarCall,,MISP
+bazzarcall,BazarCall,,MISP
+beagleboyz,APT38,,MITRE
+beardedbarbie,APT-C-23,PSE,MISP
+bearlyfy,Bearlyfy,UKR,MISP
+beebus,APT12,CHN,MISP
+beijinggroup,Elderwood,CHN,MITRE
+belialdemon,BelialDemon,,MISP
+belsengroup,Belsen Group,,MISP
+belugasturgeon,Turla,RUS,MITRE
+berserkbear,Dragonfly,RUS,MITRE
+bibigun,BiBiGun,PSE,MISP
+bigbangapt,APT-C-23,PSE,MITRE
+bignosa,Bignosa,KEN,MISP
+bigpanda,BIG PANDA,CHN,MISP
+bilbug,Lotus Blossom,CHN,MITRE
+billbug,Lotus Blossom,CHN,MISP
+bismuth,APT32,VNM,MITRE
+bitter,BITTER,IND,MITRE
+bitwisespider,BITWISE SPIDER,,MISP
+blackartemis,Lazarus Group,PRK,MISP
+blackatom,Blackatom,PSE,MISP
+blackbanshee,Kimsuky,PRK,MITRE
+blackbyte,BlackByte,,MITRE
+blackcube,Blue Tsunami,ISR,MISP
+blackenergygroup,Sandworm Team,RUS,MITRE
+blackfly,Winnti Group,,MITRE
+blackgear,Blackgear,CHN,MISP
+blackjack,BlackJack,UKR,MISP
+blacklock,BlackLock,,MISP
+blacklocks,BlackLock,,MISP
+blackmaskers,BlackMaskers,,MISP
+blackmaskersteam,BlackMaskers,,MISP
+blackmeta,Blackmeta,PSE,MISP
+blackoasis,BlackOasis,,MITRE
+blackshadow,Agrius,IRN,MITRE
+blackstem,Molerats,PSE,MISP
+blacktail,Blacktail,,MISP
+blacktech,BlackTech,CHN,MITRE
+blacktechnology,XinXin,CHN,MISP
+blackvine,Deep Panda,,MITRE
+blackwood,Blackwood,CHN,MISP
+bladedfeline,BladedFeline,IRN,MISP
+bladehawk,BladeHawk,,MISP
+bleakion,APT33,IRN,MISP
+bleedingbear,Ember Bear,RUS,MITRE
+blindeagle,APT-C-36,,MITRE
+blinglibra,ShinyHunters,,MITRE
+bluealpha,Gamaredon Group,RUS,MISP
+blueathena,APT28,RUS,MISP
+bluebottle,BlueBottle,,MISP
+bluebravo,APT29,RUS,MISP
+bluecallisto,Star Blizzard,RUS,MISP
+bluecharlie,Star Blizzard,RUS,MISP
+bluedelta,APT28,RUS,MISP
+blueechidna,Sandworm Team,RUS,MISP
+bluehornet,BlueHornet,,MISP
+bluekitsune,APT29,RUS,MITRE
+bluekraken,Dragonfly,RUS,MISP
+bluemockingbird,Blue Mockingbird,,MITRE
+bluemushroom,APT-C-12,,MISP
+bluenoroff,APT38,,MITRE
+blueodin,Inception,RUS,MISP
+blueotso,Gamaredon Group,RUS,MISP
+bluepython,Turla,RUS,MISP
+bluetermite,Blue Termite,CHN,MISP
+bluetraveller,TaskMasters,CHN,MISP
+bluetsunami,Blue Tsunami,ISR,MISP
+boggyserpens,MuddyWater,IRN,MISP
+bohrium,CURIUM,IRN,MISP
+bondnet,Bondnet,,MISP
+boobaproject,Booba Project,,MISP
+boolka,Boolka,,MISP
+boron,APT3,CHN,MISP
+bosonspider,BOSON SPIDER,,MISP
+bossspider,BOSS SPIDER,,MISP
+boulderbear,Boulder Bear,RUS,MISP
+bouncinggolf,Domestic Kitten,IRN,MISP
+bountyglad,Earth Lusca,CHN,MISP
+boyusec,APT3,CHN,MISP
+brasstyphoon,APT41,CHN,MITRE
+brazenbamboo,BrazenBamboo,CHN,MISP
+breachlaboratory,BreachLaboratory,,MISP
+breezecomet,BREEZE COMET,,MISP
+brocadetyphoon,APT3,CHN,MISP
+bromine,Dragonfly,RUS,MITRE
+bronzeatlas,APT41,CHN,MISP
+bronzebutler,BRONZE BUTLER,CHN,MITRE
+bronzedavenport,Ke3chang,CHN,MISP
+bronzedudley,TA428,CHN,MISP
+bronzeedgewood,BRONZE EDGEWOOD,CHN,MISP
+bronzeedison,APT18,CHN,MISP
+bronzeelgin,Lotus Blossom,CHN,MISP
+bronzeexport,APT41,CHN,MISP
+bronzeexpress,APT26,CHN,MISP
+bronzefirestone,APT19,CHN,MISP
+bronzefleetwood,APT5,CHN,MITRE
+bronzegeneva,Naikon,CHN,MISP
+bronzeglobe,APT12,CHN,MISP
+bronzehighland,Daggerfly,CHN,MITRE
+bronzehobart,Tropic Trooper,CHN,MISP
+bronzehuntley,Tonto Team,CHN,MITRE
+bronzeidlewood,Ke3chang,CHN,MISP
+bronzekeystone,APT17,CHN,MISP
+bronzemayfair,APT3,CHN,MISP
+bronzemedley,Calypso,CHN,MISP
+bronzemohawk,Leviathan,CHN,MITRE
+bronzeolive,Suckfly,CHN,MISP
+bronzeoverbrook,DragonOK,CHN,MISP
+bronzepalace,Ke3chang,CHN,MISP
+bronzepresident,Mustang Panda,CHN,MITRE
+bronzeriverside,menuPass,CHN,MITRE
+bronzesilhouette,Volt Typhoon,CHN,MITRE
+bronzespiral,BRONZE SPIRAL,CHN,MISP
+bronzespring,BRONZE SPRING,CHN,MISP
+bronzestarlight,Cinnamon Tempest,CHN,MITRE
+bronzesterling,Naikon,CHN,MISP
+bronzeunion,Threat Group-3390,CHN,MITRE
+bronzeuniversity,Earth Lusca,CHN,MISP
+bronzevapor,BRONZE VAPOR,CHN,MISP
+bronzevinewood,ZIRCONIUM,CHN,MISP
+bronzewalker,Mofang,CHN,MISP
+bronzewoodland,Roaming Tiger,,MISP
+brownfox,APT1,CHN,MISP
+buckeye,APT3,CHN,MITRE
+budminer,Budminer,CHN,MISP
+budminercyberespionagegroup,Budminer,CHN,MISP
+budworm,Threat Group-3390,CHN,MISP
+buhtrap,BuhTrap,RUS,MISP
+bureau121,Lazarus Group,PRK,MISP
+burgundysandstorm,APT39,IRN,MISP
+butterfly,WildNeutron,,MISP
+bytetobreach,ByteToBreach,,MISP
+byzantinecandor,APT1,CHN,MISP
+c0d0so0,APT19,CHN,MITRE
+cactuspete,Tonto Team,CHN,MITRE
+cadelle,Cadelle,IRN,MISP
+cadetblizzard,Ember Bear,RUS,MITRE
+calanque,APT42,IRN,MISP
+calanqueion,APT42,IRN,MISP
+calcium,FIN7,RUS,MISP
+calcteam,APT12,CHN,MISP
+calientebandits,Caliente Bandits,,MISP
+callisto,Star Blizzard,RUS,MISP
+callistogroup,Star Blizzard,RUS,MITRE
+calypso,Calypso,CHN,MISP
+camarodragon,Mustang Panda,CHN,MITRE
+camerashy,Naikon,CHN,MISP
+camofei,Chamelgang,,MISP
+camouflagetempest,FIN6,,MITRE
+canarytyphoon,BlackTech,CHN,MISP
+candiru,Caramel Tsunami,,MISP
+canisterworm,TeamPCP,,MISP
+canvascyclone,APT32,VNM,MITRE
+caracalkitten,Caracal Kitten,,MISP
+carameltsunami,Caramel Tsunami,,MISP
+carbanak,Carbanak,,MITRE
+carbonspider,FIN7,RUS,MITRE
+carderbee,Carderbee,,MISP
+cardinal,Storm-1811,,MISP
+cardinallizard,CardinalLizard,CHN,MISP
+careto,Careto,ESP,MISP
+carminetsunami,Carmine Tsunami,ISR,MISP
+cashrewindo,CashRewindo,,MISP
+castle,Dragonfly,RUS,MISP
+cavalrywerewolf,YoroTrooper,KAZ,MISP
+caverncastle,BlackTech,CHN,MISP
+cavernmanticore,Cavern Manticore,IRN,MISP
+cca,Cyber Caliphate Army,,MISP
+ceranakeeper,CeranaKeeper,CHN,MISP
+cerium,Ruby Sleet,PRK,MISP
+chafer,APT39,IRN,MITRE
+chainedshark,ChainedShark,,MISP
+chamelgang,Chamelgang,,MISP
+changqixinyun,XinXin,CHN,MISP
+charcoaltyphoon,Earth Lusca,CHN,MITRE
+charmingcypress,Magic Hound,IRN,MISP
+charmingkitten,Magic Hound,IRN,MITRE
+chattyspider,Storm-0252,,MISP
+chaya004,Chaya_004,CHN,MISP
+checkeredtyphoon,APT19,CHN,MISP
+chernovite,Chernovite,RUS,MISP
+chimborazo,TA505,RUS,MITRE
+chimera,Chimera,,MITRE
+chinastrats,Patchwork,IND,MITRE
+chromium,Earth Lusca,CHN,MITRE
+chronokitten,HEXANE,IRN,MISP
+chronusgroup,Chronus Group,,MISP
+chrysene,OilRig,IRN,MISP
+ciberinteligenciasv,CiberInteligenciaSV,,MISP
+cicada,menuPass,CHN,MITRE
+cikleak,CikLeak,,MISP
+cinderion,APT39,IRN,MISP
+cinnamontempest,Cinnamon Tempest,CHN,MITRE
+circletyphoon,Threat Group-3390,CHN,MISP
+circuitpanda,BlackTech,CHN,MISP
+circusspider,CIRCUS SPIDER,RUS,MISP
+citrinesleet,AppleJeus,PRK,MITRE
+clcri0025,LightBasin,,MISP
+clcri1032,Jingle Thief,,MISP
+cleanursa,Inception,RUS,MISP
+cleaver,Cleaver,IRN,MITRE
+cleverkitten,Clever Kitten,IRN,MISP
+cloakedursa,APT29,RUS,MISP
+clockworkspider,CLOCKWORK SPIDER,,MISP
+cloudatlas,Inception,RUS,MITRE
+cloudcomputating,BackdoorDiplomacy,,MISP
+cloudhopper,menuPass,CHN,MISP
+cloudsorcerer,CloudSorcerer,,MISP
+cloudyomega,Blue Termite,CHN,MISP
+clsta0043,CL-STA-0043,CHN,MISP
+clsta0048,CL-STA-0048,CHN,MISP
+clsta0049,REF7707,CHN,MISP
+clsta0954,UNC5820,,MISP
+clsta1009,CL-STA-1009,,MISP
+clsta1020,CL-STA-1020,,MISP
+clsta1062,UAT-7237,CHN,MISP
+clsta1087,CL-STA-1087,CHN,MISP
+clumsytoad,Mustang Panda,CHN,MITRE
+clunk1068,CL-UNK-1068,CHN,MISP
+cmajor,Transparent Tribe,PAK,MISP
+cobalt,Cobalt Group,,MISP
+cobaltdickens,Silent Librarian,IRN,MITRE
+cobaltedgewater,DNSpionage,,MISP
+cobaltgang,Cobalt Group,,MITRE
+cobaltgoblin,ANTHROPOID SPIDER,,MISP
+cobaltgroup,Cobalt Group,,MITRE
+cobaltgypsy,OilRig,IRN,MITRE
+cobalthickman,APT39,IRN,MISP
+cobaltillusion,Magic Hound,IRN,MITRE
+cobaltjuno,COBALT JUNO,,MISP
+cobaltkatana,COBALT KATANA,,MISP
+cobaltkitty,APT32,VNM,MISP
+cobaltlyceum,HEXANE,IRN,MISP
+cobaltmirage,Magic Hound,IRN,MISP
+cobaltmystique,VOID MANTICORE,IRN,MITRE
+cobaltsmokey,NIMBUS MANTICORE,IRN,MITRE
+cobaltspider,Cobalt Group,,MITRE
+cobalttrinity,APT33,IRN,MISP
+cobaltulster,MuddyWater,IRN,MISP
+codefinger,Codefinger,,MISP
+codoso,APT19,CHN,MITRE
+codosoteam,APT19,CHN,MITRE
+coinbasecartel,Coinbase Cartel,,MISP
+coldrelic,Star Blizzard,RUS,MISP
+coldriver,Star Blizzard,RUS,MITRE
+colourfulpanda,TA428,CHN,MISP
+comicform,ComicForm,,MISP
+commentcrew,APT1,CHN,MITRE
+commentgroup,APT1,CHN,MITRE
+commentpanda,APT1,CHN,MITRE
+commonraven,Common Raven,,MISP
+comnie,Blackgear,CHN,MISP
+comradesaiga,YoroTrooper,KAZ,MISP
+conferencecastle,Conference Crew,CHN,MISP
+conferencecrew,Conference Crew,CHN,MISP
+confucious,Confucious,IND,MISP
+confucius,Confucius,,MITRE
+confuciusapt,Confucius,,MITRE
+conimes,GOBLIN PANDA,CHN,MISP
+conquerorselectronicarmy,Conquerors Electronic Army,,MISP
+contagiousinterview,Contagious Interview,PRK,MITRE
+controlx,Earth Lusca,CHN,MITRE
+copernicium,APT38,,MITRE
+copper,Tonto Team,CHN,MISP
+copperfieldstone,Transparent Tribe,PAK,MITRE
+copycop,Storm-1516,RUS,MISP
+copykittens,CopyKittens,IRN,MITRE
+copypaste,Copy-Paste,,MISP
+coralraider,CoralRaider,VNM,MISP
+coreid,FIN7,RUS,MISP
+corewerewolf,Awaken Likho,,MISP
+corporacaoxrat,TeamXRat,,MISP
+corporationxrat,TeamXRat,,MISP
+corsairjackal,Corsair Jackal,TUN,MISP
+cosmicbeetle,CosmicBeetle,,MISP
+cosmiclynx,Cosmic Lynx,,MISP
+cosmicwolf,Sea Turtle,TUR,MITRE
+costaricto,CostaRicto,,MISP
+cottonsandstorm,Cotton Sandstorm,IRN,MISP
+coughingdown,CoughingDown,,MISP
+covellite,Lazarus Group,PRK,MISP
+covertgrove,Nitro,CHN,MISP
+covertnetwork1658,Storm-0940,CHN,MISP
+cozybear,APT29,RUS,MITRE
+cozyduke,APT29,RUS,MITRE
+craftyfalcon,CRAFTY FALCON,,MISP
+crambus,OilRig,IRN,MITRE
+crawlingtaurus,APT20,CHN,MISP
+crescentandstar,Ayyıldız Tim,TUR,MISP
+crimsoncollective,Crimson Collective,,MISP
+crimsoniron,APT12,CHN,MISP
+crimsonsandstorm,CURIUM,IRN,MITRE
+crouchingyeti,Dragonfly,RUS,MITRE
+crpxo,CRPxO,,MISP
+cryptochameleon,CryptoChameleon,,MISP
+cryptocore,UNC1069,PRK,MISP
+cryptofeel,k0t,,MISP
+crystalray,CRYSTALRAY,,MISP
+cuboidsandstorm,CURIUM,IRN,MISP
+curiousgorge,Curious Gorge,CHN,MISP
+curium,CURIUM,IRN,MITRE
+curlycomrades,Curly COMrades,RUS,MISP
+curlyspider,Storm-1811,,MISP
+cuttingkitten,Cutting Kitten,IRN,MISP
+cuttingswordofjustice,Shamoon Group,IRN,MISP
+cvnx,menuPass,CHN,MITRE
+cyberalliance,Cyber Alliance,UKR,MISP
+cyberanarchysquad,Cyber.Anarchy.Squad,UKR,MISP
+cyberarmyofrussiareborn,Cyber Army of Russia Reborn,,MISP
+cyberav3ngers,Cyber Av3ngers,IRN,MISP
+cyberberkut,Cyber Berkut,RUS,MISP
+cybercaliphate,Cyber Caliphate Army,,MISP
+cybercaliphatearmy,Cyber Caliphate Army,,MISP
+cybercartel,CyberCartel,,MISP
+cyberfightersofizzaddinalqassam,Cyber fighters of Izz Ad-Din Al Qassam,IRN,MISP
+cyberislamicresistance,Cyber Islamic Resistance,IRN,MISP
+cyberniggers,CyberNiggers,,MISP
+cyberpartisans,Cyber Partisans,BLR,MISP
+cyberroot,Wisteria Tsunami,,MISP
+cyberserp,Cyber Serp,RUS,MISP
+cybertoufan,Cyber Toufan,IRN,MISP
+cyberxero,CyberXero,RUS,MISP
+cyborgspider,GOLD BURLAP,,MISP
+cycldek,GOBLIN PANDA,CHN,MISP
+daggerfly,Daggerfly,CHN,MITRE
+daggerpanda,DAGGER PANDA,CHN,MISP
+daixinteam,Daixin Team,,MISP
+dalbit,Dalbit,CHN,MISP
+dancingsalome,Dancing Salome,,MISP
+dangeroussavanna,DangerousSavanna,,MISP
+danti,Danti,,MISP
+daonlyspark,DaOnlySpark,,MISP
+darkbasin,Dark Basin,,MISP
+darkblinders,DarkBlinders,IRN,MISP
+darkcaracal,Dark Caracal,LBN,MITRE
+darkcartographer,DARK CARTOGRAPHER,,MISP
+darkcasino,DarkCasino,,MISP
+darkcastle,UNC2814,CHN,MISP
+darkengine,Infrastructure Destruction Squad,RUS,MISP
+darkgaboon,DarkGaboon,,MISP
+darkhalo,APT29,RUS,MITRE
+darkhotel,Darkhotel,KOR,MITRE
+darkhydrus,DarkHydrus,,MITRE
+darklunnen,DarkLunnen,,MISP
+darkpink,DarkPink,,MISP
+darkraas,DarkRaaS,,MISP
+darkscorpius,GOLD REBELLION,,MISP
+darkseoul,Lazarus Group,PRK,MISP
+darkshadow,Storm-0062,CHN,MISP
+darkspectre,DarkSpectre,,MISP
+darkuniverse,ItaDuke,,MISP
+darkvishnya,DarkVishnya,,MITRE
+datasuckers,DataSuckers,,MISP
+dazedtoad,Volt Typhoon,CHN,MITRE
+dd4bc,PIZZO SPIDER,USA,MISP
+deadcatx3,TeamPCP,,MITRE
+deadeyejackal,Deadeye Jackal,SYR,MISP
+deathstalker,Evilnum,,MISP
+deceptivedevelopment,Contagious Interview,PRK,MITRE
+deepclif,Houndstooth Typhoon,CHN,MISP
+deepcliff,RedAlpha,,MISP
+deeppanda,Deep Panda,,MITRE
+defrayx,DefrayX,,MISP
+defttorero,Volatile Cedar,LBN,MISP
+denimtsunami,Denim Tsunami,AUT,MISP
+deputydog,APT17,CHN,MITRE
+desertfalcon,APT-C-23,PSE,MITRE
+desertfalcons,APT-C-23,PSE,MISP
+desktopgroup,Common Raven,,MISP
+desordengroup,Desorden Group,,MISP
+dev0022,Agrius,IRN,MISP
+dev0139,Lazarus Group,PRK,MISP
+dev0147,DEV-0147,CHN,MISP
+dev0157,Gamaredon Group,RUS,MITRE
+dev0193,Wizard Spider,RUS,MITRE
+dev0196,Carmine Tsunami,ISR,MISP
+dev0206,Mustard Tempest,,MITRE
+dev0215,Pearl Sleet,PRK,MISP
+dev0216,TA2101,RUS,MISP
+dev0228,CURIUM,IRN,MISP
+dev0234,Lilac Typhoon,CHN,MISP
+dev0237,Wizard Spider,RUS,MITRE
+dev0243,Indrik Spider,RUS,MITRE
+dev0249,Storm-0249,,MISP
+dev0257,Ghostwriter,BLR,MISP
+dev0270,DEV-0270,IRN,MISP
+dev0322,Threat Group-3390,CHN,MISP
+dev0324,Storm-0324,,MISP
+dev0343,Gray Sandstorm,IRN,MISP
+dev0381,Storm-0381,RUS,MISP
+dev0391,Volt Typhoon,CHN,MITRE
+dev0401,Cinnamon Tempest,CHN,MITRE
+dev0413,EXOTIC LILY,,MISP
+dev0450,TA570,RUS,MISP
+dev0500,Moses Staff,IRN,MITRE
+dev0504,Velvet Tempest,,MISP
+dev0530,Storm-0530,PRK,MISP
+dev0537,LAPSUS$,,MITRE
+dev0569,DEV-0569,,MISP
+dev0586,Ember Bear,RUS,MITRE
+dev0587,Saint Bear,RUS,MISP
+dev0605,Wisteria Tsunami,,MISP
+dev0665,Sunglow Blizzard,RUS,MISP
+dev0796,Phlox Tempest,,MISP
+dev0829,Storm-0829,,MISP
+dev0832,Vanilla Tempest,RUS,MISP
+dev0867,Storm-0867,EGY,MISP
+dev0928,DEV-0928,,MISP
+dev0950,DEV-0950,,MISP
+dev0971,Scattered Spider,,MISP
+dev1028,DEV-1028,,MISP
+dev1044,Storm-1044,,MISP
+dev1084,Storm-1084,IRN,MISP
+dev1101,Storm-1101,,MISP
+dev1167,Storm-1167,IDN,MISP
+dev1222,Lazarus Group,PRK,MISP
+dev1295,Storm-1295,,MISP
+devpopper,Contagious Interview,PRK,MITRE
+dextorousspider,DEXTOROUS SPIDER,,MISP
+diamondsleet,Lazarus Group,PRK,MITRE
+diceyf,DiceyF,CHN,MISP
+dienet,DieNet,,MISP
+dizzypanda,DIZZY PANDA,,MISP
+dnscalc,APT12,CHN,MITRE
+dnspionage,DNSpionage,,MISP
+dogfish,APT17,CHN,MISP
+domestickitten,Domestic Kitten,IRN,MISP
+donotteam,Patchwork,IND,MISP
+doppelspider,DOPPEL SPIDER,,MISP
+doubledragon,APT41,CHN,MISP
+dragnetpanda,Houndstooth Typhoon,CHN,MISP
+dragonbreath,DragonBreath,,MISP
+dragonbridge,Dragonbridge,CHN,MISP
+dragonfish,Lotus Blossom,CHN,MITRE
+dragonfly,Dragonfly,RUS,MITRE
+dragonforce,DragonForce,MYS,MISP
+dragonok,DragonOK,CHN,MITRE
+dragonrank,DragonRank,,MISP
+dragonspark,DragonSpark,CHN,MISP
+driftingcloud,DriftingCloud,CHN,MISP
+drivesurge,DriveSurge,,MISP
+droppingelephant,Patchwork,IND,MITRE
+dsirf,Denim Tsunami,AUT,MISP
+dubnium,Darkhotel,KOR,MITRE
+dudear,TA505,RUS,MISP
+dune,VOID MANTICORE,IRN,MISP
+dungeonspider,DUNGEON SPIDER,,MISP
+duqugroup,Unit 8200,ISR,MISP
+dustsquad,Nomadic Octopus,RUS,MITRE
+duststorm,Dust Storm,,MISP
+dustycave,CURIUM,IRN,MISP
+dymalloy,Dragonfly,RUS,MITRE
+dynamitepanda,APT18,CHN,MITRE
+dyncalc,APT12,CHN,MITRE
+eaglewerewolf,Armored Likho,,MISP
+earthakhlut,Tonto Team,CHN,MITRE
+earthalux,Earth Alux,CHN,MISP
+earthammit,TIDRONE,CHN,MISP
+earthaughisky,Taidoor,,MISP
+earthbaku,APT41,CHN,MISP
+earthbaxia,Earth Baxia,CHN,MISP
+earthberberoka,Earth Berberoka,CHN,MISP
+earthbluecrow,Red Menshen,CHN,MISP
+earthcentaur,Tropic Trooper,CHN,MISP
+earthempusa,POISON CARP,,MISP
+earthestries,Earth Estries,,MISP
+earthfreybug,Earth Freybug,CHN,MISP
+earthhundun,BlackTech,CHN,MISP
+earthkapre,RedCurl,,MISP
+earthkarkaddan,Transparent Tribe,PAK,MISP
+earthkasha,MirrorFace,CHN,MITRE
+earthkitsune,Earth Kitsune,,MISP
+earthkrahang,Earth Krahang,CHN,MISP
+earthkumiho,Kimsuky,PRK,MITRE
+earthkurma,Earth Kurma,,MISP
+earthlamia,Earth Lamia,CHN,MISP
+earthlongzhi,Earth Longzhi,,MISP
+earthlusca,Earth Lusca,CHN,MITRE
+earthnaga,Earth Naga,CHN,MISP
+earthpreta,Mustang Panda,CHN,MITRE
+earthsimnavaz,OilRig,IRN,MITRE
+earthsirrush,Earth Sirrush,RUS,MISP
+earthsmilodon,Threat Group-3390,CHN,MITRE
+earthvetala,MuddyWater,IRN,MITRE
+earthwendigo,Earth Wendigo,CHN,MISP
+earthyako,Earth Yako,,MISP
+ec2grouper,EC2 Grouper,,MISP
+edalateali,Edalat-e Ali,IRN,MISP
+educatedmanticore,Educated Manticore,IRN,MISP
+elbrus,FIN7,RUS,MITRE
+elderwood,Elderwood,CHN,MITRE
+elderwoodgang,Elderwood,CHN,MITRE
+eldorado,BlackLock,,MISP
+electricpanda,ELECTRIC PANDA,CHN,MISP
+electrum,Sandworm Team,RUS,MITRE
+elephantbeetle,FIN13,RUS,MITRE
+elfin,APT33,IRN,MITRE
+elmachete,Machete,,MITRE
+eloquentpanda,ELOQUENT PANDA,CHN,MISP
+elusivecomet,ELUSIVE COMET,PRK,MISP
+emberbear,Ember Bear,RUS,MITRE
+emdivi,Blue Termite,CHN,MISP
+emennetpasargad,Cotton Sandstorm,IRN,MISP
+emeraldsleet,Kimsuky,PRK,MITRE
+emissarypanda,Threat Group-3390,CHN,MITRE
+emperordragonfly,Cinnamon Tempest,CHN,MITRE
+empiremonkey,ANTHROPOID SPIDER,,MISP
+encrypthub,Larva-208,,MISP
+enelink,Earth Yako,,MISP
+energeticbear,Dragonfly,RUS,MITRE
+eqgrp,Equation Group,USA,MISP
+equation,Equation,,MITRE
+equationgroup,Equation Group,USA,MISP
+eraleig,APT73,,MISP
+etherealpanda,Flax Typhoon,CHN,MISP
+europium,OilRig,IRN,MITRE
+evasivepanda,Daggerfly,CHN,MITRE
+evasiveserpens,OilRig,IRN,MITRE
+evilbyte,Evilbyte,,MISP
+evilcorp,Indrik Spider,RUS,MITRE
+evileye,POISON CARP,,MISP
+evilnum,Evilnum,,MITRE
+evilpost,EvilPost,,MISP
+eviltraffic,EvilTraffic,,MISP
+evilweb,EvilWeb,RUS,MISP
+excobalt,ExCobalt,,MISP
+exfilsquad,ExfilSquad,,MISP
+exilware,Exilware,BRA,MISP
+exoticlily,EXOTIC LILY,,MITRE
+extremejackal,Molerats,PSE,MISP
+fail0verflow,Fail0verflow,,MISP
+fallagateam,Rebel Jackal,TUN,MISP
+falloutteam,Darkhotel,KOR,MISP
+famouschollima,Contagious Interview,PRK,MISP
+famoussparrow,Salt Typhoon,CHN,MISP
+fancybear,APT28,RUS,MITRE
+fastcash,FASTCash,,MISP
+femwar02,Femwar02,RUS,MISP
+ferociouskitten,Ferocious Kitten,IRN,MITRE
+fightingursa,APT28,RUS,MISP
+fin1,FIN1,RUS,MISP
+fin10,FIN10,,MITRE
+fin11,FIN11,,MISP
+fin12,Wizard Spider,RUS,MITRE
+fin13,FIN13,RUS,MITRE
+fin4,FIN4,ROU,MITRE
+fin5,FIN5,,MITRE
+fin6,FIN6,,MITRE
+fin7,FIN7,RUS,MITRE
+fin8,FIN8,,MITRE
+fireant,Mustang Panda,CHN,MITRE
+fishingelephant,Fishing Elephant,,MISP
+fishmedley,FishMedley,,MISP
+fishmonger,Earth Lusca,CHN,MISP
+flashkitten,Flash Kitten,,MISP
+flaxtyphoon,Flax Typhoon,CHN,MISP
+flowerstorm,FlowerStorm,,MISP
+flyingkitten,Ajax Security Team,IRN,MITRE
+flyingyeti,FlyingYeti,RUS,MISP
+forestblizzard,APT28,RUS,MITRE
+foudre,Infy,IRN,MISP
+foxkitten,Fox Kitten,IRN,MITRE
+foxtempest,Fox Tempest,,MISP
+foxypanda,FOXY PANDA,CHN,MISP
+fraternaljackal,Cyber fighters of Izz Ad-Din Al Qassam,IRN,MISP
+fromrussiawithlove,UAC-0118,,MISP
+frostyneighbor,FrostyNeighbor,BLR,MISP
+frozenbarents,Sandworm Team,RUS,MITRE
+frozenlake,APT28,RUS,MITRE
+frozenvista,Ember Bear,RUS,MITRE
+fruityarmor,Stealth Falcon,ARE,MISP
+frwl,UAC-0118,,MISP
+fulcrumsec,FulcrumSec,,MISP
+funksec,FunkSec,,MISP
+fusioncore,FusionCore,,MISP
+fxmsp,Fxmsp,,MISP
+g0001,APT17,CHN,MISP
+g0002,DragonOK,CHN,MISP
+g0003,Cleaver,IRN,MISP
+g0004,Ke3chang,CHN,MISP
+g0006,APT1,CHN,MISP
+g0007,APT28,RUS,MISP
+g0008,FIN7,RUS,MISP
+g0009,APT19,CHN,MISP
+g0010,Turla,RUS,MISP
+g0011,APT24,CHN,MISP
+g0012,Darkhotel,KOR,MISP
+g0013,Naikon,CHN,MISP
+g0014,Night Dragon,CHN,MISP
+g0015,Taidoor,,MISP
+g0016,APT29,RUS,MISP
+g0017,DragonOK,CHN,MISP
+g0018,admin@338,CHN,MISP
+g0019,Naikon,CHN,MISP
+g0020,Equation Group,USA,MISP
+g0021,Molerats,PSE,MISP
+g0023,APT16,CHN,MISP
+g0024,Putter Panda,CHN,MISP
+g0025,APT17,CHN,MISP
+g0026,APT18,CHN,MISP
+g0027,Threat Group-3390,CHN,MISP
+g0029,Scarlet Mimic,CHN,MISP
+g0030,Lotus Blossom,CHN,MISP
+g0031,Dust Storm,,MISP
+g0032,Lazarus Group,PRK,MISP
+g0033,Poseidon Group,BRA,MISP
+g0034,Sandworm Team,RUS,MISP
+g0035,Dragonfly,RUS,MISP
+g0036,GCMAN,RUS,MISP
+g0037,FIN6,,MISP
+g0038,Stealth Falcon,ARE,MISP
+g0039,Suckfly,CHN,MISP
+g0040,Patchwork,IND,MISP
+g0041,Strider,USA,MISP
+g0043,Group5,,MISP
+g0044,APT41,CHN,MISP
+g0045,menuPass,CHN,MISP
+g0046,FIN7,RUS,MISP
+g0047,Gamaredon Group,RUS,MISP
+g0048,RTM,,MISP
+g0049,OilRig,IRN,MISP
+g0050,APT32,VNM,MISP
+g0051,FIN10,,MISP
+g0052,CopyKittens,IRN,MISP
+g0053,FIN5,,MISP
+g0054,Sowbug,,MISP
+g0055,NEODYMIUM,,MISP
+g0056,PROMETHIUM,TUR,MISP
+g0058,Magic Hound,IRN,MISP
+g0059,Magic Hound,IRN,MISP
+g0060,BRONZE BUTLER,CHN,MISP
+g0061,FIN8,,MISP
+g0062,TA459,CHN,MISP
+g0063,BlackOasis,,MISP
+g0064,APT33,IRN,MISP
+g0065,Leviathan,CHN,MISP
+g0066,Elderwood,CHN,MISP
+g0067,APT37,PRK,MISP
+g0068,PLATINUM,,MISP
+g0069,MuddyWater,IRN,MISP
+g0070,Dark Caracal,LBN,MISP
+g0072,Honeybee,,MISP
+g0073,APT19,CHN,MISP
+g0075,Rancor,CHN,MISP
+g0076,Lotus Blossom,CHN,MISP
+g0078,Gorgon Group,,MISP
+g0079,DarkHydrus,,MISP
+g0080,Cobalt Group,,MISP
+g0081,Tropic Trooper,CHN,MISP
+g0082,Lazarus Group,PRK,MISP
+g0085,FIN4,ROU,MISP
+g0086,Kimsuky,PRK,MISP
+g0087,APT39,IRN,MISP
+g0088,TEMP.Veles,,MISP
+g0092,TA505,RUS,MISP
+g0095,Machete,,MISP
+g0096,APT41,CHN,MISP
+g0098,BlackTech,CHN,MISP
+g0100,Inception,RUS,MISP
+g0125,HAFNIUM,CHN,MISP
+g0127,TA551,,MISP
+g0131,Tonto Team,CHN,MISP
+gadolinium,Leviathan,CHN,MITRE
+gallium,GALLIUM,CHN,MITRE
+gallmaker,Gallmaker,,MITRE
+gamacopy,GamaCopy,,MISP
+gamaredongroup,Gamaredon Group,RUS,MITRE
+gambleforce,GambleForce,,MISP
+gamblingpuppet,Earth Berberoka,CHN,MISP
+gammax,Gammax,,MISP
+gazacybergang,Molerats,PSE,MITRE
+gazahackersteam,Molerats,PSE,MISP
+gc01,GC01,,MISP
+gc02,GC01,,MISP
+gcman,GCMAN,RUS,MITRE
+gelsemium,Gelsemium,,MISP
+genesisday,Xiaoqiying,CHN,MISP
+ghostaction,GhostAction,,MISP
+ghostblizzard,Dragonfly,RUS,MITRE
+ghostemperor,Salt Typhoon,CHN,MISP
+ghostjackal,Ghost Jackal,,MISP
+ghostnet,GhostNet,,MISP
+ghostr,GhostR,,MISP
+ghostredirector,GhostRedirector,CHN,MISP
+ghostsec,GhostSec,,MISP
+ghostsecurity,GhostSec,,MISP
+ghoststadium,GHOST STADIUM,CHN,MISP
+ghostwriter,Ghostwriter,BLR,MISP
+gibberishpanda,GIBBERISH PANDA,CHN,MISP
+gif89a,APT1,CHN,MISP
+ginghamtyphoon,Leviathan,CHN,MITRE
+gitloker,Gitloker,,MISP
+gleamingpisces,AppleJeus,PRK,MITRE
+globalgroup,BlackLock,,MISP
+globalsecretgroup,GlobalSecretGroup,,MISP
+gnosticplayers,Gnosticplayers,,MISP
+goblinpanda,GOBLIN PANDA,CHN,MISP
+goffee,GOFFEE,,MISP
+goldblackburn,Wizard Spider,RUS,MITRE
+goldblade,RedCurl,,MISP
+goldburlap,GOLD BURLAP,,MISP
+goldcabin,TA551,,MITRE
+goldcrestwood,MUMMY SPIDER,,MISP
+golddrake,Indrik Spider,RUS,MISP
+golddupont,GOLD DUPONT,,MISP
+goldenchickens,GC01,,MISP
+goldenchickens01,GC01,,MISP
+goldenchickens02,GC01,,MISP
+goldeneyedog,DragonBreath,,MISP
+goldenfalcon,APT-C-34,,MISP
+goldenjackal,GoldenJackal,,MISP
+goldenrat,APT-C-27,SYR,MISP
+goldessex,NARWHAL SPIDER,,MISP
+goldevergreen,GOLD EVERGREEN,,MISP
+goldfactory,GoldFactory,CHN,MISP
+goldfairfax,GOLD FAIRFAX,,MISP
+goldfeather,Water Galura,,MITRE
+goldflanders,GOLD FLANDERS,,MISP
+goldfranklin,FIN6,,MISP
+goldgalleon,GOLD GALLEON,,MISP
+goldgarden,GOLD GARDEN,,MISP
+goldheron,DOPPEL SPIDER,,MISP
+goldionic,INC Ransom,,MITRE
+goldkingswood,Cobalt Group,,MITRE
+goldlagoon,MALLARD SPIDER,,MISP
+goldlowell,BOSS SPIDER,,MISP
+goldmansard,GOLD MANSARD,,MISP
+goldmelody,Prophet Spider,,MISP
+goldmouse,APT-C-27,SYR,MISP
+goldniagara,FIN7,RUS,MITRE
+goldnorthfield,GOLD NORTHFIELD,,MISP
+goldogre,GOLD OGRE,,MISP
+goldprelude,Mustard Tempest,,MITRE
+goldrebellion,GOLD REBELLION,,MISP
+goldriverview,GOLD RIVERVIEW,,MISP
+goldsahara,Akira,,MITRE
+goldsherwood,The Gentlemen,,MITRE
+goldskyline,GOLD SKYLINE,,MISP
+goldsouthfield,GOLD SOUTHFIELD,,MITRE
+goldswathmore,LUNAR SPIDER,,MISP
+goldsymphony,GOLD SYMPHONY,,MISP
+goldtahoe,TA505,RUS,MISP
+goldulrick,Wizard Spider,RUS,MISP
+goldvillage,TA2101,RUS,MISP
+goldwaterfall,GOLD WATERFALL,,MISP
+goldwinter,GOLD WINTER,,MISP
+golfingtaurus,Scarlet Mimic,CHN,MISP
+gonjeshkedarande,Predatory Sparrow,,MISP
+gop,Andariel,PRK,MISP
+gopherwhisper,GopherWhisper,CHN,MISP
+gorbag,Gorbag,RUS,MISP
+gorgongroup,Gorgon Group,,MITRE
+gorilla,Gorilla,,MISP
+gossamerbear,Star Blizzard,RUS,MISP
+gothicpanda,APT3,CHN,MITRE
+goznym,GozNym,,MISP
+gracefulspider,TA505,RUS,MISP
+granitetaurus,menuPass,CHN,MISP
+granitetyphoon,GALLIUM,CHN,MITRE
+grassneptune,APT45,PRK,MISP
+graybravo,GrayBravo,,MISP
+graycharlie,GrayCharlie,,MISP
+grayfly,APT41,CHN,MISP
+grayling,Grayling,CHN,MISP
+graysandstorm,Gray Sandstorm,IRN,MISP
+greatrift,POLONIUM,LBN,MISP
+greedybear,GreedyBear,RUS,MISP
+greedytaotie,Threat Group-3390,CHN,MISP
+greenbug,Greenbug,IRN,MISP
+greenhavildar,Transparent Tribe,PAK,MISP
+greenspot,GreenSpot,TWN,MISP
+gref,Ke3chang,CHN,MITRE
+greyenergy,GreyEnergy,,MISP
+greykarkadann,APT-C-23,PSE,MITRE
+greyvibe,GreyVibe,RUS,MISP
+grimspider,Wizard Spider,RUS,MITRE
+grizzlysteppe,APT28,RUS,MISP
+groundbait,Groundbait,UKR,MISP
+group100,APT29,RUS,MISP
+group123,APT37,PRK,MITRE
+group13,APT19,CHN,MISP
+group22,APT12,CHN,MISP
+group24,Dragonfly,RUS,MISP
+group26,Ajax Security Team,IRN,MISP
+group27,APT9,CHN,MISP
+group3,APT1,CHN,MISP
+group35,Threat Group-3390,CHN,MISP
+group41,Clever Kitten,IRN,MISP
+group42,Magic Kitten,IRN,MISP
+group46,Suckfly,CHN,MISP
+group5,Group5,,MITRE
+group6,APT3,CHN,MISP
+group72,Axiom,,MITRE
+group74,APT28,RUS,MITRE
+group77,Lazarus Group,PRK,MISP
+group8,APT17,CHN,MISP
+group83,Magic Hound,IRN,MISP
+group88,Turla,RUS,MITRE
+gruesomelarch,APT28,RUS,MITRE
+gtfire,GTFire,,MISP
+gtg04001,GTG-04001,,MISP
+gtg10007,GTG-10007,,MISP
+gtg1002,GTG-1002,CHN,MISP
+gtg14010,GTG-14010,,MISP
+gtg14020,GTG-14020,,MISP
+gtg14021,GTG-14021,,MISP
+gtg14022,GTG-14022,,MISP
+gtg15001,GTG-15001,,MISP
+gtg16001,GTG-16001,,MISP
+gtg16002,GTG-16002,,MISP
+gtg16003,GTG-16003,,MISP
+gtg16005,GTG-16005,,MISP
+gtg16006,GTG-16006,,MISP
+gtg16008,GTG-16008,,MISP
+gtg16012,GTG-16012,,MISP
+gtg17001,GTG-17001,,MISP
+gtg17002,GTG-17002,,MISP
+gtg17003,GTG-17003,,MISP
+gtg20006,GTG-20006,RUS,MISP
+gtg24015,GTG-24015,,MISP
+gtg27005,GTG-27005,,MISP
+gtg27006,GTG-27006,,MISP
+gtg30004,GTG-30004,,MISP
+gtg30005,GTG-30005,,MISP
+gtg30006,GTG-30006,,MISP
+gtg34001,GTG-34001,,MISP
+gtg34007,GTG-34007,,MISP
+gtg50014,GTG-50014,,MISP
+gtg50020,GTG-50020,,MISP
+gtg50027,GTG-50027,,MISP
+gtg50029,GTG-50029,,MISP
+gtg54002,GTG-54002,,MISP
+gtg54004,GTG-54004,,MISP
+gtg54006,GTG-54006,,MISP
+gtg54009,GTG-54009,,MISP
+gtg84002,GTG-84002,,MISP
+gtg84005,GTG-84005,,MISP
+gtg84006,GTG-84006,,MISP
+gtg87001,GTG-87001,,MISP
+guacamaya,Guacamaya,,MISP
+guardianofpeace,Andariel,PRK,MISP
+guardiansofpeace,Lazarus Group,PRK,MITRE
+guruspider,GURU SPIDER,,MISP
+gwisingang,Contagious Interview,PRK,MITRE
+h0lygh0st,Storm-0530,PRK,MISP
+hackingteam,Hacking Team,,MISP
+hafnium,HAFNIUM,CHN,MITRE
+hagga,Hagga,,MISP
+hammerpanda,APT21,CHN,MISP
+handala,Handala,PSE,MISP
+handalahack,VOID MANTICORE,IRN,MITRE
+hangovergroup,Patchwork,IND,MITRE
+happyyongzi,menuPass,CHN,MISP
+hassium,Houndstooth Typhoon,CHN,MISP
+hastatigroup,Lazarus Group,PRK,MISP
+havex,Dragonfly,RUS,MISP
+haywirekitten,Cotton Sandstorm,IRN,MISP
+hazelsandstorm,OilRig,IRN,MITRE
+hazytiger,BITTER,IND,MISP
+headmare,Head Mare,,MISP
+hearttyphoon,APT17,CHN,MISP
+hecamede,BlackByte,,MITRE
+helium,APT17,CHN,MISP
+helixkitten,OilRig,IRN,MITRE
+hellhounds,HellHounds,,MISP
+hellsing,Hellsing,CHN,MISP
+henbox,HenBox,CHN,MISP
+hermitneptune,TEMP.Hermit,PRK,MISP
+hexagonalrodent,HexagonalRodent,,MISP
+hexagontyphoon,APT12,CHN,MISP
+hexane,HEXANE,IRN,MITRE
+hezb,Hezb,,MISP
+hiddenart,HiddenArt,RUS,MISP
+hiddencobra,Lazarus Group,PRK,MITRE
+hiddenlynx,APT17,CHN,MISP
+higaisa,Higaisa,KOR,MITRE
+hikkichan,HikkI-Chan,,MISP
+hippoteam,Turla,RUS,MISP
+hitcorecorp,Hitcore Corp,RUS,MISP
+hive0065,TA505,RUS,MITRE
+hive0081ibm,COBALT KATANA,,MISP
+hive0091,DefrayX,,MISP
+hive0117,Hive0117,,MISP
+hive0118,TA577,RUS,MISP
+hive0127,UNC2565,,MISP
+hive0137,Hive0137,,MISP
+hive0145,HIVE-0145,,MISP
+hive0154,Mustang Panda,CHN,MITRE
+hive0163,Hive0163,,MISP
+hogfish,menuPass,CHN,MITRE
+hollowquill,HollowQuill,,MISP
+holmium,APT33,IRN,MITRE
+holysouls,Cotton Sandstorm,IRN,MISP
+homelandjustice,VOID MANTICORE,IRN,MITRE
+honeybee,Honeybee,,MISP
+honeymyte,Mustang Panda,CHN,MISP
+hoodoo,APT41,CHN,MISP
+hookads,HookAds,,MISP
+houken,Houken,CHN,MISP
+houndspider,HOUND SPIDER,,MISP
+houndstoothtyphoon,Houndstooth Typhoon,CHN,MISP
+howlingscorpius,Akira,,MITRE
+huapi,BlackTech,CHN,MISP
+hummingbad,HummingBad,CHN,MISP
+hunt3rkill3rs,Hunt3r Kill3rs,RUS,MISP
+hunterserpens,COBALT KATANA,,MISP
+hurricanepanda,HURRICANE PANDA,CHN,MISP
+hyadina,Hyadina,,MISP
+iamnotavillain,IAmNotAVillain,,MISP
+iamtheking,PowerPool,,MISP
+icecap,APT29,RUS,MISP
+icefog,DAGGER PANDA,CHN,MISP
+icepeony,IcePeony,CHN,MISP
+icerelic,APT29,RUS,MISP
+ikittens,Magic Hound,IRN,MISP
+imperialkitten,CURIUM,IRN,MISP
+impersonatingpanda,IMPERSONATING PANDA,CHN,MISP
+incendiaryjackal,POLONIUM,LBN,MISP
+inception,Inception,RUS,MITRE
+inceptionframework,Inception,RUS,MITRE
+incransom,INC Ransom,,MITRE
+indigozebra,IndigoZebra,CHN,MITRE
+indohaxsecteam,INDOHAXSEC TEAM,IDN,MISP
+indra,Predatory Sparrow,,MISP
+indrikspider,Indrik Spider,RUS,MITRE
+infrastructuredestructionsquad,Infrastructure Destruction Squad,RUS,MISP
+infy,Infy,IRN,MISP
+inj3ctor3,INJ3CTOR3,,MISP
+inkysquid,APT37,PRK,MITRE
+insidioustaurus,Volt Typhoon,CHN,MITRE
+inteid,Inteid,,MISP
+intelbroker,IntelBroker,,MISP
+invisimole,InvisiMole,,MISP
+iridium,Sandworm Team,RUS,MITRE
+irleaks,IRLeaks,,MISP
+irn2,OilRig,IRN,MITRE
+ironcybergroup,Iron Group,,MISP
+ironern440,IronErn440,,MISP
+ironfrontier,Star Blizzard,RUS,MISP
+irongroup,Iron Group,,MISP
+ironhemlock,APT29,RUS,MITRE
+ironhunter,Turla,RUS,MITRE
+ironhusky,IronHusky,CHN,MISP
+ironliberty,Dragonfly,RUS,MITRE
+ironlyric,TeamSpy Crew,RUS,MISP
+ironritual,APT29,RUS,MITRE
+irontaurus,Threat Group-3390,CHN,MISP
+irontiger,Threat Group-3390,CHN,MITRE
+irontilden,Gamaredon Group,RUS,MITRE
+irontwilight,APT28,RUS,MITRE
+ironviking,Sandworm Team,RUS,MITRE
+islamicstatehackingdivision,Cyber Caliphate Army,,MISP
+islandcastle,Leviathan,CHN,MISP
+islanddreams,Leviathan,CHN,MISP
+isoon,Houndstooth Typhoon,CHN,MISP
+isthmuscastle,APT30,CHN,MISP
+itaduke,ItaDuke,,MISP
+itg05,APT28,RUS,MISP
+itg07,APT39,IRN,MITRE
+itg08,FIN6,,MITRE
+itg09,Leviathan,CHN,MISP
+itg11,APT29,RUS,MISP
+itg12,Turla,RUS,MISP
+itg13,OilRig,IRN,MITRE
+itg14,FIN7,RUS,MITRE
+itg15,Dragonfly,RUS,MISP
+itg18,Magic Hound,IRN,MITRE
+itg23,Wizard Spider,RUS,MITRE
+itg27,Mustang Panda,CHN,MISP
+itsecteam,Cutting Kitten,IRN,MISP
+ixeshe,APT12,CHN,MITRE
+jabaroot,Jabaroot,DZA,MISP
+jabarootdz,Jabaroot,DZA,MISP
+jackpotpanda,JACKPOT PANDA,CHN,MISP
+jadepuffer,JadePuffer,,MISP
+jadesleet,TraderTraitor,PRK,MISP
+javaghost,JavaGhost,,MISP
+jerseymikes,APT26,CHN,MISP
+jewelbug,REF7707,CHN,MISP
+jinglethief,Jingle Thief,,MISP
+jinx0126,JINX-0126,,MISP
+jinx0164,JINX-0164,PRK,MISP
+jointworm,Evilnum,,MISP
+jokerstash,FIN7,RUS,MISP
+judgmentpanda,ZIRCONIUM,CHN,MISP
+juiceledger,JuiceLedger,,MISP
+k0t,k0t,,MISP
+kairos,Kairos,,MISP
+karakurt,Karakurt,,MISP
+karakurtlair,Karakurt,,MISP
+karba,Darkhotel,KOR,MISP
+karkadann,Karkadann,,MISP
+karma,VOID MANTICORE,IRN,MITRE
+karmabelow80,VOID MANTICORE,IRN,MITRE
+karmapanda,Tonto Team,CHN,MITRE
+kasablanka,Kasablanka,MAR,MISP
+kax17,KAX17,,MISP
+kazu,Kazu,,MISP
+ke3chang,Ke3chang,CHN,MITRE
+keksec,Keksec,,MISP
+kelvinsecurity,KelvinSecurity,ESP,MISP
+keyboy,Tropic Trooper,CHN,MITRE
+keyholepanda,APT5,CHN,MITRE
+keymous,Keymous+,,MISP
+keymousplus,Keymous+,,MISP
+killnet,Killnet,,MISP
+kimsuky,Kimsuky,PRK,MITRE
+kinsing,Kinsing,,MISP
+kissadog,Kiss-a-Dog,,MISP
+knaithe,Knaithe,CHN,MISP
+knockoutspider,Evilnum,,MISP
+knotweed,Denim Tsunami,AUT,MISP
+knyuan,Knaithe,CHN,MISP
+koalateam,Dragonfly,RUS,MISP
+konni,Opal Sleet,PRK,MISP
+kromsec,KromSec,,MISP
+krybit,Krybit,,MISP
+krypton,Turla,RUS,MITRE
+kryptonitepanda,Leviathan,CHN,MITRE
+kungfukittens,Deep Panda,,MITRE
+labhost,LabHost,,MISP
+labubu,Bearlyfy,UKR,MISP
+labyrinthchollima,Lazarus Group,PRK,MITRE
+lacetempest,DEV-0950,,MISP
+ladyboyle,DIZZY PANDA,,MISP
+lakerelic,APT28,RUS,MISP
+lamashtu,Lamashtu,,MISP
+lamberts,Longhorn,USA,MISP
+lancefly,Lancefly,,MISP
+landupdate808,TAG-124,,MISP
+lapsus,LAPSUS$,,MITRE
+larva208,Larva-208,,MISP
+larva24005,Larva-24005,PRK,MISP
+larva24009,Larva-24009,,MISP
+larva24010,Larva-24010,,MISP
+larva24013,Operation Shadow Force,CHN,MISP
+larva25012,Larva‑25012,,MISP
+larva26002,Larva-26002,,MISP
+larva26005,Larva-26005,,MISP
+larva26009,Larva-26009,,MISP
+larva26010,Larva-26010,,MISP
+laundrybear,Void Blizzard,RUS,MISP
+lawrencium,Pearl Sleet,PRK,MISP
+lazarusgroup,Lazarus Group,PRK,MITRE
+lazymeerkat,DarkHydrus,,MISP
+lazyscripter,LazyScripter,,MITRE
+lead,APT41,CHN,MISP
+leafminer,Leafminer,,MITRE
+lebanesecedar,Volatile Cedar,LBN,MITRE
+lemonsandstorm,Fox Kitten,IRN,MITRE
+leopardtyphoon,APT41,CHN,MISP
+leviathan,Leviathan,CHN,MITRE
+lexus,TA499,,MISP
+libyanscorpions,Libyan Scorpions,LBY,MISP
+liftingzmiy,Lifting Zmiy,,MISP
+lightbasin,LightBasin,,MISP
+lilacsquid,LilacSquid,,MISP
+lilactyphoon,Lilac Typhoon,CHN,MISP
+liminalpanda,LIMINAL PANDA,CHN,MISP
+linentyphoon,Threat Group-3390,CHN,MITRE
+linkc,LinkC Pub,,MISP
+linkcpub,LinkC Pub,,MISP
+lionsoldiersteam,Aslan Neferler Tim,TUR,MISP
+lofygang,LofyGang,,MISP
+lonecastle,Tonto Team,CHN,MISP
+longhorn,Longhorn,USA,MISP
+longlegs,Storm-2603,CHN,MISP
+longnosedgoblin,LongNosedGoblin,CHN,MISP
+lookingfrog,Witchetty,CHN,MISP
+lorec53,Saint Bear,RUS,MITRE
+lorecbear,Saint Bear,RUS,MISP
+lotusblossom,Lotus Blossom,CHN,MITRE
+lotuspanda,Lotus Blossom,CHN,MISP
+luckycat,Lucky Cat,,MISP
+luckymouse,Threat Group-3390,CHN,MITRE
+luder,Darkhotel,KOR,MISP
+lulzintel,LulzIntel,,MISP
+lulzsecblack,LulzSec Black,,MISP
+luminousmoth,Mustang Panda,CHN,MITRE
+lunamoth,Luna Moth,,MISP
+lunarspider,LUNAR SPIDER,,MISP
+luoxk,luoxk,,MISP
+luoyu,Red Nue,CHN,MISP
+lurid,Ke3chang,CHN,MISP
+lyceum,HEXANE,IRN,MITRE
+mabnainstitute,Silent Librarian,IRN,MISP
+mabnainstitutegroup,Silent Librarian,IRN,MISP
+machete,Machete,,MITRE
+macheteapt,Machete,,MISP
+madi,Madi,IRN,MISP
+magecart,MageCart,,MISP
+magecartgroup6,FIN6,,MITRE
+magichound,Magic Hound,IRN,MITRE
+magickitten,Magic Kitten,IRN,MISP
+magnallium,APT33,IRN,MISP
+magnesium,admin@338,CHN,MISP
+magneticspider,MAGNETIC SPIDER,RUS,MISP
+makersmark,Turla,RUS,MISP
+malkamak,MalKamak,IRN,MISP
+mallardspider,MALLARD SPIDER,,MISP
+malsmoke,Malsmoke,,MISP
+malteiro,Malteiro,,MITRE
+mamona,BlackLock,,MISP
+man1,Moskalvzapoe,,MISP
+manateam,Mana Team,CHN,MISP
+manateetempest,Indrik Spider,RUS,MITRE
+manganese,APT5,CHN,MITRE
+mangataurus,BlackTech,CHN,MISP
+mangosandstorm,MuddyWater,IRN,MITRE
+mantis,APT-C-23,PSE,MITRE
+marbleddust,Sea Turtle,TUR,MITRE
+marigoldsandstorm,Moses Staff,IRN,MITRE
+markopolo,Markopolo,,MISP
+marnanbridge,Cotton Sandstorm,IRN,MISP
+masan,UNC1069,PRK,MISP
+mask,Careto,ESP,MISP
+massgrave,Massgrave,,MISP
+matanbuchus,BelialDemon,,MISP
+maverickpanda,APT18,CHN,MISP
+mazeteam,TA2101,RUS,MISP
+medusagroup,Medusa Group,,MITRE
+member19,k0t,,MISP
+menupass,menuPass,CHN,MITRE
+menupassteam,menuPass,CHN,MISP
+mercury,MuddyWater,IRN,MITRE
+metador,Metador,,MITRE
+metushy,Ke3chang,CHN,MISP
+midnightblizzard,APT29,RUS,MITRE
+midnightneptune,UNC1069,PRK,MISP
+mimicspider,MIMIC SPIDER,,MISP
+mimo,Hezb,,MISP
+mimori,Mimori,,MISP
+minidionis,APT29,RUS,MISP
+mintedsoil,Wisteria Tsunami,,MISP
+mintsandstorm,Magic Hound,IRN,MITRE
+mirage,Ke3chang,CHN,MITRE
+miragetiger,Mirage Tiger,,MISP
+mirrorface,MirrorFace,CHN,MITRE
+moafee,Moafee,,MITRE
+mobwork,BlackTech,CHN,MISP
+mochamanakin,Mocha Manakin,,MISP
+modernstealer,ModernStealer,,MISP
+modifiedelephant,ModifiedElephant,,MISP
+mofang,Mofang,CHN,MITRE
+mogilevich,Mogilevich,,MISP
+molatori,Molatori,,MISP
+moldypisces,APT37,PRK,MISP
+molerats,Molerats,PSE,MITRE
+moneylibra,Kinsing,,MISP
+moneytaker,MoneyTaker,,MISP
+monsoon,Patchwork,IND,MITRE
+monsterlibra,TA551,,MISP
+montyspider,TA505,RUS,MISP
+moonlight,Molerats,PSE,MISP
+moonstonesleet,Moonstone Sleet,,MITRE
+mora001,Mora_001,RUS,MISP
+morh4x,MORH4x,MAR,MISP
+morpho,WildNeutron,,MISP
+mosesstaff,Moses Staff,IRN,MITRE
+moshendragon,Moshen Dragon,CHN,MISP
+moskalvzapoe,Moskalvzapoe,,MISP
+moustachedbouncer,MoustachedBouncer,BLR,MITRE
+mrrot13,Mr_Rot13,,MISP
+msupdater,Putter Panda,CHN,MITRE
+mudcarp,Leviathan,CHN,MITRE
+muddledlibra,Scattered Spider,,MISP
+muddycoast,MuddyWater,IRN,MISP
+muddyion,MuddyWater,IRN,MISP
+muddykrill,MuddyWater,IRN,MITRE
+muddywater,MuddyWater,IRN,MITRE
+mulberrytyphoon,APT5,CHN,MITRE
+mulelibra,Cobalt Group,,MISP
+mummyspider,MUMMY SPIDER,,MISP
+murenshark,MurenShark,,MISP
+murkypanda,HAFNIUM,CHN,MISP
+mustangpanda,Mustang Panda,CHN,MITRE
+mustardtempest,Mustard Tempest,,MITRE
+mysteriouselephant,Mysterious Elephant,,MISP
+mysticdome,HEXANE,IRN,MISP
+mythicleopard,Transparent Tribe,PAK,MITRE
+mythiclikho,Mythic Likho,,MISP
+n0n,n0n,,MISP
+n4ughtysectu,N4ughtysecTU,BRA,MISP
+nahrelbard,Star Blizzard,RUS,MISP
+nahrelbared,Star Blizzard,RUS,MISP
+naikon,Naikon,CHN,MITRE
+naikoncastle,Naikon,CHN,MISP
+nam3l3ss,Nam3L3ss,,MISP
+narketing163,Narketing163,,MISP
+narwhalspider,NARWHAL SPIDER,,MISP
+nascentursa,Saint Bear,RUS,MISP
+nastyshrew,Gamaredon Group,RUS,MITRE
+natohub,Natohub,,MISP
+nazar,Nazar,,MISP
+nb65,NB65,,MISP
+nemesiskitten,DEV-0270,IRN,MISP
+nemim,Darkhotel,KOR,MISP
+nemin,Darkhotel,KOR,MISP
+neodymium,NEODYMIUM,,MITRE
+neptunium,Cotton Sandstorm,IRN,MISP
+netrunnerpr,NetRunnerPR,,MISP
+nettraveler,APT21,CHN,MISP
+networkbattalion65,NB65,,MISP
+newromaniccyberarmyteam,Lazarus Group,PRK,MISP
+newsbeef,Magic Hound,IRN,MISP
+newscaster,Magic Hound,IRN,MITRE
+newscasterteam,Magic Hound,IRN,MISP
+newspenguin,NewsPenguin,,MISP
+nexuszeta,Nexus Zeta,,MISP
+nian,BRONZE BUTLER,CHN,MISP
+nickel,Ke3chang,CHN,MITRE
+nickelacademy,Lazarus Group,PRK,MITRE
+nickelalley,Nickel Alley,PRK,MISP
+nickelgladstone,APT38,,MITRE
+nickeltapestry,Contagious Interview,PRK,MISP
+nightdragon,Night Dragon,CHN,MISP
+nighteagle,NightEagle,USA,MISP
+nightshadepanda,APT9,CHN,MISP
+nimbusmanticore,NIMBUS MANTICORE,IRN,MITRE
+niobium,APT-C-23,PSE,MISP
+nitro,Nitro,CHN,MISP
+nnm05716,NoName057(16),,MISP
+nobelium,APT29,RUS,MITRE
+noblebaron,APT29,RUS,MITRE
+nocturnalspider,NOCTURNAL SPIDER,,MISP
+nodaria,Saint Bear,RUS,MISP
+nomadicoctopus,Nomadic Octopus,RUS,MITRE
+nomadpanda,NOMAD PANDA,,MISP
+noname057,NoName057(16),,MISP
+noname05716,NoName057(16),,MISP
+notrobin,NOTROBIN,,MISP
+nuclearcrisis,APT-C-12,,MISP
+nullbulge,Nullbulge,,MISP
+numberedpanda,APT12,CHN,MITRE
+nwgenteam,Storm-0829,,MISP
+nxsms,Common Raven,,MISP
+nylontyphoon,Ke3chang,CHN,MITRE
+nyxargroup,NyxarGroup,,MISP
+obscureserpens,DarkHydrus,,MISP
+oceanbuffalo,APT32,VNM,MISP
+oceanlotus,APT32,VNM,MITRE
+oceanlotusgroup,APT32,VNM,MISP
+octotempest,Scattered Spider,,MITRE
+oilalpha,OilAlpha,,MISP
+oilrig,OilRig,IRN,MITRE
+oktapus,Scattered Spider,,MISP
+oldgremlin,OldGremlin,RUS,MISP
+oniondog,OnionDog,PRK,MISP
+onyxsleet,Andariel,PRK,MITRE
+opalsleet,Opal Sleet,PRK,MISP
+opcleaver,Cleaver,IRN,MISP
+opera1er,Common Raven,,MISP
+operationapplejeus,Lazarus Group,PRK,MISP
+operationbugdrop,Operation BugDrop,RUS,MISP
+operationcargotalon,UNG0901,,MISP
+operationcleaver,Cleaver,IRN,MISP
+operationcmajor,Transparent Tribe,PAK,MISP
+operationcobaltwhisper,Operation Cobalt Whisper,,MISP
+operationcomando,Operation Comando,,MISP
+operationdarkseoul,Lazarus Group,PRK,MISP
+operationdaybreak,APT37,PRK,MISP
+operationdrbcontrol,Operation DRBControl,CHN,MISP
+operationemmental,Operation Emmental,RUS,MISP
+operationerebus,APT37,PRK,MISP
+operationeviltraffic,EvilTraffic,,MISP
+operationexchangemarauder,HAFNIUM,CHN,MITRE
+operationforumtroll,Operation ForumTroll,,MISP
+operationghostsecret,Lazarus Group,PRK,MISP
+operationghoul,Operation Ghoul,,MISP
+operationhangover,Patchwork,IND,MITRE
+operationkabarcobra,Operation Kabar Cobra,,MISP
+operationmermaid,Infy,IRN,MISP
+operationmolerats,Molerats,PSE,MITRE
+operationparliament,Operation Parliament,,MISP
+operationpoisonednews,TwoSail Junk,,MISP
+operationpoisonneedles,Operation Poison Needles,,MISP
+operationredsignature,Operation Red Signature,CHN,MISP
+operationrestylink,Earth Yako,,MISP
+operationsaffronrose,Ajax Security Team,IRN,MITRE
+operationshadowforce,Operation Shadow Force,CHN,MISP
+operationshadowhammer,Operation ShadowHammer,,MISP
+operationsharpshooter,Operation Sharpshooter,,MISP
+operationsoftcell,Operation Soft Cell,,MISP
+operationstolenpencil,Kimsuky,PRK,MISP
+operationtriangulation,Operation Triangulation,,MISP
+operationtroy,Andariel,PRK,MISP
+operationwizardopium,Operation WizardOpium,,MISP
+operationwocao,Operation Wocao,,MISP
+operationwoolengoldfish,Ajax Security Team,IRN,MITRE
+operatorpanda,Salt Typhoon,CHN,MISP
+orangeathos,Patchwork,IND,MISP
+orangekala,Patchwork,IND,MISP
+orangeworm,Orangeworm,,MITRE
+orangeyali,BITTER,IND,MISP
+orb07,Storm-0940,CHN,MISP
+oro0lxy,Storm-0062,CHN,MISP
+orova,Orova,,MISP
+osmium,Opal Sleet,PRK,MISP
+ourmine,OurMine,,MISP
+outlawspider,OUTLAW SPIDER,,MISP
+outridertiger,Fishing Elephant,,MISP
+overflame,OverFlame,,MISP
+overlordspider,OVERLORD SPIDER,,MISP
+overridepanda,Naikon,CHN,MISP
+oxygen,Inception,RUS,MISP
+pachagroup,Pacha Group,,MISP
+pacifierapt,Turla,RUS,MISP
+packrat,Packrat,,MISP
+palepanda,PALE PANDA,CHN,MISP
+palmerworm,BlackTech,CHN,MITRE
+palmettofusion,Dragonfly,RUS,MISP
+parastoo,Magic Hound,IRN,MISP
+parinacota,PARINACOTA,,MISP
+parisite,Fox Kitten,IRN,MITRE
+partisanzmiy,Cyber Partisans,BLR,MISP
+passcv,PassCV,CHN,MISP
+pastygemini,Gorgon Group,,MISP
+patchedlightning,Patched Lightning,,MISP
+patchwork,Patchwork,IND,MITRE
+patheticslug,Kimsuky,PRK,MITRE
+pawnstorm,APT28,RUS,MITRE
+paytool,PayTool,,MISP
+pcpcat,TeamPCP,,MITRE
+peachsandstorm,APT33,IRN,MITRE
+pearlsleet,Pearl Sleet,PRK,MISP
+peoplescyberarmyofrussia,People's Cyber Army of Russia,,MISP
+periwinkletempest,Wizard Spider,RUS,MITRE
+personalpanda,Asnarök,,MISP
+perswaysion,PerSwaysion,VNM,MISP
+pfinet,Turla,RUS,MISP
+phantomcontrol,PhantomControl,,MISP
+phantompanda,GALLIUM,CHN,MISP
+phantomtaurus,CL-STA-0043,CHN,MISP
+phantomturk,Aslan Neferler Tim,TUR,MISP
+phloxtempest,Phlox Tempest,,MISP
+phosphorus,Magic Hound,IRN,MITRE
+pickaxe,Pickaxe,,MISP
+pinchyspider,GOLD SOUTHFIELD,,MITRE
+pinkpanther,Deep Panda,,MITRE
+pinksandstorm,Agrius,IRN,MITRE
+pinstripelightning,APT-C-23,PSE,MISP
+pioneer,Darkhotel,KOR,MISP
+pioneerkitten,Fox Kitten,IRN,MITRE
+piratepanda,Tropic Trooper,CHN,MITRE
+pirpi,APT3,CHN,MITRE
+pistachiotempest,Wizard Spider,RUS,MITRE
+pittypanda,APT24,CHN,MISP
+pittytiger,PittyTiger,,MITRE
+piwiks,Karkadann,,MISP
+pixelleaks,PixelLeaks,,MISP
+pizzospider,PIZZO SPIDER,USA,MISP
+plaidrain,POLONIUM,LBN,MITRE
+plainneptune,APT37,PRK,MISP
+planavy,APT18,CHN,MISP
+platinum,PLATINUM,,MITRE
+platinumterminal,Longhorn,USA,MISP
+plaunit61398,APT1,CHN,MISP
+plaunit61419,BRONZE BUTLER,CHN,MISP
+plaunit61486,Putter Panda,CHN,MISP
+plaunit65017,Tonto Team,CHN,MISP
+plaunit69010,DAGGER PANDA,CHN,MISP
+plaunit78020,Naikon,CHN,MISP
+play,Play,,MITRE
+playfuldragon,Ke3chang,CHN,MITRE
+plushdaemon,PlushDaemon,CHN,MISP
+plutonium,Andariel,PRK,MITRE
+poisoncarp,POISON CARP,,MISP
+poisonedflight,APT5,CHN,MISP
+poisonseed,PoisonSeed,,MISP
+poisonuspanda,POISONUS PANDA,CHN,MISP
+poisonvine,GreenSpot,TWN,MISP
+polaris,Mustang Panda,CHN,MISP
+polonium,POLONIUM,LBN,MITRE
+pondloach,APT32,VNM,MISP
+popeye,Turla,RUS,MISP
+poseidongroup,Poseidon Group,BRA,MITRE
+potassium,menuPass,CHN,MITRE
+powerpool,PowerPool,,MISP
+predatorpanda,PREDATOR PANDA,CHN,MISP
+predatorysparrow,Predatory Sparrow,,MISP
+primitivebear,Gamaredon Group,RUS,MITRE
+princeofpersia,Infy,IRN,MISP
+procc,ProCC,,MISP
+projectm,Transparent Tribe,PAK,MITRE
+projectsauron,Strider,USA,MITRE
+prolificpuma,Prolific Puma,,MISP
+promethium,PROMETHIUM,TUR,MITRE
+prophetspider,Prophet Spider,,MISP
+pryinglibra,Pickaxe,,MISP
+pukchong,TraderTraitor,PRK,MISP
+punchcomet,FIN8,,MISP
+punk003,puNK-003,PRK,MISP
+punkspider,Akira,,MITRE
+pupa,APT19,CHN,MISP
+purplebravo,Contagious Interview,PRK,MITRE
+purplehaze,PurpleHaze,CHN,MISP
+purpletyphoon,menuPass,CHN,MISP
+purplevallhund,Mustard Tempest,,MISP
+pushcha,Ghostwriter,BLR,MISP
+putterpanda,Putter Panda,CHN,MITRE
+qazteam,APT14,CHN,MISP
+qazwsxshop,k0t,,MISP
+qtfy,QTFY,CHN,MISP
+quadream,Carmine Tsunami,ISR,MISP
+quarian,BackdoorDiplomacy,,MISP
+quedagh,Sandworm Team,RUS,MITRE
+quiltedtiger,Patchwork,IND,MISP
+r00tk1t,R00tK1T,ISR,MISP
+radiopanda,RADIO PANDA,CHN,MISP
+radioserpens,APT39,IRN,MISP
+radium,Lotus Blossom,CHN,MITRE
+rahdit,RaHDit,RUS,MISP
+rancor,Rancor,CHN,MITRE
+rancorgroup,Rancor,CHN,MISP
+rancortaurus,Rancor,CHN,MISP
+ransomedvc,RansomVC,,MISP
+ransomhouse,RansomHouse,,MISP
+ransomhub,RansomHub,,MISP
+ransomvc,RansomVC,,MISP
+raspberrytyphoon,Lotus Blossom,CHN,MITRE
+raspite,Leafminer,,MITRE
+ratpakspider,RATPAK SPIDER,,MISP
+rattlesnake,Sidewinder,IND,MITRE
+ravinecastle,UNC1088,CHN,MISP
+razorcomet,FIN11,,MISP
+razortiger,Sidewinder,IND,MISP
+reaper,APT37,PRK,MITRE
+reapergroup,APT37,PRK,MISP
+rebeljackal,Rebel Jackal,TUN,MISP
+recklessrabbit,Reckless Rabbit,,MISP
+redalpha,RedAlpha,,MISP
+redapollo,menuPass,CHN,MITRE
+redbaldknight,BRONZE BUTLER,CHN,MITRE
+redbeifang,Tonto Team,CHN,MISP
+redcharon,Red Charon,,MISP
+redchimera,WET PANDA,CHN,MISP
+redcurl,RedCurl,,MITRE
+reddelta,Mustang Panda,CHN,MITRE
+reddev10,Earth Lusca,CHN,MISP
+reddev13,HAFNIUM,CHN,MISP
+reddev16,POISON CARP,,MISP
+reddev17,Red Dev 17,CHN,MISP
+reddev18,Red Menshen,CHN,MISP
+reddev3,RedAlpha,,MISP
+reddev4,GALLIUM,CHN,MISP
+reddev61,UTA0178,CHN,MISP
+reddjinn,BlackTech,CHN,MISP
+redecho,RedEcho,,MITRE
+redeyes,APT37,PRK,MISP
+redfly,Redfly,,MISP
+redfoxtrot,DAGGER PANDA,CHN,MISP
+redgolf,RedGolf,CHN,MISP
+redhariasa,BRONZE EDGEWOOD,CHN,MISP
+redhotel,Earth Lusca,CHN,MISP
+redjuliett,RedJuliett,CHN,MISP
+redkelpie,APT41,CHN,MISP
+redkeres,ZIRCONIUM,CHN,MISP
+redkitten,RedKitten,,MISP
+redladon,Leviathan,CHN,MISP
+redlamassu,Calypso,CHN,MISP
+redlich,Mustang Panda,CHN,MITRE
+redlili,Red-Lili,,MISP
+redmenshen,Red Menshen,CHN,MISP
+redmike,Salt Typhoon,CHN,MISP
+rednovember,Storm-2077,CHN,MISP
+rednue,Red Nue,CHN,MISP
+redorthrus,Tropic Trooper,CHN,MISP
+redpegasus,APT9,CHN,MISP
+redphoenix,Threat Group-3390,CHN,MISP
+redsalamander,Lotus Blossom,CHN,MISP
+redsandstorm,VOID MANTICORE,IRN,MITRE
+redscylla,Earth Lusca,CHN,MISP
+redstinger,RedStinger,,MISP
+redsylvan,APT3,CHN,MISP
+redvulture,Ke3chang,CHN,MISP
+redwendigo,DAGGER PANDA,CHN,MISP
+redwolf,RedCurl,,MISP
+ref2924,REF2924,CHN,MISP
+ref5961,REF5961,,MISP
+ref7707,REF7707,CHN,MISP
+ref8801,REF8801,,MISP
+refinedkitten,APT33,IRN,MISP
+remixkitten,APT39,IRN,MITRE
+renegadejackal,APT-C-23,PSE,MISP
+resumelooters,ResumeLooters,,MISP
+retefegang,Operation Emmental,RUS,MISP
+retefegroup,Operation Emmental,RUS,MISP
+returnedlibra,Returned Libra,,MISP
+revengehotels,RevengeHotels,,MISP
+rgbteam,RGB-TEAM,,MISP
+richion,Magic Hound,IRN,MISP
+ricochetchollima,APT37,PRK,MITRE
+riddlespider,RIDDLE SPIDER,,MISP
+ridgecastle,APT20,CHN,MISP
+rippersec,RipperSec,MYS,MISP
+rivercastle,Ke3chang,CHN,MISP
+roamingmantis,Roaming Mantis,,MISP
+roamingmantisgroup,Roaming Mantis,,MISP
+roamingtiger,Roaming Tiger,,MISP
+roasted0ktapus,Scattered Spider,,MITRE
+rocke,Rocke,,MITRE
+rocketkitten,Ajax Security Team,IRN,MITRE
+romcom,RomCom,RUS,MISP
+room155,DarkGaboon,,MISP
+rottentomato,Roaming Tiger,,MISP
+royalapt,Ke3chang,CHN,MITRE
+rtm,RTM,,MITRE
+rubidium,Fox Kitten,IRN,MITRE
+rubycarp,RUBYCARP,ROU,MISP
+rubysleet,Ruby Sleet,PRK,MISP
+ruinousursa,Ember Bear,RUS,MISP
+ruskinet,RuskiNet,RUS,MISP
+russianangryhackersdidit,RaHDit,RUS,MISP
+ruthlessrabbit,Ruthless Rabbit,RUS,MISP
+saadtycoon,Saad Tycoon,,MISP
+saaiwc,DarkPink,,MISP
+saberlion,COBALT JUNO,,MISP
+sabrepanda,SABRE PANDA,CHN,MISP
+saffronrose,Ajax Security Team,IRN,MISP
+sagrid,Storm-0324,,MISP
+saintbear,Saint Bear,RUS,MITRE
+salmontyphoon,APT18,CHN,MISP
+saltedearth,YoroTrooper,KAZ,MISP
+salttyphoon,Salt Typhoon,CHN,MITRE
+saltyspider,SALTY SPIDER,,MISP
+sambaspider,SAMBASPIDER,,MISP
+samuraipanda,APT18,CHN,MISP
+sandcat,SandCat,,MISP
+sandmanapt,Sandman APT,CHN,MISP
+sandscasino,Sands Casino,IRN,MISP
+sandworm,Sandworm Team,RUS,MISP
+sandwormrelic,Sandworm Team,RUS,MISP
+sandwormteam,Sandworm Team,RUS,MITRE
+sangriatempest,FIN7,RUS,MITRE
+sapphiremushroom,APT-C-12,,MISP
+sapphiresleet,APT38,,MITRE
+sarit,Patchwork,IND,MISP
+sathmdafaa,Sath-ı Müdafaa,TUR,MISP
+satintyphoon,APT18,CHN,MISP
+sauron,Strider,USA,MISP
+sayad,Ajax Security Team,IRN,MISP
+scamclub,ScamClub,,MISP
+scandium,APT18,CHN,MISP
+scarab,Scarab,CHN,MISP
+scarcruft,APT37,PRK,MITRE
+scarleteel,SCARLETEEL,,MISP
+scarletmimic,Scarlet Mimic,CHN,MITRE
+scarlettgroup,Scarlettgroup,,MISP
+scarredmanticore,Scarred Manticore,IRN,MISP
+scatteredcanary,Scattered Canary,NGA,MISP
+scatteredlapsushunters,Scattered Lapsus Hunters,,MISP
+scatteredspider,Scattered Spider,,MITRE
+scatteredswine,Scattered Spider,,MISP
+scatterswine,Scattered Spider,,MISP
+scimitar,APT-C-23,PSE,MISP
+screamedjungle,ScreamedJungle,,MISP
+scriptedsparrow,Scripted Sparrow,,MISP
+scullyspider,SCULLY SPIDER,,MISP
+sea,Deadeye Jackal,SYR,MISP
+seaborgium,Star Blizzard,RUS,MITRE
+seaduke,APT29,RUS,MISP
+sealotus,APT32,VNM,MITRE
+searchfire,Putter Panda,CHN,MISP
+seashellblizzard,Sandworm Team,RUS,MITRE
+seaturtle,Sea Turtle,TUR,MITRE
+secretblizzard,Turla,RUS,MITRE
+sectord01nhsc,COBALT KATANA,,MISP
+sectore02,Patchwork,IND,MISP
+sectorj04,TA505,RUS,MISP
+sectorj04group,TA505,RUS,MISP
+sednit,APT28,RUS,MITRE
+seedworm,MuddyWater,IRN,MITRE
+sexi,SEXi,,MISP
+shadowaether015,SHADOW-AETHER-015,,MISP
+shadowbrokers,The Shadow Brokers,,MISP
+shadowbyt3,ShadowByt3$,,MISP
+shadowcampaigns,UNC6619,,MISP
+shadowcrane,Darkhotel,KOR,MISP
+shadowearth053,Shadow-Earth-053,CHN,MISP
+shadowearth065,Earth Sirrush,RUS,MISP
+shadownetwork,Shadow Network,,MISP
+shadowsilk,YoroTrooper,KAZ,MISP
+shadowsyndicate,ShadowSyndicate,,MISP
+shadowvoid042,SHADOW-VOID-042,,MISP
+shadowwater058,TeamPCP,,MITRE
+shadowwater063,SHADOW-WATER-063,BRA,MISP
+shadypanda,ShadyPanda,,MISP
+shadyrat,APT1,CHN,MISP
+shaggypanther,ShaggyPanther,CHN,MISP
+shahidhemmat,Shahid Hemmat,IRN,MISP
+shahidkavehgroup,Cyber Av3ngers,IRN,MISP
+shakthak,TA551,,MISP
+shallowtaurus,DragonOK,CHN,MISP
+shamoongroup,Shamoon Group,IRN,MISP
+sharkspider,SHARK SPIDER,RUS,MISP
+sharpdragon,SharpPanda,CHN,MISP
+sharppanda,SharpPanda,CHN,MISP
+shathak,TA551,,MITRE
+shellcrew,Deep Panda,,MITRE
+shellforce,TeamPCP,,MITRE
+shiiteharvest,DieNet,,MISP
+shinyhunters,ShinyHunters,,MITRE
+shorecastle,Threat Group-3390,CHN,MISP
+shroudedcrossbow,RADIO PANDA,CHN,MISP
+shroudedsnooper,ShroudedSnooper,,MISP
+shuckworm,Gamaredon Group,RUS,MITRE
+siamesekitten,HEXANE,IRN,MITRE
+sicksync,UAC-0020,RUS,MISP
+sidecopy,SideCopy,PAK,MITRE
+sidewinder,Sidewinder,IND,MITRE
+siegedsec,SiegedSec,,MISP
+siesta,Siesta,,MISP
+sig22,Elderwood,CHN,MISP
+sig23,Turla,RUS,MISP
+sig25,Darkhotel,KOR,MISP
+sig27,ItaDuke,,MISP
+sig37,Nazar,,MISP
+sig40,APT28,RUS,MISP
+silence,Silence,,MITRE
+silencegroup,Silence,,MISP
+silentair,SilentAir,CHN,MISP
+silentchollima,Andariel,PRK,MITRE
+silentlibrarian,Silent Librarian,IRN,MITRE
+silentlynx,YoroTrooper,KAZ,MISP
+silentransom,Luna Moth,,MISP
+silentransomgroup,Luna Moth,,MISP
+silicon,Sea Turtle,TUR,MITRE
+silitnetwork,SilitNetwork,,MISP
+silkfinagency,SILKFIN AGENCY,,MISP
+silkparasite,SilkParasite,CHN,MISP
+silkspecter,SilkSpecter,CHN,MISP
+silktyphoon,HAFNIUM,CHN,MITRE
+silverfish,SilverFish,,MISP
+silverfox,Void Arachne,,MISP
+silverterrier,SilverTerrier,NGA,MITRE
+sima,Sima,IRN,MISP
+singingspider,SINGING SPIDER,,MISP
+singularitymd,SingularityMD,,MISP
+sinobi,Sinobi,,MISP
+sixlittlemonkeys,Vicious Panda,CHN,MISP
+skeletonspider,FIN6,,MITRE
+skidsec,SkidSec,,MISP
+skidsecleaks,SkidSec,,MISP
+skipperturla,Turla,RUS,MISP
+slayerkitten,CopyKittens,IRN,MISP
+slime29,SLIME29,CHN,MISP
+slime34,Cinnamon Tempest,CHN,MISP
+slime57,UNC4841,CHN,MISP
+slime88,SLIME88,CHN,MISP
+slingshot,Slingshot,,MISP
+slippynunchucks,SlippyNunchucks,CHN,MISP
+slippyspider,LAPSUS$,,MISP
+slopads,SlopAds,,MISP
+sloppylemming,SloppyLemming,,MISP
+smishingtriad,Smishing Triad,CHN,MISP
+smokesandstorm,CURIUM,IRN,MISP
+smokyspider,SMOKY SPIDER,,MISP
+smugx,SmugX,,MISP
+snake,Turla,RUS,MITRE
+snakecharmer,Earth Longzhi,,MISP
+snakemackerel,APT28,RUS,MITRE
+snakewine,Snake Wine,,MISP
+snblackmeta,Blackmeta,PSE,MISP
+sneakychef,SneakyChef,CHN,MISP
+sneakypanda,Elderwood,CHN,MITRE
+snoopingdragon,GhostNet,,MISP
+snowglobe,SNOWGLOBE,FRA,MISP
+snowsoul,SnowSoul,,MISP
+socialnetworkteam,Ke3chang,CHN,MISP
+sodium,APT18,CHN,MISP
+sofacy,APT28,RUS,MITRE
+solarion,OilRig,IRN,MISP
+solarphoenix,APT29,RUS,MISP
+solarspider,SOLAR SPIDER,,MISP
+solarstorm,APT29,RUS,MITRE
+solntsepek,Solntsepek,RUS,MISP
+songxy,SongXY,,MISP
+sourgum,Caramel Tsunami,,MISP
+sowbug,Sowbug,,MITRE
+sp1d3r,Sp1d3r,,MISP
+spacebears,SpaceBears,RUS,MISP
+spacepirates,Webworm,CHN,MISP
+spamouflagedragon,Dragonbridge,CHN,MISP
+spandextempest,TA505,RUS,MITRE
+sparklinggoblin,SparklingGoblin,,MISP
+sparklingpisces,Kimsuky,PRK,MISP
+spectralkitten,Agrius,IRN,MISP
+sphinxmoth,WildNeutron,,MISP
+spicypanda,SPICY PANDA,CHN,MISP
+spikedwine,SPIKEDWINE,,MISP
+spirecastle,APT41,CHN,MISP
+spirlin,HEXANE,IRN,MITRE
+springdragon,Lotus Blossom,CHN,MITRE
+springtail,Kimsuky,PRK,MITRE
+spritespider,GOLD DUPONT,,MISP
+squidcomet,FIN6,,MISP
+stac4749,STAC4749,,MISP
+stac5143,STAC5143,,MISP
+stac5777,Storm-1811,,MISP
+stalkerpanda,BRONZE BUTLER,CHN,MISP
+stalkertaurus,BRONZE BUTLER,CHN,MISP
+starblizzard,Star Blizzard,RUS,MITRE
+stardustchollima,APT38,,MITRE
+starfraud,Scattered Spider,,MISP
+stargazergoblin,Stargazer Goblin,,MISP
+starryaddax,Starry Addax,,MISP
+statelytaurus,Mustang Panda,CHN,MITRE
+statickitten,MuddyWater,IRN,MITRE
+stealthfalcon,Stealth Falcon,ARE,MITRE
+stealthmangoandtangelo, Stealth Mango and Tangelo ,PAK,MISP
+stellarparticle,APT29,RUS,MISP
+stgroup,Lotus Blossom,CHN,MISP
+stickywerewolf,Angry Likho,RUS,MISP
+stingybasilisk,StingyBasilisk,,MISP
+stonepanda,menuPass,CHN,MITRE
+storm0062,Storm-0062,CHN,MISP
+storm0113,Patched Lightning,,MISP
+storm0133,HEXANE,IRN,MISP
+storm0156,Transparent Tribe,PAK,MISP
+storm0193,Wizard Spider,RUS,MISP
+storm0216,TA2101,RUS,MISP
+storm0230,Wizard Spider,RUS,MISP
+storm0249,Storm-0249,,MISP
+storm0252,Storm-0252,,MISP
+storm0257,Ghostwriter,BLR,MISP
+storm0270,DEV-0270,IRN,MISP
+storm0302,NARWHAL SPIDER,,MISP
+storm0324,Storm-0324,,MISP
+storm0381,Storm-0381,RUS,MISP
+storm0391,Volt Typhoon,CHN,MISP
+storm0473,Storm-0473,KAZ,MISP
+storm0494,Storm-0494,,MISP
+storm0501,Storm-0501,,MITRE
+storm0506,Storm-0506,,MISP
+storm0530,Storm-0530,PRK,MISP
+storm0538,FIN6,,MISP
+storm0539,Storm-0539,,MISP
+storm0558,Storm-0558,CHN,MISP
+storm0569,DEV-0569,,MISP
+storm0587,Saint Bear,RUS,MITRE
+storm0826,Storm-0826,,MISP
+storm0829,Storm-0829,,MISP
+storm0835,Storm-0835,,MISP
+storm0842,VOID MANTICORE,IRN,MISP
+storm0867,Storm-0867,EGY,MISP
+storm0875,Scattered Spider,,MITRE
+storm0900,TA584,,MISP
+storm0919,Flax Typhoon,CHN,MISP
+storm0940,Storm-0940,CHN,MISP
+storm0971,Scattered Spider,,MISP
+storm0978,RomCom,RUS,MISP
+storm1044,Storm-1044,,MISP
+storm1084,Storm-1084,IRN,MISP
+storm1099,Storm-1099,RUS,MISP
+storm1101,Storm-1101,,MISP
+storm1113,Storm-1113,,MISP
+storm1133,Storm-1133,PSE,MISP
+storm1152,Storm-1152,VNM,MISP
+storm1167,Storm-1167,IDN,MISP
+storm1175,Storm-1175,CHN,MISP
+storm1283,Storm-1283,,MISP
+storm1286,Storm-1286,,MISP
+storm1295,Storm-1295,,MISP
+storm1516,Storm-1516,RUS,MISP
+storm1567,Akira,,MISP
+storm1575,Storm-1575,,MISP
+storm1674,Storm-1674,,MISP
+storm1679,Storm-1679,RUS,MISP
+storm1747,Storm-1747,,MISP
+storm1789,Moonstone Sleet,,MITRE
+storm1811,Storm-1811,,MITRE
+storm1837,FlyingYeti,RUS,MISP
+storm1849,Storm-1849,,MISP
+storm1877,Contagious Interview,PRK,MISP
+storm1977,Storm-1977,,MISP
+storm2077,Storm-2077,CHN,MISP
+storm2139,Storm-2139,,MISP
+storm2372,Storm-2372,RUS,MISP
+storm2460,Storm-2460,,MISP
+storm2561,Storm-2561,,MISP
+storm2603,Storm-2603,CHN,MISP
+storm2657,Storm-2657,,MISP
+storm2697,The Gentlemen,,MITRE
+storm2945,Storm-2945,,MISP
+storm2949,Storm-2949,,MISP
+storm2992,Storm-2992,,MISP
+storm3168,JadePuffer,,MISP
+storm3358,Storm-3358,KHM,MISP
+stormcloud,Storm Cloud,CHN,MISP
+strawberrytempest,LAPSUS$,,MITRE
+strider,Strider,USA,MITRE
+strongpity,PROMETHIUM,TUR,MITRE
+strontium,APT28,RUS,MITRE
+stucxteam,StucxTeam,,MISP
+sturgeonfisher,YoroTrooper,KAZ,MISP
+sturgeonphisher,YoroTrooper,KAZ,MISP
+subaat,Gorgon Group,,MISP
+subgroupandariel,Andariel,PRK,MISP
+subgroupbluenoroff,Lazarus Group,PRK,MISP
+suckfly,Suckfly,CHN,MITRE
+sulphur,Putter Panda,CHN,MISP
+summit,Turla,RUS,MISP
+sunglowblizzard,Sunglow Blizzard,RUS,MISP
+sunshopgroup,APT19,CHN,MITRE
+superman,Mofang,CHN,MISP
+svcmondr,APT16,CHN,MISP
+swallowtail,APT28,RUS,MITRE
+swanvector,Swan Vector,,MISP
+sweed,SWEED,,MISP
+swirltyphoon,BRONZE BUTLER,CHN,MISP
+sylhetgangsg,SYLHET GANG-SG,,MISP
+syrianelectronicarmy,Deadeye Jackal,SYR,MISP
+syssphinx,FIN8,,MITRE
+ta2101,TA2101,RUS,MISP
+ta2536,TA2536,NGA,MISP
+ta2541,TA2541,,MITRE
+ta2552,TA2552,,MISP
+ta2719,TA2719,,MISP
+ta2721,Caliente Bandits,,MISP
+ta2722,TA2722,,MISP
+ta2723,TA2723,,MISP
+ta2725,TA2725,,MISP
+ta397,BITTER,IND,MISP
+ta402,TA402,PSE,MISP
+ta404,Lazarus Group,PRK,MISP
+ta406,TA406,PRK,MISP
+ta407,Silent Librarian,IRN,MITRE
+ta410,TA410,,MISP
+ta412,ZIRCONIUM,CHN,MISP
+ta413,Lucky Cat,,MISP
+ta415,APT41,CHN,MISP
+ta416,Mustang Panda,CHN,MITRE
+ta419,TA419,,MISP
+ta421,APT29,RUS,MISP
+ta422,APT28,RUS,MISP
+ta423,Leviathan,CHN,MISP
+ta427,Kimsuky,PRK,MITRE
+ta428,TA428,CHN,MISP
+ta429,menuPass,CHN,MISP
+ta444,TA444,PRK,MISP
+ta445,Ghostwriter,BLR,MISP
+ta446,Star Blizzard,RUS,MITRE
+ta450,MuddyWater,IRN,MITRE
+ta451,APT33,IRN,MISP
+ta452,OilRig,IRN,MITRE
+ta453,Magic Hound,IRN,MITRE
+ta454,APT39,IRN,MISP
+ta455,NIMBUS MANTICORE,IRN,MITRE
+ta4557,FIN6,,MISP
+ta456,CURIUM,IRN,MITRE
+ta4563,Evilnum,,MISP
+ta459,TA459,CHN,MITRE
+ta471,Saint Bear,RUS,MITRE
+ta473,Winter Vivern,RUS,MITRE
+ta482,TA482,TUR,MISP
+ta488,Void Blizzard,RUS,MISP
+ta4900,Silent Librarian,IRN,MISP
+ta4903,TA4903,,MISP
+ta4922,TA4922,CHN,MISP
+ta499,TA499,,MISP
+ta505,TA505,RUS,MITRE
+ta511,Moskalvzapoe,,MISP
+ta516,TA516,,MISP
+ta530,TA530,CHN,MISP
+ta542,MUMMY SPIDER,,MISP
+ta543,Storm-0324,,MISP
+ta544,NARWHAL SPIDER,,MISP
+ta547,TA547,,MISP
+ta551,TA551,,MITRE
+ta554,TA554,,MISP
+ta555,TA555,,MISP
+ta558,TA558,,MISP
+ta569,Mustard Tempest,,MITRE
+ta570,TA570,RUS,MISP
+ta571,TA571,,MISP
+ta575,TA575,,MISP
+ta577,TA577,RUS,MITRE
+ta578,TA578,,MITRE
+ta579,TA579,,MISP
+ta584,TA584,,MISP
+ta800,TA800,,MISP
+ta829,TA829,RUS,MISP
+ta866,TA866,,MISP
+taal,FIN6,,MITRE
+taffetatyphoon,APT26,CHN,MISP
+tag0530,Turla,RUS,MISP
+tag100,Storm-2077,CHN,MISP
+tag112,TAG-112,CHN,MISP
+tag121,Contagious Interview,PRK,MITRE
+tag124,TAG-124,,MISP
+tag140,TAG-140,PAK,MISP
+tag144,APT-C-36,,MITRE
+tag150,GrayBravo,,MISP
+tag22,Earth Lusca,CHN,MITRE
+tag28,TAG-28,CHN,MISP
+tag53,Star Blizzard,RUS,MISP
+tag56,TAG-56,IRN,MISP
+tag63,APT-C-23,PSE,MITRE
+tag70,Winter Vivern,RUS,MISP
+tag74,Tonto Team,CHN,MISP
+taidoor,Taidoor,,MISP
+tailgaterteam,APT17,CHN,MISP
+tantalum,Mustang Panda,CHN,MITRE
+tapaoux,Darkhotel,KOR,MISP
+tapt02,Darkhotel,KOR,MISP
+tapt03,BlackTech,CHN,MISP
+tapt04,Sidewinder,IND,MITRE
+tapt12,APT28,RUS,MISP
+tapt17,BITTER,IND,MITRE
+tarhandishan,Cleaver,IRN,MISP
+tashadowcricket,Operation Shadow Force,CHN,MISP
+taskmasters,TaskMasters,CHN,MISP
+taxoff,Team46,,MISP
+tealkurma,Sea Turtle,TUR,MITRE
+team338,admin@338,CHN,MISP
+team46,Team46,,MISP
+teambear,TeamSpy Crew,RUS,MISP
+teampcp,TeamPCP,,MITRE
+teamspy,TeamSpy Crew,RUS,MISP
+teamspycrew,TeamSpy Crew,RUS,MISP
+teamtnt,TeamTNT,,MITRE
+teamtwiizer,Fail0verflow,,MISP
+teamxecuter,Team-Xecuter,,MISP
+teamxrat,TeamXRat,,MISP
+technetium,APT26,CHN,MISP
+telebots,Sandworm Team,RUS,MITRE
+teleboyi,Teleboyi,CHN,MISP
+tempavengers,APT19,CHN,MISP
+tempbeanie,Ajax Security Team,IRN,MISP
+tempbottle,APT5,CHN,MISP
+temperpanda,admin@338,CHN,MISP
+tempheretic,TEMP_Heretic,CHN,MISP
+temphermit,TEMP.Hermit,PRK,MISP
+temphex,Mustang Panda,CHN,MITRE
+temphippo,Threat Group-3390,CHN,MISP
+tempisotope,Dragonfly,RUS,MITRE
+tempjumper,Leviathan,CHN,MITRE
+tempmixmaster,Wizard Spider,RUS,MITRE
+tempnoble,Sandworm Team,RUS,MISP
+tempoverboard,BlackTech,CHN,MISP
+tempperiscope,Leviathan,CHN,MITRE
+temppittytiger,APT24,CHN,MISP
+tempreaper,APT37,PRK,MITRE
+temptick,BRONZE BUTLER,CHN,MISP
+tempveles,TEMP.Veles,,MITRE
+tempvermin,UAC-0020,RUS,MISP
+tempwarlock,FIN11,,MISP
+tempzagros,MuddyWater,IRN,MITRE
+tempzhenbao,APT21,CHN,MISP
+tenaciouspungsan,Contagious Interview,PRK,MITRE
+tengsnake,Xiaoqiying,CHN,MISP
+terbium,TERBIUM,,MISP
+testpanda,TEST PANDA,CHN,MISP
+tetrisphantom,TetrisPhantom,,MISP
+tg0110,APT3,CHN,MITRE
+tg0416,APT18,CHN,MITRE
+tg1314,Threat Group-1314,,MITRE
+tg2003,FIN13,RUS,MISP
+tg2633,APT41,CHN,MISP
+tg2729,Luna Moth,,MISP
+tg2754,APT12,CHN,MISP
+tg2884scwxctu,COBALT JUNO,,MISP
+tg2889,Cleaver,IRN,MITRE
+tg3390,Threat Group-3390,CHN,MITRE
+tg4127,APT28,RUS,MITRE
+tg4192,Dragonfly,RUS,MITRE
+tg6952,Putter Panda,CHN,MISP
+tg8223,APT1,CHN,MISP
+tgrsta0043,CL-STA-0043,CHN,MISP
+tgrsta1030,UNC6619,,MISP
+th157,Hagga,,MISP
+th163,TA554,,MISP
+th3bug,APT20,CHN,MISP
+thallium,Kimsuky,PRK,MITRE
+thamarreservoir,Ajax Security Team,IRN,MISP
+thebigbang,The Big Bang,,MISP
+thedarkoverlord,TheDarkOverlord,,MISP
+thedukes,APT29,RUS,MITRE
+thegentlemen,The Gentlemen,,MITRE
+thegorgongroup,Gorgon Group,,MISP
+thehatman,TheHatman,,MISP
+thelamberts,Longhorn,USA,MISP
+themask,Careto,ESP,MISP
+theshadowbrokers,The Shadow Brokers,,MISP
+thewhitecompany,The White Company,,MITRE
+thewizards,TheWizards,,MISP
+thieflibra,Watchdog,,MISP
+thirstygemini,Patchwork,IND,MISP
+thor,VantaCore,UKR,MISP
+threatactor888,Threat Actor 888,,MISP
+threatgroup0110,APT3,CHN,MITRE
+threatgroup0416,APT18,CHN,MITRE
+threatgroup1314,Threat Group-1314,,MITRE
+threatgroup2889,Cleaver,IRN,MITRE
+threatgroup3390,Threat Group-3390,CHN,MITRE
+threatgroup4127,APT28,RUS,MITRE
+threatsec,Threatsec,,MISP
+thrip,Lotus Blossom,CHN,MITRE
+tianwu,TianWu,CHN,MISP
+tick,BRONZE BUTLER,CHN,MITRE
+tickcastle,BRONZE BUTLER,CHN,MISP
+tidecastle,ZIRCONIUM,CHN,MISP
+tidrone,TIDRONE,CHN,MISP
+tildedteam,Equation Group,USA,MISP
+tiltedtemple,Threat Group-3390,CHN,MISP
+timberworm,Ajax Security Team,IRN,MISP
+tinwoodlawn,APT32,VNM,MISP
+tinyspider,TINY SPIDER,,MISP
+tmplapis,Transparent Tribe,PAK,MISP
+toddycat,ToddyCat,,MITRE
+tontoteam,Tonto Team,CHN,MITRE
+topgear,Blackgear,CHN,MISP
+tortoiseshell,CURIUM,IRN,MITRE
+toxcarcyberteam,TOXCAR CYBER TEAM,,MISP
+toxicpanda,TOXIC PANDA,CHN,MISP
+tracerkitten,TRACER KITTEN,IRN,MISP
+tradertraitor,TraderTraitor,PRK,MISP
+transparenttribe,Transparent Tribe,PAK,MITRE
+travelingspider,TRAVELING SPIDER,,MISP
+trickbotllc,Wizard Spider,RUS,MISP
+trident,DAGGER PANDA,CHN,MISP
+tridentlocker,TridentLocker,,MISP
+tridentursa,Gamaredon Group,RUS,MISP
+triplestrength,TRIPLESTRENGTH,,MISP
+tropicalscorpius,Void Rabisu,,MISP
+tropictrooper,Tropic Trooper,CHN,MITRE
+tsarteam,APT28,RUS,MITRE
+tsb,The Shadow Brokers,,MISP
+tstark,Tstark,CHN,MISP
+tungstenbridge,Darkhotel,KOR,MISP
+tunisiancyberarmy,Corsair Jackal,TUN,MISP
+tunnelsnake,TunnelSnake,CHN,MISP
+tunnelspider,TA2101,RUS,MISP
+tunnelvision,Magic Hound,IRN,MISP
+turbinepanda,APT26,CHN,MISP
+turkhackteam,TurkHackTeam,TUR,MISP
+turla,Turla,RUS,MITRE
+turlarelic,Turla,RUS,MISP
+twilltyphoon,Mustang Panda,CHN,MITRE
+twistedkitten,OilRig,IRN,MISP
+twistedspider,TA2101,RUS,MISP
+twoforone,PLATINUM,,MISP
+twosailjunk,TwoSail Junk,,MISP
+twotailedscorpion,APT-C-23,PSE,MITRE
+uac0001,APT28,RUS,MISP
+uac0003,Turla,RUS,MISP
+uac0006,UAC-0006,,MISP
+uac0010,Gamaredon Group,RUS,MISP
+uac0020,UAC-0020,RUS,MISP
+uac0024,Turla,RUS,MISP
+uac0028,APT28,RUS,MISP
+uac0029,APT29,RUS,MISP
+uac0050,UAC-0050,,MISP
+uac0056,Saint Bear,RUS,MITRE
+uac0057,Ghostwriter,BLR,MISP
+uac0063,UAC-0063,,MISP
+uac0082,Sandworm Team,RUS,MISP
+uac0094,UAC-0094,RUS,MISP
+uac0099,UAC-0099,,MISP
+uac0100,XakNet,RUS,MISP
+uac0102,UAC-0102,,MISP
+uac0106,XakNet,RUS,MISP
+uac0109,Zarya,RUS,MISP
+uac0113,Sandworm Team,RUS,MISP
+uac0114,Winter Vivern,RUS,MITRE
+uac0118,UAC-0118,,MISP
+uac0144,Turla,RUS,MISP
+uac0145,Sandworm Team,RUS,MISP
+uac0149,UAC-0149,,MISP
+uac0154,UAC-0154,,MISP
+uac0184,UAC-0184,,MISP
+uac0185,UAC-0185,,MISP
+uac0190,Void Blizzard,RUS,MISP
+uac0194,UAC-0194,RUS,MISP
+uac0215,UAC-0215,,MISP
+uac0219,UAC-0219,,MISP
+uac0226,UAC-0226,,MISP
+uac0227,UAC-0227,,MISP
+uac0239,UAC-0239,,MISP
+uac0241,UAC-0241,,MISP
+uac0245,UAC-0245,RUS,MISP
+uac0255,Cyber Serp,RUS,MISP
+uat10147,UAT-10147,CHN,MISP
+uat10362,UAT-10362,,MISP
+uat10608,UAT-10608,,MISP
+uat11473,UAT-11473,,MISP
+uat11795,UAT-11795,RUS,MISP
+uat4356,Storm-1849,,MISP
+uat5394,UAT-5394,PRK,MISP
+uat5647,RomCom,RUS,MISP
+uat5918,UAT-5918,,MISP
+uat6275,UAT-6275,,MISP
+uat6382,UAT-6382,CHN,MISP
+uat7237,UAT-7237,CHN,MISP
+uat7290,DAGGER PANDA,CHN,MISP
+uat7810,UAT-7810,CHN,MISP
+uat8099,UAT-8099,CHN,MISP
+uat8302,UAT-8302,CHN,MISP
+uat8616,UAT-8616,,MISP
+uat8837,UAT-8837,CHN,MISP
+uat9244,UAT-9244,CHN,MISP
+uat9686,UAT-9686,CHN,MISP
+uat9921,UAT-9921,CHN,MISP
+uca,Ukrainian Cyber Alliance,UKR,MISP
+uglyface,Careto,ESP,MISP
+ukrainiancyberalliance,Ukrainian Cyber Alliance,UKR,MISP
+unc1069,UNC1069,PRK,MISP
+unc1088,UNC1088,CHN,MISP
+unc1151,Ghostwriter,BLR,MISP
+unc1326,Sea Turtle,TUR,MISP
+unc1530,HEXANE,IRN,MISP
+unc1543,Mustard Tempest,,MITRE
+unc1549,NIMBUS MANTICORE,IRN,MITRE
+unc1720,AppleJeus,PRK,MITRE
+unc1860,UNC1860,IRN,MISP
+unc1878,Wizard Spider,RUS,MITRE
+unc1945,LightBasin,,MISP
+unc2053,Wizard Spider,RUS,MISP
+unc215,UNC215,CHN,MISP
+unc2165,Indrik Spider,RUS,MITRE
+unc2198,TA2101,RUS,MISP
+unc2286,Salt Typhoon,CHN,MISP
+unc2428,Agrius,IRN,MISP
+unc2447,UNC2447,,MISP
+unc2452,APT29,RUS,MITRE
+unc2465,UNC2465,,MISP
+unc2529,UNC2529,,MISP
+unc2565,UNC2565,,MISP
+unc2589,Ember Bear,RUS,MITRE
+unc2630,APT5,CHN,MITRE
+unc2659,UNC2659,,MISP
+unc2717,UNC2717,CHN,MISP
+unc2814,UNC2814,CHN,MISP
+unc2849,Storm-0473,KAZ,MISP
+unc2970,UNC2970,PRK,MISP
+unc302,BRONZE SPRING,CHN,MISP
+unc3236,Volt Typhoon,CHN,MITRE
+unc3524,APT29,RUS,MITRE
+unc3569,UNC3569,CHN,MISP
+unc3661,LAPSUS$,,MISP
+unc3742,Curious Gorge,CHN,MISP
+unc3886,UNC3886,CHN,MITRE
+unc3890,UNC3890,IRN,MISP
+unc3944,Scattered Spider,,MITRE
+unc3973,UNC3973,,MISP
+unc4057,Star Blizzard,RUS,MISP
+unc4191,UNC4191,CHN,MISP
+unc4210,Turla,RUS,MISP
+unc4221,UAC-0185,,MISP
+unc4393,Storm-1811,,MISP
+unc4453,POLONIUM,LBN,MISP
+unc4487,UNC4487,,MISP
+unc4536,UNC4536,,MISP
+unc4540,UNC4540,CHN,MISP
+unc4736,AppleJeus,PRK,MITRE
+unc4841,UNC4841,CHN,MISP
+unc4899,TraderTraitor,PRK,MISP
+unc4990,UNC4990,ITA,MISP
+unc5174,UNC5174,,MISP
+unc5221,UTA0178,CHN,MISP
+unc5266,UNC5266,,MISP
+unc5267,Contagious Interview,PRK,MISP
+unc5291,UNC5291,,MISP
+unc5325,UNC5325,CHN,MISP
+unc5330,UNC5330,CHN,MISP
+unc5337,UNC5337,CHN,MISP
+unc5342,UNC5342,PRK,MISP
+unc5356,CryptoChameleon,,MISP
+unc5454,Earth Lamia,CHN,MISP
+unc5537,UNC5537,,MISP
+unc5669,BREEZE COMET,,MISP
+unc5820,UNC5820,,MISP
+unc6032,UNC6032,VNM,MISP
+unc6040,UNC6040,,MISP
+unc6148,UNC6148,,MISP
+unc6201,UNC6201,CHN,MISP
+unc6240,ShinyHunters,,MITRE
+unc6293,UNC6293,RUS,MISP
+unc6353,UNC6353,,MISP
+unc6384,Mustang Panda,CHN,MITRE
+unc6395,UNC6395,,MISP
+unc6426,UNC6426,,MISP
+unc6485,UNC6485,,MISP
+unc6508,UNC6508,CHN,MISP
+unc6619,UNC6619,,MISP
+unc6671,UNC6671,,MISP
+unc6691,UNC6691,,MISP
+unc6692,UNC6692,,MISP
+unc6748,UNC6748,RUS,MISP
+unc6780,TeamPCP,,MITRE
+unc7017,UNC7017,,MISP
+unc7228,UNC7228,,MISP
+unc757,Fox Kitten,IRN,MITRE
+unc788,APT42,IRN,MISP
+unc902,FIN11,,MISP
+unc94,Aoqin Dragon,CHN,MISP
+unc961,Prophet Spider,,MISP
+unfadingseahaze,Unfading Sea Haze,CHN,MISP
+ung0002,UNG0002,,MISP
+ung0901,UNG0901,,MISP
+unionpanda,UNION PANDA,CHN,MISP
+unionspider,UNION SPIDER,RUS,MISP
+unit121,Lazarus Group,PRK,MISP
+unit8200,Unit 8200,ISR,MISP
+unitedcybercaliphate,Cyber Caliphate Army,,MISP
+unkacademicflare,UNK_AcademicFlare,RUS,MISP
+unkdroppitch,UNK_DropPitch,,MISP
+unkfistbump,UNK_FistBump,,MISP
+unknowngroup901,UNG0901,,MISP
+unkremoterogue,UNK_RemoteRogue,RUS,MISP
+unksparkycarp,UNK_SparkyCarp,,MISP
+unksteadysplit,Mustang Panda,CHN,MISP
+unnamedactor,Unnamed Actor,CHN,MISP
+unnamedgroup,[Unnamed group],,MISP
+unsolicitedbooker,UnsolicitedBooker,CHN,MISP
+ups,APT3,CHN,MISP
+upsteam,APT3,CHN,MITRE
+uroburos,Turla,RUS,MISP
+urpage,Urpage,,MISP
+usdod,USDoD,,MISP
+usersec,UserSec,RUS,MISP
+uta0178,UTA0178,CHN,MISP
+uta0218,UTA0218,,MISP
+uta0352,UTA0352,RUS,MISP
+uta0355,UTA0355,RUS,MISP
+uta0388,UTA0388,CHN,MISP
+uta0533,UTA0533,,MISP
+uta0576,UTA0576,,MISP
+uteus,UNC5174,,MISP
+utgq008,UTG-Q-008,,MISP
+utgq010,UTG-Q-010,,MISP
+uuc,Cyber Caliphate Army,,MISP
+v0idix,V0idix,,MISP
+vanguardpanda,Volt Typhoon,CHN,MITRE
+vanillatempest,Vanilla Tempest,RUS,MISP
+vantacore,VantaCore,UKR,MISP
+vaporpanda,Vapor Panda,CHN,MISP
+vault78,[Vault 7/8],,MISP
+vedalia,Opal Sleet,PRK,MISP
+velvetant,Velvet Ant,,MITRE
+velvetchollima,Kimsuky,PRK,MITRE
+velvettempest,Velvet Tempest,,MISP
+vengefulkitten,Moses Staff,IRN,MISP
+vengefulwolf,DarkGaboon,,MISP
+venom,TIDRONE,CHN,MISP
+venomousbear,Turla,RUS,MITRE
+venomspider,VENOM SPIDER,,MISP
+venus121,APT37,PRK,MISP
+vermin,UAC-0020,RUS,MISP
+verminrelic,UAC-0020,RUS,MISP
+vertigopanda,Mustang Panda,CHN,MISP
+vexatioustemper,Vapor Panda,CHN,MISP
+viceleaker,ViceLeaker,,MISP
+viceroytiger,Patchwork,IND,MISP
+vicesociety,Vanilla Tempest,RUS,MISP
+vicespider,Vanilla Tempest,RUS,MISP
+viciouspanda,Vicious Panda,CHN,MISP
+vicioustrap,ViciousTrap,,MISP
+vikingdom,Viking Jackal,ARE,MISP
+vikingjackal,Viking Jackal,ARE,MISP
+vikingspider,VIKING SPIDER,,MISP
+violettyphoon,ZIRCONIUM,CHN,MITRE
+violinpanda,APT20,CHN,MISP
+vixenpanda,Ke3chang,CHN,MITRE
+voidarachne,Void Arachne,,MISP
+voidbalaur,Void Balaur,,MISP
+voidbanshee,Void Banshee,,MISP
+voidblizzard,Void Blizzard,RUS,MISP
+voiddokkaebi,Contagious Interview,PRK,MISP
+voidlinkoperator,UAT-9921,CHN,MISP
+voidmanticore,VOID MANTICORE,IRN,MITRE
+voidrabisu,Void Rabisu,,MISP
+volatilecedar,Volatile Cedar,LBN,MITRE
+volcanictimber,Volatile Cedar,LBN,MISP
+volttyphoon,Volt Typhoon,CHN,MITRE
+voltzite,Volt Typhoon,CHN,MITRE
+voodoobear,Sandworm Team,RUS,MITRE
+vovan,TA499,,MISP
+voyeur,Magic Kitten,IRN,MISP
+vulzsec,VulzSecTeam,IDN,MISP
+vulzsecteam,VulzSecTeam,IDN,MISP
+wagemole,Contagious Interview,PRK,MISP
+wanderingspider,GOLD REBELLION,,MISP
+warppanda,WARP PANDA,CHN,MISP
+wassonite,Wassonite,PRK,MISP
+watchdog,Watchdog,,MISP
+waterbakunawa,Water Bakunawa,,MISP
+waterbarghest,Water Barghest,,MISP
+waterbug,Turla,RUS,MITRE
+watercurupira,Water Curupira,,MISP
+watergalura,Water Galura,,MITRE
+watergamayun,Water Gamayun,RUS,MISP
+waterkurita,Water Kurita,,MISP
+waterlabbu,Water Labbu,,MISP
+watermakara,Water Makara,,MISP
+waterorthrus,Water Orthrus,,MISP
+waterplum,Contagious Interview,PRK,MISP
+watersaci,Water Saci,BRA,MISP
+watersigbin,Water Sigbin,CHN,MISP
+webmasters,Deep Panda,,MITRE
+websiic,ToddyCat,,MISP
+webworm,Webworm,CHN,MISP
+weedsec,WeedSec,,MISP
+wekby,APT18,CHN,MISP
+weredevils,WeRedEvils,ISR,MISP
+wetpanda,WET PANDA,CHN,MISP
+whisperspider,Silence,,MITRE
+whitearmor,Whitearmor,,MISP
+whitebear,Turla,RUS,MITRE
+whitecobra,WhiteCobra,,MISP
+whitedev115,GOLD REBELLION,,MISP
+whitedev9,Lucky Cat,,MISP
+whitefly,Whitefly,,MITRE
+whitegiant,FIN6,,MISP
+whoishackingteam,Lazarus Group,PRK,MISP
+whoisteam,Andariel,PRK,MISP
+wickedpanda,APT41,CHN,MITRE
+wickedspider,APT41,CHN,MISP
+wildcard,WildCard,,MISP
+wildcomet,FIN7,RUS,MISP
+wildneutron,WildNeutron,,MISP
+wildpressure,WildPressure,,MISP
+windigo,Windigo,,MITRE
+windshift,Windshift,,MITRE
+windyphoenix,Windshift,,MISP
+winetempest,PARINACOTA,,MISP
+winnti,APT41,CHN,MISP
+winntigroup,Winnti Group,,MITRE
+winterflounder,Gamaredon Group,RUS,MISP
+wintervivern,Winter Vivern,RUS,MITRE
+wip19,WIP19,CHN,MISP
+wirte,WIRTE,PSE,MITRE
+wispteam,APT18,CHN,MISP
+wisteriatsunami,Wisteria Tsunami,,MISP
+witchetty,Witchetty,CHN,MISP
+wizardspider,Wizard Spider,RUS,MITRE
+wolfspider,FIN4,ROU,MISP
+worok,Worok,CHN,MISP
+wraith,Turla,RUS,MISP
+xaknet,XakNet,RUS,MISP
+xcatze,Xcatze,,MISP
+xdspy,XDSpy,,MISP
+xenotime,TEMP.Veles,,MITRE
+xhuntcampaignpaloalto,COBALT KATANA,,MISP
+xiaoqiying,Xiaoqiying,CHN,MISP
+xinxin,XinXin,CHN,MISP
+xuanyegroup,Xuanye Group,,MISP
+yanbiangang,Yanbian Gang,,MISP
+yellowliderc,CURIUM,IRN,MITRE
+yellownabu,Silent Librarian,IRN,MISP
+yorotrooper,YoroTrooper,KAZ,MISP
+yttrium,APT29,RUS,MITRE
+zarya,Zarya,RUS,MISP
+zawoo,ZaWoo,,MISP
+zawooteam,ZaWoo,,MISP
+zeffsec,ZeffSec,,MISP
+zeffsecurity,ZeffSec,,MISP
+zerobytes,ZeroBytes,FRA,MISP
+zerosevengroup,ZeroSevenGroup,,MISP
+zigzaghail,Darkhotel,KOR,MITRE
+zinc,Lazarus Group,PRK,MITRE
+zincemerson,Patchwork,IND,MISP
+ziptoken,Threat Group-3390,CHN,MISP
+zirconium,ZIRCONIUM,CHN,MITRE
+zombiespider,ZOMBIE SPIDER,,MISP
+zoopark,ZooPark,,MISP
+zpentest,Z-Pentest Alliance,RUS,MISP
+zpentestalliance,Z-Pentest Alliance,RUS,MISP

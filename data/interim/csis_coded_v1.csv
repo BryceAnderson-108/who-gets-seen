@@ -1,0 +1,1094 @@
+item_id,entry_date,csis_rule,perp_states_rule,rule_reason,csis_state,perp_states,coded_by
+0001,2024-03-01,1,IRN,state named next to actor wording,1,IRN,rule
+0002,2024-03-01,1,RUS,state named next to actor wording,1,RUS,rule
+0003,2024-03-01,1,IND,state named next to actor wording,1,IND,rule
+0004,2024-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+0005,2024-03-01,0,,no attribution wording,0,,rule
+0006,2024-03-01,1,RUS,state named next to actor wording,1,RUS,rule
+0007,2024-03-01,0,,no attribution wording,0,,rule
+0008,2024-03-01,1,RUS,state named next to actor wording,1,RUS,rule
+0009,2024-02-01,1,RUS,state named next to actor wording,1,RUS,rule
+0010,2024-02-01,undecided,CHN;GBR;IND,mixed or weak signals,undecided,CHN;GBR;IND,rule
+0011,2024-02-01,0,,no attribution wording,0,,rule
+0012,2024-02-01,1,IRN,state named next to actor wording,1,IRN,rule
+0013,2024-02-01,undecided,FRA,mixed or weak signals,undecided,FRA,rule
+0014,2024-02-01,1,CHN,state named next to actor wording,1,CHN,rule
+0015,2024-01-01,0,,no attribution wording,0,,rule
+0016,2024-01-01,1,RUS,state named next to actor wording,1,RUS,rule
+0017,2024-01-01,1,RUS,state named next to actor wording,1,RUS,rule
+0018,2024-01-01,1,RUS,state named next to actor wording,1,RUS,rule
+0019,2024-01-01,1,RUS,state named next to actor wording,1,RUS,rule
+0020,2024-01-01,undecided,RUS;UKR,mixed or weak signals,undecided,RUS;UKR,rule
+0021,2023-12-01,1,ISR,state named next to actor wording,1,ISR,rule
+0022,2023-12-01,1,UKR,state named next to actor wording,1,UKR,rule
+0023,2023-12-01,1,RUS,state named next to actor wording,1,RUS,rule
+0024,2023-12-01,1,UKR,state-link wording 'military intelligence' with named state,1,UKR,rule
+0025,2023-11-01,1,CHN,state named next to actor wording,1,CHN,rule
+0026,2023-11-01,1,CHN,state named next to actor wording,1,CHN,rule
+0027,2023-11-01,1,CHN,state named next to actor wording,1,CHN,rule
+0028,2023-11-01,0,,no attribution wording,0,,rule
+0029,2023-11-01,1,RUS,state named next to actor wording,1,RUS,rule
+0030,2023-11-01,undecided,CHN,mixed or weak signals,undecided,CHN,rule
+0031,2023-10-01,undecided,,mixed or weak signals,undecided,,rule
+0032,2023-10-01,undecided,IND;IRN;ISR;RUS,mixed or weak signals,undecided,IND;IRN;ISR;RUS,rule
+0033,2023-10-01,0,,"criminal/hacktivist wording 'hacktivist', no state",0,,rule
+0034,2023-10-01,1,VNM,state named next to actor wording,1,VNM,rule
+0035,2023-10-01,1,CHN,state named next to actor wording,1,CHN,rule
+0036,2023-10-01,1,PRK,state-link wording 'intelligence (service|agency|officers)' with named state,1,PRK,rule
+0037,2023-09-01,undecided,IND,mixed or weak signals,undecided,IND,rule
+0038,2023-09-01,1,IRN,state named next to actor wording,1,IRN,rule
+0039,2023-09-01,1,CHN,state-link wording 'state[- ]sponsored' with named state,1,CHN,rule
+0040,2023-09-01,0,,no attribution wording,0,,rule
+0041,2023-09-01,0,,"criminal/hacktivist wording 'criminal', no state",0,,rule
+0042,2023-09-01,1,UKR,state named next to actor wording,1,UKR,rule
+0043,2023-09-01,undecided,RUS;UKR,mixed or weak signals,undecided,RUS;UKR,rule
+0044,2023-09-01,undecided,RUS;UKR,mixed or weak signals,undecided,RUS;UKR,rule
+0045,2023-09-01,1,CHN,state named next to actor wording,1,CHN,rule
+0046,2023-09-01,1,RUS,state named next to actor wording,1,RUS,rule
+0047,2023-09-01,undecided,DEU;KAZ;RUS,mixed or weak signals,undecided,DEU;KAZ;RUS,rule
+0048,2023-09-01,1,CHN,state named next to actor wording,1,CHN,rule
+0049,2023-09-01,0,,no attribution wording,0,,rule
+0050,2023-09-01,undecided,IND;PAK,mixed or weak signals,undecided,IND;PAK,rule
+0051,2023-09-01,1,RUS,state named next to actor wording,1,RUS,rule
+0052,2023-09-01,undecided,RUS,mixed or weak signals,undecided,RUS,rule
+0053,2023-08-01,undecided,RUS;UKR,mixed or weak signals,undecided,RUS;UKR,rule
+0054,2023-08-01,undecided,GBR;USA,mixed or weak signals,undecided,GBR;USA,rule
+0055,2023-08-01,undecided,CHN,mixed or weak signals,undecided,CHN,rule
+0056,2023-08-01,undecided,RUS,mixed or weak signals,undecided,RUS,rule
+0057,2023-08-01,undecided,RUS;UKR,mixed or weak signals,undecided,RUS;UKR,rule
+0058,2023-08-01,1,CHN,state named next to actor wording,1,CHN,rule
+0059,2023-08-01,1,UKR,state named next to actor wording,1,UKR,rule
+0060,2023-08-01,undecided,CHN;IND;PAK;RUS;UKR,mixed or weak signals,undecided,CHN;IND;PAK;RUS;UKR,rule
+0061,2023-08-01,1,PRK,state named next to actor wording,1,PRK,rule
+0062,2023-08-01,1,IND,state named next to actor wording,1,IND,rule
+0063,2023-08-01,1,BLR,state named next to actor wording,1,BLR,rule
+0064,2023-08-01,1,CHN,state named next to actor wording,1,CHN,rule
+0065,2023-08-01,1,IRN,state named next to actor wording,1,IRN,rule
+0066,2023-08-01,1,RUS;UKR,state-link wording '\bgru\b' with named state,1,RUS;UKR,rule
+0067,2023-08-01,1,RUS,state named next to actor wording,1,RUS,rule
+0068,2023-08-01,1,CHN,state named next to actor wording,1,CHN,rule
+0069,2023-08-01,1,CHN,state named next to actor wording,1,CHN,rule
+0070,2023-08-01,1,RUS,state-link wording 'military intelligence' with named state,1,RUS,rule
+0071,2023-08-01,1,RUS,state named next to actor wording,1,RUS,rule
+0072,2023-08-01,1,PRK,state named next to actor wording,1,PRK,rule
+0073,2023-07-01,undecided,CHN;USA,mixed or weak signals,undecided,CHN;USA,rule
+0074,2023-07-01,undecided,RUS,mixed or weak signals,undecided,RUS,rule
+0075,2023-07-01,1,RUS,state named next to actor wording,1,RUS,rule
+0076,2023-07-01,0,,no attribution wording,0,,rule
+0077,2023-07-01,1,RUS,state named next to actor wording,1,RUS,rule
+0078,2023-07-01,1,RUS,state named next to actor wording,1,RUS,rule
+0079,2023-07-01,1,KOR,state named next to actor wording,1,KOR,rule
+0080,2023-07-01,1,CHN,state named next to actor wording,1,CHN,rule
+0081,2023-07-01,1,CHN,state named next to actor wording,1,CHN,rule
+0082,2023-07-01,1,RUS,state named next to actor wording,1,RUS,rule
+0083,2023-07-01,1,RUS,state named next to actor wording,1,RUS,rule
+0084,2023-06-01,1,RUS,state-link wording '\bfsb\b' with named state,1,RUS,rule
+0085,2023-06-01,1,PAK,state named next to actor wording,1,PAK,rule
+0086,2023-06-01,undecided,RUS;UKR,mixed or weak signals,undecided,RUS;UKR,rule
+0087,2023-06-01,undecided,RUS;USA,mixed or weak signals,undecided,RUS;USA,rule
+0088,2023-06-01,0,,no attribution wording,0,,rule
+0089,2023-06-01,1,RUS,state named next to actor wording,1,RUS,rule
+0090,2023-06-01,1,PRK,state named next to actor wording,1,PRK,rule
+0091,2023-06-01,1,UKR,state named next to actor wording,1,UKR,rule
+0092,2023-06-01,1,RUS,state-link wording '\bfsb\b' with named state,1,RUS,rule
+0093,2023-05-01,1,CHN,state named next to actor wording,1,CHN,rule
+0094,2023-05-01,1,CHN,state named next to actor wording,1,CHN,rule
+0095,2023-05-01,1,CHN,state named next to actor wording,1,CHN,rule
+0096,2023-05-01,1,RUS,state named next to actor wording,1,RUS,rule
+0097,2023-05-01,undecided,IND,mixed or weak signals,undecided,IND,rule
+0098,2023-05-01,undecided,RUS;UKR,mixed or weak signals,undecided,RUS;UKR,rule
+0099,2023-05-01,undecided,RUS;UKR,mixed or weak signals,undecided,RUS;UKR,rule
+0100,2023-04-01,1,ISR,state named next to actor wording,1,ISR,rule
+0101,2023-04-01,undecided,RUS;UKR;USA,mixed or weak signals,undecided,RUS;UKR;USA,rule
+0102,2023-04-01,1,IRN,state-link wording 'state[- ]linked' with named state,1,IRN,rule
+0103,2023-04-01,undecided,CHN;KOR,mixed or weak signals,undecided,CHN;KOR,rule
+0104,2023-04-01,1,PRK,state named next to actor wording,1,PRK,rule
+0105,2023-04-01,1,CHN,state named next to actor wording,1,CHN,rule
+0106,2023-04-01,1,RUS,state named next to actor wording,1,RUS,rule
+0107,2023-04-01,1,PRK,state named next to actor wording,1,PRK,rule
+0108,2023-04-01,undecided,ISR,mixed or weak signals,undecided,ISR,rule
+0109,2023-04-01,1,RUS,state-link wording '\bgru\b' with named state,1,RUS,rule
+0110,2023-04-01,1,PRK,state named next to actor wording,1,PRK,rule
+0111,2023-03-01,1,RUS,state named next to actor wording,1,RUS,rule
+0112,2023-03-01,1,VNM,state named next to actor wording,1,VNM,rule
+0113,2023-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+0114,2023-03-01,undecided,CHN;PAK;SAU,mixed or weak signals,undecided,CHN;PAK;SAU,rule
+0115,2023-03-01,0,,no attribution wording,0,,rule
+0116,2023-03-01,1,PRK,state named next to actor wording,1,PRK,rule
+0117,2023-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+0118,2023-03-01,1,RUS,state named next to actor wording,1,RUS,rule
+0119,2023-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+0120,2023-03-01,1,RUS,state named next to actor wording,1,RUS,rule
+0121,2023-02-01,1,RUS,state named next to actor wording,1,RUS,rule
+0122,2023-02-01,1,RUS,state named next to actor wording,1,RUS,rule
+0123,2023-02-01,1,RUS,state named next to actor wording,1,RUS,rule
+0124,2023-02-01,1,PRK,state named next to actor wording,1,PRK,rule
+0125,2023-02-01,1,RUS,state named next to actor wording,1,RUS,rule
+0126,2023-02-01,undecided,IRN,mixed or weak signals,undecided,IRN,rule
+0127,2023-02-01,1,IRN,state-link wording 'intelligence (service|agency|officers)' with named state,1,IRN,rule
+0128,2023-02-01,undecided,BHR;IRN,mixed or weak signals,undecided,BHR;IRN,rule
+0129,2023-02-01,1,IRN,state-link wording 'state[- ]sponsored' with named state,1,IRN,rule
+0130,2023-02-01,0,,no attribution wording,0,,rule
+0131,2023-02-01,1,CHN,state named next to actor wording,1,CHN,rule
+0132,2023-01-01,1,RUS,state named next to actor wording,1,RUS,rule
+0133,2023-01-01,undecided,USA,mixed or weak signals,undecided,USA,rule
+0134,2023-01-01,1,RUS,state named next to actor wording,1,RUS,rule
+0135,2023-01-01,undecided,IRN;USA,mixed or weak signals,undecided,IRN;USA,rule
+0136,2023-01-01,0,,no attribution wording,0,,rule
+0137,2023-01-01,1,IRN,state named next to actor wording,1,IRN,rule
+0138,2023-01-01,0,,no attribution wording,0,,rule
+0139,2023-01-01,0,,no attribution wording,0,,rule
+0140,2023-01-01,0,,no attribution wording,0,,rule
+0141,2022-12-01,1,CHN,state named next to actor wording,1,CHN,rule
+0142,2022-12-01,0,,no attribution wording,0,,rule
+0143,2022-12-01,0,,no attribution wording,0,,rule
+0144,2022-12-01,1,RUS,state named next to actor wording,1,RUS,rule
+0145,2022-12-01,1,IRN,state named next to actor wording,1,IRN,rule
+0146,2022-12-01,0,,no attribution wording,0,,rule
+0147,2022-12-01,1,RUS,state named next to actor wording,1,RUS,rule
+0148,2022-12-01,1,IRN,state named next to actor wording,1,IRN,rule
+0149,2022-12-01,1,RUS,state named next to actor wording,1,RUS,rule
+0150,2022-12-01,0,,no attribution wording,0,,rule
+0151,2022-12-01,undecided,RUS,mixed or weak signals,undecided,RUS,rule
+0152,2022-12-01,1,CHN,state named next to actor wording,1,CHN,rule
+0153,2022-12-01,1,CHN,state named next to actor wording,1,CHN,rule
+0154,2022-12-01,1,USA,state named next to actor wording,1,USA,rule
+0155,2022-11-01,undecided,IND,mixed or weak signals,undecided,IND,rule
+0156,2022-11-01,1,RUS,state-link wording '\bgru\b' with named state,1,RUS,rule
+0157,2022-11-01,1,BHR,state named next to actor wording,1,BHR,rule
+0158,2022-11-01,1,IRN,state-link wording 'government[- ]sponsored' with named state,1,IRN,rule
+0159,2022-11-01,0,,no attribution wording,0,,rule
+0160,2022-11-01,1,IND,state named next to actor wording,1,IND,rule
+0161,2022-11-01,1,CHN,state-link wording 'state[- ]sponsored' with named state,1,CHN,rule
+0162,2022-11-01,0,,no attribution wording,0,,rule
+0163,2022-11-01,0,,no attribution wording,0,,rule
+0164,2022-11-01,1,IND,state named next to actor wording,1,IND,rule
+0165,2022-11-01,1,CHN,state named next to actor wording,1,CHN,rule
+0166,2022-11-01,1,CHN,state named next to actor wording,1,CHN,rule
+0167,2022-10-01,0,,no attribution wording,0,,rule
+0168,2022-10-01,undecided,RUS;UKR,mixed or weak signals,undecided,RUS;UKR,rule
+0169,2022-10-01,1,RUS,state named next to actor wording,1,RUS,rule
+0170,2022-10-01,1,RUS,state named next to actor wording,1,RUS,rule
+0171,2022-10-01,1,RUS,state named next to actor wording,1,RUS,rule
+0172,2022-10-01,undecided,,mixed or weak signals,undecided,,rule
+0173,2022-09-01,1,IRN,state named next to actor wording,1,IRN,rule
+0174,2022-09-01,0,,no attribution wording,0,,rule
+0175,2022-09-01,1,RUS,state named next to actor wording,1,RUS,rule
+0176,2022-09-01,0,,no attribution wording,0,,rule
+0177,2022-09-01,1,USA,agency named as the actor,1,USA,rule
+0178,2022-09-01,undecided,IRN,mixed or weak signals,undecided,IRN,rule
+0179,2022-09-01,undecided,MEX;USA,mixed or weak signals,undecided,MEX;USA,rule
+0180,2022-09-01,1,RUS,state-link wording 'intelligence (service|agency|officers)' with named state,1,RUS,rule
+0181,2022-08-01,0,,no attribution wording,0,,rule
+0182,2022-08-01,undecided,,mixed or weak signals,undecided,,rule
+0183,2022-08-01,1,RUS,state named next to actor wording,1,RUS,rule
+0184,2022-08-01,1,RUS,state named next to actor wording,1,RUS,rule
+0185,2022-08-01,1,RUS,state named next to actor wording,1,RUS,rule
+0186,2022-08-01,0,,no attribution wording,0,,rule
+0187,2022-08-01,undecided,GBR;RUS,mixed or weak signals,undecided,GBR;RUS,rule
+0188,2022-08-01,undecided,RUS,mixed or weak signals,undecided,RUS,rule
+0189,2022-08-01,0,,no attribution wording,0,,rule
+0190,2022-08-01,1,CHN,state named next to actor wording,1,CHN,rule
+0191,2022-07-01,1,IND,state named next to actor wording,1,IND,rule
+0192,2022-07-01,undecided,IRN,mixed or weak signals,undecided,IRN,rule
+0193,2022-07-01,undecided,CHN,mixed or weak signals,undecided,CHN,rule
+0194,2022-07-01,undecided,CHN,mixed or weak signals,undecided,CHN,rule
+0195,2022-07-01,undecided,GBR,mixed or weak signals,undecided,GBR,rule
+0196,2022-07-01,undecided,RUS,mixed or weak signals,undecided,RUS,rule
+0197,2022-07-01,0,,no attribution wording,0,,rule
+0198,2022-07-01,1,RUS,state named next to actor wording,1,RUS,rule
+0199,2022-07-01,undecided,CHN;USA,mixed or weak signals,undecided,CHN;USA,rule
+0200,2022-06-01,1,RUS,state named next to actor wording,1,RUS,rule
+0201,2022-06-01,1,CHN,state named next to actor wording,1,CHN,rule
+0202,2022-06-01,1,ISR,state named next to actor wording,1,ISR,rule
+0203,2022-06-01,undecided,IRN,mixed or weak signals,undecided,IRN,rule
+0204,2022-06-01,1,CHN,state named next to actor wording,1,CHN,rule
+0205,2022-06-01,undecided,CHN,mixed or weak signals,undecided,CHN,rule
+0206,2022-06-01,1,IRN;ISR,state-link wording '(attributed|attribute[sd]?) (the attack |it )?to' with named state,1,IRN;ISR,rule
+0207,2022-06-01,1,CHN,state named next to actor wording,1,CHN,rule
+0208,2022-06-01,1,USA,state named next to actor wording,1,USA,rule
+0209,2022-06-01,undecided,DEU,mixed or weak signals,undecided,DEU,rule
+0210,2022-06-01,1,RUS,state-link wording '(attributed|attribute[sd]?) (the attack |it )?to' with named state,1,RUS,rule
+0211,2022-05-01,undecided,IRN,mixed or weak signals,undecided,IRN,rule
+0212,2022-05-01,1,IRN,state-link wording '(attributed|attribute[sd]?) (the attack |it )?to' with named state,1,IRN,rule
+0213,2022-05-01,undecided,ETH,mixed or weak signals,undecided,ETH,rule
+0214,2022-05-01,0,,no attribution wording,0,,rule
+0215,2022-05-01,1,CHN,state named next to actor wording,1,CHN,rule
+0216,2022-05-01,1,RUS,state-link wording 'state[- ]sponsored' with named state,1,RUS,rule
+0217,2022-05-01,1,RUS,state named next to actor wording,1,RUS,rule
+0218,2022-04-01,undecided,RUS;UKR,mixed or weak signals,undecided,RUS;UKR,rule
+0219,2022-04-01,1,RUS,state named next to actor wording,1,RUS,rule
+0220,2022-04-01,undecided,IRN,mixed or weak signals,undecided,IRN,rule
+0221,2022-04-01,1,RUS,state named next to actor wording,1,RUS,rule
+0222,2022-04-01,undecided,,mixed or weak signals,undecided,,rule
+0223,2022-04-01,1,PRK,state named next to actor wording,1,PRK,rule
+0224,2022-04-01,0,,no attribution wording,0,,rule
+0225,2022-04-01,1,PRK,state named next to actor wording,1,PRK,rule
+0226,2022-04-01,0,,no attribution wording,0,,rule
+0227,2022-04-01,1,UKR,state named next to actor wording,1,UKR,rule
+0228,2022-04-01,1,IND,state-link wording '\bpla\b' with named state,1,IND,rule
+0229,2022-04-01,undecided,IRN;ISR;RUS;USA,mixed or weak signals,undecided,IRN;ISR;RUS;USA,rule
+0230,2022-04-01,1,RUS;UKR,state-link wording '\bgru\b' with named state,1,RUS;UKR,rule
+0231,2022-04-01,1,RUS;USA,state-link wording '\bgru\b' with named state,1,RUS;USA,rule
+0232,2022-04-01,1,RUS,agency named as the actor,1,RUS,rule
+0233,2022-04-01,undecided,UKR,mixed or weak signals,undecided,UKR,rule
+0234,2022-03-01,0,,no attribution wording,0,,rule
+0235,2022-03-01,1,UKR,state named next to actor wording,1,UKR,rule
+0236,2022-03-01,undecided,RUS,mixed or weak signals,undecided,RUS,rule
+0237,2022-03-01,0,,no attribution wording,0,,rule
+0238,2022-03-01,undecided,BLR;CHN;RUS;UKR;USA,mixed or weak signals,undecided,BLR;CHN;RUS;UKR;USA,rule
+0239,2022-03-01,1,CHN,state-link wording 'government[- ]backed' with named state,1,CHN,rule
+0240,2022-03-01,1,RUS,state named next to actor wording,1,RUS,rule
+0241,2022-03-01,0,,no attribution wording,0,,rule
+0242,2022-03-01,1,CHN,state-link wording 'linked to the \w+ (government|military|state)' with named state,1,CHN,rule
+0243,2022-03-01,1,ISR,state named next to actor wording,1,ISR,rule
+0244,2022-02-01,1,PRK,state-link wording 'government[- ]backed' with named state,1,PRK,rule
+0245,2022-02-01,undecided,RUS;UKR,mixed or weak signals,undecided,RUS;UKR,rule
+0246,2022-02-01,undecided,CHN;USA,mixed or weak signals,undecided,CHN;USA,rule
+0247,2022-02-01,1,GBR,state-link wording '\bgru\b' with named state,1,GBR,rule
+0248,2022-02-01,undecided,CHN;USA,mixed or weak signals,undecided,CHN;USA,rule
+0249,2022-02-01,1,PAK,state named next to actor wording,1,PAK,rule
+0250,2022-02-01,1,IRN,state named next to actor wording,1,IRN,rule
+0251,2022-02-01,1,RUS,state-link wording 'state[- ]sponsored' with named state,1,RUS,rule
+0252,2022-02-01,1,RUS,state named next to actor wording,1,RUS,rule
+0253,2022-02-01,undecided,,mixed or weak signals,undecided,,rule
+0254,2022-02-01,1,PRK,state named next to actor wording,1,PRK,rule
+0255,2022-02-01,1,CHN,state named next to actor wording,1,CHN,rule
+0256,2022-02-01,0,,no attribution wording,0,,rule
+0257,2022-01-01,1,CHN,state named next to actor wording,1,CHN,rule
+0258,2022-01-01,undecided,PRK,mixed or weak signals,undecided,PRK,rule
+0259,2022-01-01,1,RUS,state named next to actor wording,1,RUS,rule
+0260,2022-01-01,0,,no attribution wording,0,,rule
+0261,2022-01-01,0,,no attribution wording,0,,rule
+0262,2022-01-01,1,CHN,state named next to actor wording,1,CHN,rule
+0263,2022-01-01,undecided,IRN,mixed or weak signals,undecided,IRN,rule
+0264,2022-01-01,1,UKR,state named next to actor wording,1,UKR,rule
+0265,2022-01-01,undecided,ISR,mixed or weak signals,undecided,ISR,rule
+0266,2022-01-01,undecided,RUS,mixed or weak signals,undecided,RUS,rule
+0267,2021-12-01,0,,no attribution wording,0,,rule
+0268,2021-12-01,1,CHN,state-link wording 'state[- ]sponsored' with named state,1,CHN,rule
+0269,2021-12-01,undecided,IND,mixed or weak signals,undecided,IND,rule
+0270,2021-12-01,0,,no attribution wording,0,,rule
+0271,2021-12-01,1,PRK,state named next to actor wording,1,PRK,rule
+0272,2021-12-01,1,CHN,state named next to actor wording,1,CHN,rule
+0273,2021-12-01,1,RUS,state named next to actor wording,1,RUS,rule
+0274,2021-11-01,1,RUS,state named next to actor wording,1,RUS,rule
+0275,2021-11-01,undecided,USA,mixed or weak signals,undecided,USA,rule
+0276,2021-11-01,1,CHN,state-link wording 'intelligence (service|agency|officers)' with named state,1,CHN,rule
+0277,2021-11-01,1,CHN,state named next to actor wording,1,CHN,rule
+0278,2021-11-01,undecided,GBR,mixed or weak signals,undecided,GBR,rule
+0279,2021-11-01,0,,no attribution wording,0,,rule
+0280,2021-11-01,0,,no attribution wording,0,,rule
+0281,2021-10-01,1,CHN,state named next to actor wording,1,CHN,rule
+0282,2021-10-01,0,,no attribution wording,0,,rule
+0283,2021-10-01,1,IRN,state named next to actor wording,1,IRN,rule
+0284,2021-10-01,0,,no attribution wording,0,,rule
+0285,2021-10-01,undecided,ISR,mixed or weak signals,undecided,ISR,rule
+0286,2021-10-01,1,RUS,agency named as the actor,1,RUS,rule
+0287,2021-09-01,1,CHN,state-link wording 'state[- ]linked' with named state,1,CHN,rule
+0288,2021-09-01,undecided,RUS;USA,mixed or weak signals,undecided,RUS;USA,rule
+0289,2021-09-01,undecided,IRN;ISR,mixed or weak signals,undecided,IRN;ISR,rule
+0290,2021-09-01,1,CHN,state named next to actor wording,1,CHN,rule
+0291,2021-09-01,0,,no attribution wording,0,,rule
+0292,2021-09-01,undecided,PRK;USA,mixed or weak signals,undecided,PRK;USA,rule
+0293,2021-09-01,0,,no attribution wording,0,,rule
+0294,2021-09-01,undecided,CHN,mixed or weak signals,undecided,CHN,rule
+0295,2021-09-01,0,,no attribution wording,0,,rule
+0296,2021-09-01,undecided,CHN,mixed or weak signals,undecided,CHN,rule
+0297,2021-08-01,undecided,BLR,mixed or weak signals,undecided,BLR,rule
+0298,2021-08-01,undecided,IRN,mixed or weak signals,undecided,IRN,rule
+0299,2021-08-01,1,RUS,state named next to actor wording,1,RUS,rule
+0300,2021-08-01,undecided,RUS,mixed or weak signals,undecided,RUS,rule
+0301,2021-08-01,1,CHN,state-link wording '(attributed|attribute[sd]?) (the attack |it )?to' with named state,1,CHN,rule
+0302,2021-08-01,0,,no attribution wording,0,,rule
+0303,2021-08-01,1,CHN,state named next to actor wording,1,CHN,rule
+0304,2021-07-01,undecided,CHN;USA,mixed or weak signals,undecided,CHN;USA,rule
+0305,2021-07-01,0,,no attribution wording,0,,rule
+0306,2021-07-01,undecided,SAU,mixed or weak signals,undecided,SAU,rule
+0307,2021-07-01,undecided,CHN,mixed or weak signals,undecided,CHN,rule
+0308,2021-07-01,1,CHN,state named next to actor wording,1,CHN,rule
+0309,2021-07-01,0,,no attribution wording,0,,rule
+0310,2021-07-01,1,IND,state named next to actor wording,1,IND,rule
+0311,2021-07-01,0,,no attribution wording,0,,rule
+0312,2021-07-01,1,CHN,state-link wording 'state[- ]sponsored' with named state,1,CHN,rule
+0313,2021-07-01,1,USA,state named next to actor wording,1,USA,rule
+0314,2021-07-01,undecided,RUS,mixed or weak signals,undecided,RUS,rule
+0315,2021-07-01,undecided,CHN,mixed or weak signals,undecided,CHN,rule
+0316,2021-07-01,undecided,IRN,mixed or weak signals,undecided,IRN,rule
+0317,2021-07-01,1,RUS,state named next to actor wording,1,RUS,rule
+0318,2021-07-01,1,RUS,state named next to actor wording,1,RUS,rule
+0319,2021-06-01,undecided,RUS,mixed or weak signals,undecided,RUS,rule
+0320,2021-06-01,1,CHN,state named next to actor wording,1,CHN,rule
+0321,2021-06-01,1,IRN,state named next to actor wording,1,IRN,rule
+0322,2021-06-01,1,CHN,state named next to actor wording,1,CHN,rule
+0323,2021-06-01,1,RUS,state-link wording 'intelligence (service|agency|officers)' with named state,1,RUS,rule
+0324,2021-06-01,1,USA,state-link wording '\bgru\b' with named state,1,USA,rule
+0325,2021-06-01,undecided,RUS;USA,mixed or weak signals,undecided,RUS;USA,rule
+0326,2021-06-01,undecided,RUS,mixed or weak signals,undecided,RUS,rule
+0327,2021-06-01,1,RUS,state named next to actor wording,1,RUS,rule
+0328,2021-06-01,undecided,GBR,mixed or weak signals,undecided,GBR,rule
+0329,2021-06-01,undecided,USA,mixed or weak signals,undecided,USA,rule
+0330,2021-06-01,1,RUS,state-link wording 'intelligence (service|agency|officers)' with named state,1,RUS,rule
+0331,2021-05-01,0,,no attribution wording,0,,rule
+0332,2021-05-01,1,PRK,state named next to actor wording,1,PRK,rule
+0333,2021-05-01,1,RUS,state-link wording '(attributed|attribute[sd]?) (the attack |it )?to' with named state,1,RUS,rule
+0334,2021-05-01,0,,no attribution wording,0,,rule
+0335,2021-05-01,1,PRK,state named next to actor wording,1,PRK,rule
+0336,2021-05-01,1,RUS,state named next to actor wording,1,RUS,rule
+0337,2021-05-01,undecided,ARE;CHN;DEU;FRA;GBR;IND,mixed or weak signals,undecided,ARE;CHN;DEU;FRA;GBR;IND,rule
+0338,2021-05-01,1,RUS,state-link wording '(attributed|attribute[sd]?) (the attack |it )?to' with named state,1,RUS,rule
+0339,2021-05-01,0,,no attribution wording,0,,rule
+0340,2021-05-01,0,,no attribution wording,0,,rule
+0341,2021-05-01,1,CHN,state named next to actor wording,1,CHN,rule
+0342,2021-04-01,undecided,DEU,mixed or weak signals,undecided,DEU,rule
+0343,2021-04-01,1,CHN,state-link wording 'linked to the \w+ (government|military|state)' with named state,1,CHN,rule
+0344,2021-04-01,0,,no attribution wording,0,,rule
+0345,2021-04-01,1,RUS,state named next to actor wording,1,RUS,rule
+0346,2021-04-01,0,,no attribution wording,0,,rule
+0347,2021-04-01,1,CHN,state-link wording 'state[- ]backed' with named state,1,CHN,rule
+0348,2021-04-01,undecided,GBR,mixed or weak signals,undecided,GBR,rule
+0349,2021-04-01,1,RUS,state-link wording 'government[- ]sponsored' with named state,1,RUS,rule
+0350,2021-04-01,1,CHN,state named next to actor wording,1,CHN,rule
+0351,2021-04-01,undecided,FRA,mixed or weak signals,undecided,FRA,rule
+0352,2021-04-01,0,,no attribution wording,0,,rule
+0353,2021-04-01,1,CHN,state named next to actor wording,1,CHN,rule
+0354,2021-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+0355,2021-03-01,1,PRK,state named next to actor wording,1,PRK,rule
+0356,2021-03-01,1,IRN,state named next to actor wording,1,IRN,rule
+0357,2021-03-01,1,RUS,state named next to actor wording,1,RUS,rule
+0358,2021-03-01,0,,no attribution wording,0,,rule
+0359,2021-03-01,1,RUS,state named next to actor wording,1,RUS,rule
+0360,2021-03-01,undecided,USA,mixed or weak signals,undecided,USA,rule
+0361,2021-03-01,1,USA,agency named as the actor,1,USA,rule
+0362,2021-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+0363,2021-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+0364,2021-03-01,1,RUS,state named next to actor wording,1,RUS,rule
+0365,2021-03-01,1,RUS,state-link wording 'intelligence (service|agency|officers)' with named state,1,RUS,rule
+0366,2021-03-01,1,RUS,state-link wording '\bfsb\b' with named state,1,RUS,rule
+0367,2021-03-01,1,RUS,state named next to actor wording,1,RUS,rule
+0368,2021-03-01,1,IRN,state named next to actor wording,1,IRN,rule
+0369,2021-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+0370,2021-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+0371,2021-02-01,0,,"criminal/hacktivist wording 'criminal', no state",0,,rule
+0372,2021-02-01,1,PRK,state named next to actor wording,1,PRK,rule
+0373,2021-02-01,1,CHN,state named next to actor wording,1,CHN,rule
+0374,2021-02-01,1,RUS,state named next to actor wording,1,RUS,rule
+0375,2021-02-01,1,VNM,state-link wording 'linked to the \w+ (government|military|state)' with named state,1,VNM,rule
+0376,2021-02-01,undecided,RUS;UKR,mixed or weak signals,undecided,RUS;UKR,rule
+0377,2021-02-01,1,PRK,state named next to actor wording,1,PRK,rule
+0378,2021-02-01,1,IRN,state named next to actor wording,1,IRN,rule
+0379,2021-02-01,1,PRK,state named next to actor wording,1,PRK,rule
+0380,2021-02-01,1,IRN,state named next to actor wording,1,IRN,rule
+0381,2021-02-01,1,RUS,state named next to actor wording,1,RUS,rule
+0382,2021-02-01,1,IND,state named next to actor wording,1,IND,rule
+0383,2021-02-01,0,,"criminal/hacktivist wording 'criminal', no state",0,,rule
+0384,2021-02-01,0,,no attribution wording,0,,rule
+0385,2021-02-01,1,IRN,state named next to actor wording,1,IRN,rule
+0386,2021-01-01,undecided,ARE;EGY;GBR;ISR;LBN;SAU,mixed or weak signals,undecided,ARE;EGY;GBR;ISR;LBN;SAU,rule
+0387,2021-01-01,1,PRK,state named next to actor wording,1,PRK,rule
+0388,2021-01-01,1,IND,state named next to actor wording,1,IND,rule
+0389,2021-01-01,0,,no attribution wording,0,,rule
+0390,2021-01-01,1,CHN,state-link wording 'linked to the \w+ (government|military|state)' with named state,1,CHN,rule
+0391,2020-12-01,1,PRK,state named next to actor wording,1,PRK,rule
+0392,2020-12-01,0,,no attribution wording,0,,rule
+0393,2020-12-01,1,IRN,state named next to actor wording,1,IRN,rule
+0394,2020-12-01,1,CHN,state named next to actor wording,1,CHN,rule
+0395,2020-12-01,1,CHN,state named next to actor wording,1,CHN,rule
+0396,2020-12-01,1,SAU,state-link wording 'government[- ]sponsored' with named state,1,SAU,rule
+0397,2020-12-01,1,FRA,state named next to actor wording,1,FRA,rule
+0398,2020-12-01,1,IRN,state named next to actor wording,1,IRN,rule
+0399,2020-12-01,1,PAK,state-link wording 'state[- ]sponsored' with named state,1,PAK,rule
+0400,2020-12-01,1,VNM,state-link wording 'state[- ]sponsored' with named state,1,VNM,rule
+0401,2020-12-01,1,CHN,state named next to actor wording,1,CHN,rule
+0402,2020-12-01,0,,no attribution wording,0,,rule
+0403,2020-12-01,1,RUS,state named next to actor wording,1,RUS,rule
+0404,2020-12-01,undecided,ISR,mixed or weak signals,0,,llm
+0405,2020-12-01,1,USA,state-link wording 'state[- ]sponsored' with named state,1,USA,rule
+0406,2020-12-01,undecided,,mixed or weak signals,U,,llm
+0407,2020-11-01,undecided,CHN,mixed or weak signals,0,,llm
+0408,2020-11-01,undecided,MEX,mixed or weak signals,0,,llm
+0409,2020-11-01,1,PRK,state named next to actor wording,1,PRK,rule
+0410,2020-11-01,1,CHN,state named next to actor wording,1,CHN,rule
+0411,2020-11-01,1,CHN,state named next to actor wording,1,CHN,rule
+0412,2020-11-01,1,PRK,state named next to actor wording,1,PRK,rule
+0413,2020-11-01,1,PRK,state named next to actor wording,1,PRK,rule
+0414,2020-11-01,undecided,IND,mixed or weak signals,0,,llm
+0415,2020-11-01,1,VNM,state named next to actor wording,1,VNM,rule
+0416,2020-11-01,1,USA,agency named as the actor,1,USA,rule
+0417,2020-11-01,undecided,TUR,mixed or weak signals,0,,llm
+0418,2020-10-01,undecided,GBR;IND;RUS;USA,mixed or weak signals,0,,llm
+0419,2020-10-01,1,USA,state named next to actor wording,1,USA,rule
+0420,2020-10-01,1,CHN,state-link wording 'state[- ]sponsored' with named state,1,CHN,rule
+0421,2020-10-01,undecided,IND,mixed or weak signals,0,,llm
+0422,2020-10-01,1,RUS,state named next to actor wording,1,RUS,rule
+0423,2020-10-01,1,IRN,state named next to actor wording,1,IRN,rule
+0424,2020-10-01,undecided,TUR,mixed or weak signals,0,,llm
+0425,2020-10-01,1,PRK,state named next to actor wording,1,PRK,rule
+0426,2020-10-01,1,RUS,state named next to actor wording,1,RUS,rule
+0427,2020-10-01,1,PRK,state named next to actor wording,1,PRK,rule
+0428,2020-10-01,1,IRN,state named next to actor wording,1,IRN,rule
+0429,2020-10-01,1,IRN,state named next to actor wording,1,IRN,rule
+0430,2020-10-01,1,CHN,state named next to actor wording,1,CHN,rule
+0431,2020-10-01,1,RUS,state-link wording 'military intelligence' with named state,1,RUS,rule
+0432,2020-10-01,1,FRA;RUS;UKR;USA,state-link wording '\bgru\b' with named state,1,RUS,llm
+0433,2020-10-01,undecided,IRN,mixed or weak signals,0,,llm
+0434,2020-10-01,undecided,RUS;USA,mixed or weak signals,1,USA,llm
+0435,2020-10-01,undecided,USA,mixed or weak signals,0,,llm
+0436,2020-10-01,1,USA,state named next to actor wording,1,USA,rule
+0437,2020-10-01,1,CHN,state named next to actor wording,1,CHN,rule
+0438,2020-10-01,1,IRN,state named next to actor wording,1,IRN,rule
+0439,2020-10-01,0,,no attribution wording,0,,rule
+0440,2020-10-01,undecided,,mixed or weak signals,U,,llm
+0441,2020-10-01,0,,no attribution wording,0,,rule
+0442,2020-10-01,0,,no attribution wording,0,,rule
+0443,2020-10-01,1,PRK,state named next to actor wording,1,PRK,rule
+0444,2020-09-01,undecided,USA,mixed or weak signals,0,,llm
+0445,2020-09-01,undecided,FRA,mixed or weak signals,0,,llm
+0446,2020-09-01,1,RUS,state named next to actor wording,1,RUS,rule
+0447,2020-09-01,1,CHN,state named next to actor wording,1,CHN,rule
+0448,2020-09-01,1,IRN,state named next to actor wording,1,IRN,rule
+0449,2020-09-01,1,USA,state named next to actor wording,1,USA,rule
+0450,2020-09-01,undecided,DEU,mixed or weak signals,0,,llm
+0451,2020-09-01,1,CHN,state-link wording 'intelligence (service|agency|officers)' with named state,1,CHN,rule
+0452,2020-09-01,1,IRN,state named next to actor wording,1,IRN,rule
+0453,2020-09-01,1,USA,state named next to actor wording,1,USA,rule
+0454,2020-09-01,0,,no attribution wording,0,,rule
+0455,2020-09-01,0,,no attribution wording,0,,rule
+0456,2020-09-01,1,RUS,state named next to actor wording,1,RUS,rule
+0457,2020-08-01,1,PRK,state named next to actor wording,1,PRK,rule
+0458,2020-08-01,1,IRN,state-link wording 'on behalf of the \w+ (government|state)' with named state,1,IRN,rule
+0459,2020-08-01,0,,no attribution wording,0,,rule
+0460,2020-08-01,1,PRK,state named next to actor wording,1,PRK,rule
+0461,2020-08-01,1,PAK,state named next to actor wording,1,PAK,rule
+0462,2020-08-01,1,RUS,state named next to actor wording,1,RUS,rule
+0463,2020-08-01,1,CHN,state named next to actor wording,1,CHN,rule
+0464,2020-08-01,1,CHN,state named next to actor wording,1,CHN,rule
+0465,2020-08-01,1,PRK,state named next to actor wording,1,PRK,rule
+0466,2020-08-01,1,IRN,state named next to actor wording,1,IRN,rule
+0467,2020-08-01,1,PAK,state named next to actor wording,1,PAK,rule
+0468,2020-08-01,1,CHN,state named next to actor wording,1,CHN,rule
+0469,2020-08-01,1,RUS,state named next to actor wording,1,RUS,rule
+0470,2020-07-01,undecided,ISR,mixed or weak signals,0,,llm
+0471,2020-07-01,1,CHN,state-link wording 'state[- ]sponsored' with named state,1,CHN,rule
+0472,2020-07-01,1,USA,state named next to actor wording,1,USA,rule
+0473,2020-07-01,1,RUS,state named next to actor wording,1,RUS,rule
+0474,2020-07-01,1,CHN,state named next to actor wording,1,CHN,rule
+0475,2020-07-01,undecided,RUS,mixed or weak signals,1,USA,llm
+0476,2020-06-01,undecided,CHN,mixed or weak signals,1,CHN,llm
+0477,2020-06-01,undecided,SYR;TUR,mixed or weak signals,U,,llm
+0478,2020-06-01,undecided,CHN,mixed or weak signals,0,,llm
+0479,2020-06-01,undecided,IND,mixed or weak signals,0,,llm
+0480,2020-06-01,1,ISR,state named next to actor wording,1,ISR,rule
+0481,2020-06-01,1,PRK,state named next to actor wording,1,PRK,rule
+0482,2020-06-01,0,,no attribution wording,0,,rule
+0483,2020-06-01,1,IND,state named next to actor wording,1,IND,rule
+0484,2020-06-01,1,PRK,state named next to actor wording,1,PRK,rule
+0485,2020-05-01,undecided,DEU;GBR,mixed or weak signals,0,,llm
+0486,2020-05-01,1,RUS,state-link wording '\bgru\b' with named state,1,RUS,rule
+0487,2020-05-01,1,RUS,agency named as the actor,1,RUS,rule
+0488,2020-05-01,0,,"criminal/hacktivist wording 'criminal', no state",0,,rule
+0489,2020-05-01,1,IRN,state named next to actor wording,1,IRN,rule
+0490,2020-05-01,1,CHN,state named next to actor wording,1,CHN,rule
+0491,2020-05-01,0,,no attribution wording,0,,rule
+0492,2020-05-01,1,USA,state-link wording 'linked to the \w+ (government|military|state)' with named state,1,USA,rule
+0493,2020-05-01,1,CHN,state named next to actor wording,1,CHN,rule
+0494,2020-05-01,1,IRN,state named next to actor wording,1,IRN,rule
+0495,2020-05-01,0,,no attribution wording,0,,rule
+0496,2020-05-01,1,ISR,state named next to actor wording,1,ISR,rule
+0497,2020-05-01,1,CHN,agency named as the actor,1,CHN,rule
+0498,2020-05-01,0,,no attribution wording,0,,rule
+0499,2020-04-01,1,VNM,state named next to actor wording,1,VNM,rule
+0500,2020-04-01,1,RUS,state named next to actor wording,1,RUS,rule
+0501,2020-04-01,1,IRN,state named next to actor wording,1,IRN,rule
+0502,2020-04-01,1,CHN,state named next to actor wording,1,CHN,rule
+0503,2020-04-01,1,VNM,state named next to actor wording,1,VNM,rule
+0504,2020-04-01,0,,no attribution wording,0,,rule
+0505,2020-04-01,1,RUS,state named next to actor wording,1,RUS,rule
+0506,2020-04-01,1,CHN,state-link wording 'state[- ]sponsored' with named state,1,CHN,rule
+0507,2020-04-01,1,IRN,state-link wording 'government[- ]backed' with named state,1,IRN,rule
+0508,2020-03-01,1,PRK,state named next to actor wording,1,PRK,rule
+0509,2020-03-01,1,KOR,state named next to actor wording,1,KOR,rule
+0510,2020-03-01,undecided,SAU,mixed or weak signals,0,,llm
+0511,2020-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+0512,2020-03-01,undecided,IRN,mixed or weak signals,U,,llm
+0513,2020-03-01,0,,no attribution wording,0,,rule
+0514,2020-03-01,undecided,CHN,mixed or weak signals,1,USA,llm
+0515,2020-02-01,1,PRK,state named next to actor wording,1,PRK,rule
+0516,2020-02-01,undecided,MEX,mixed or weak signals,0,,llm
+0517,2020-02-01,undecided,USA,mixed or weak signals,0,,llm
+0518,2020-02-01,0,,no attribution wording,0,,rule
+0519,2020-02-01,1,CHN,state-link wording 'government[- ]backed' with named state,1,CHN,rule
+0520,2020-02-01,undecided,IRN,mixed or weak signals,0,,llm
+0521,2020-01-01,1,IRN,state named next to actor wording,1,IRN,rule
+0522,2020-01-01,0,,no attribution wording,0,,rule
+0523,2020-01-01,1,TUR,state named next to actor wording,1,TUR,rule
+0524,2020-01-01,1,CHN,state named next to actor wording,1,CHN,rule
+0525,2020-01-01,undecided,USA,mixed or weak signals,U,,llm
+0526,2020-01-01,1,RUS,state named next to actor wording,1,RUS,rule
+0527,2020-01-01,1,PAK,state named next to actor wording,1,PAK,rule
+0528,2020-01-01,0,,no attribution wording,0,,rule
+0529,2019-12-01,undecided,BHR;IRN,mixed or weak signals,1,IRN,llm
+0530,2019-12-01,1,PRK,state named next to actor wording,1,PRK,rule
+0531,2019-12-01,1,CHN,state-link wording 'state[- ]sponsored' with named state,1,CHN,rule
+0532,2019-12-01,1,CHN,state named next to actor wording,1,CHN,rule
+0533,2019-12-01,0,,no attribution wording,0,,rule
+0534,2019-12-01,undecided,IRN,mixed or weak signals,U,,llm
+0535,2019-12-01,1,VNM,state-link wording 'state[- ]sponsored' with named state,1,VNM,rule
+0536,2019-12-01,1,RUS,state named next to actor wording,1,RUS,rule
+0537,2019-11-01,1,RUS,state named next to actor wording,1,RUS,rule
+0538,2019-11-01,1,IRN,state named next to actor wording,1,IRN,rule
+0539,2019-11-01,undecided,GBR,mixed or weak signals,0,,llm
+0540,2019-10-01,undecided,ISR,mixed or weak signals,U,,llm
+0541,2019-10-01,1,RUS,state-link wording 'state[- ]sponsored' with named state,1,RUS,rule
+0542,2019-10-01,undecided,IND;PRK,mixed or weak signals,1,PRK,llm
+0543,2019-10-01,1,PRK,state named next to actor wording,1,PRK,rule
+0544,2019-10-01,1,GBR,agency named as the actor,1,GBR,rule
+0545,2019-10-01,1,RUS,state named next to actor wording,1,RUS,rule
+0546,2019-10-01,1,IRN,state named next to actor wording,1,IRN,rule
+0547,2019-10-01,1,CHN,state named next to actor wording,1,CHN,rule
+0548,2019-10-01,1,CHN,state-link wording 'government[- ]sponsored' with named state,1,CHN,rule
+0549,2019-10-01,1,MAR,state named next to actor wording,1,MAR,rule
+0550,2019-10-01,1,RUS,state-link wording 'state[- ]sponsored' with named state,1,RUS,rule
+0551,2019-10-01,1,CHN,state named next to actor wording,1,CHN,rule
+0552,2019-10-01,1,IRN,state named next to actor wording,1,IRN,rule
+0553,2019-10-01,1,CHN,state-link wording 'state[- ]sponsored' with named state,1,CHN,rule
+0554,2019-10-01,1,EGY,state named next to actor wording,1,EGY,rule
+0555,2019-10-01,1,CHN,state named next to actor wording,1,CHN,rule
+0556,2019-09-01,1,IRN,state named next to actor wording,1,IRN,rule
+0557,2019-09-01,0,,no attribution wording,0,,rule
+0558,2019-09-01,1,CHN,state-link wording 'state[- ]sponsored' with named state,1,CHN,rule
+0559,2019-09-01,1,RUS,state named next to actor wording,1,RUS,rule
+0560,2019-09-01,1,CHN,state named next to actor wording,1,CHN,rule
+0561,2019-09-01,1,PRK,state named next to actor wording,1,PRK,rule
+0562,2019-09-01,1,IRN,state named next to actor wording,1,IRN,rule
+0563,2019-09-01,1,USA,state named next to actor wording,1,USA,rule
+0564,2019-08-01,undecided,CHN,mixed or weak signals,1,CHN,llm
+0565,2019-08-01,1,CHN,state-link wording 'state[- ]sponsored' with named state,1,CHN,rule
+0566,2019-08-01,1,PRK,state named next to actor wording,1,PRK,rule
+0567,2019-08-01,0,,no attribution wording,0,,rule
+0568,2019-08-01,undecided,RUS,mixed or weak signals,1,RUS,llm
+0569,2019-08-01,1,IND,state named next to actor wording,1,IND,rule
+0570,2019-08-01,1,BHR,state named next to actor wording,1,BHR,rule
+0571,2019-08-01,1,CHN,state named next to actor wording,1,CHN,rule
+0572,2019-08-01,1,RUS,state named next to actor wording,1,RUS,rule
+0573,2019-08-01,0,,no attribution wording,0,,rule
+0574,2019-07-01,1,CHN,state-link wording 'state[- ]sponsored' with named state,1,CHN,rule
+0575,2019-07-01,0,,no attribution wording,0,,rule
+0576,2019-07-01,1,RUS,state-link wording 'state[- ]sponsored' with named state,1,RUS,rule
+0577,2019-07-01,1,CHN,state-link wording 'state[- ]sponsored' with named state,1,CHN,rule
+0578,2019-07-01,1,CHN,state named next to actor wording,1,CHN,rule
+0579,2019-07-01,undecided,USA,mixed or weak signals,0,,llm
+0580,2019-07-01,1,IRN,state named next to actor wording,1,IRN,rule
+0581,2019-07-01,undecided,IRN;PRK;RUS,mixed or weak signals,1,IRN;PRK;RUS,llm
+0582,2019-07-01,undecided,RUS,mixed or weak signals,0,,llm
+0583,2019-07-01,undecided,,mixed or weak signals,U,,llm
+0584,2019-07-01,1,IRN,state named next to actor wording,1,IRN,rule
+0585,2019-06-01,1,RUS,state-link wording 'intelligence (service|agency|officers)' with named state,1,RUS,rule
+0586,2019-06-01,1,CHN,state named next to actor wording,1,CHN,rule
+0587,2019-06-01,undecided,IRN;USA,mixed or weak signals,1,USA,llm
+0588,2019-06-01,undecided,IRN,mixed or weak signals,1,USA,llm
+0589,2019-06-01,undecided,RUS;USA,mixed or weak signals,1,USA,llm
+0590,2019-06-01,undecided,RUS;USA,mixed or weak signals,1,RUS,llm
+0591,2019-06-01,undecided,CHN,mixed or weak signals,1,CHN,llm
+0592,2019-06-01,1,IRN,state named next to actor wording,1,IRN,rule
+0593,2019-06-01,1,CHN,state-link wording 'intelligence (service|agency|officers)' with named state,1,CHN,rule
+0594,2019-05-01,1,CHN,state-link wording 'state[- ]sponsored' with named state,1,CHN,rule
+0595,2019-05-01,1,CHN,state-link wording 'government[- ]sponsored' with named state,1,CHN,rule
+0596,2019-05-01,undecided,IRN;ISR;SAU;USA,mixed or weak signals,1,IRN,llm
+0597,2019-05-01,undecided,ISR,mixed or weak signals,0,,llm
+0598,2019-05-01,1,CHN,state-link wording 'intelligence (service|agency|officers)' with named state,1,CHN,rule
+0599,2019-04-01,1,CHN,state named next to actor wording,1,CHN,rule
+0600,2019-04-01,1,UKR,state named next to actor wording,1,UKR,rule
+0601,2019-04-01,1,CHN,state named next to actor wording,1,CHN,rule
+0602,2019-04-01,0,,no attribution wording,0,,rule
+0603,2019-04-01,0,,no attribution wording,0,,rule
+0604,2019-04-01,1,IRN,state named next to actor wording,1,IRN,rule
+0605,2019-04-01,1,CHN,state named next to actor wording,1,CHN,rule
+0606,2019-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+0607,2019-03-01,undecided,USA,mixed or weak signals,0,,llm
+0608,2019-03-01,1,AUS,agency named as the actor,1,AUS,rule
+0609,2019-03-01,1,IRN,state named next to actor wording,1,IRN,rule
+0610,2019-03-01,1,VNM,state named next to actor wording,1,VNM,rule
+0611,2019-03-01,1,IRN,state-link wording 'intelligence (service|agency|officers)' with named state,1,IRN,rule
+0612,2019-03-01,1,PRK,state named next to actor wording,1,PRK,rule
+0613,2019-03-01,1,RUS,state named next to actor wording,1,RUS,rule
+0614,2019-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+0615,2019-03-01,1,EGY,state-link wording 'government[- ]backed' with named state,1,EGY,rule
+0616,2019-03-01,1,PRK,state-link wording 'state[- ]sponsored' with named state,1,PRK,rule
+0617,2019-03-01,1,IRN,state named next to actor wording,1,IRN,rule
+0618,2019-03-01,1,IND,state named next to actor wording,1,IND,rule
+0619,2019-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+0620,2019-02-01,1,CHN,state named next to actor wording,1,CHN,rule
+0621,2019-02-01,1,PRK,state named next to actor wording,1,PRK,rule
+0622,2019-02-01,undecided,RUS;USA,mixed or weak signals,1,USA,llm
+0623,2019-02-01,1,PRK,state-link wording 'state[- ]sponsored' with named state,1,PRK,rule
+0624,2019-02-01,1,RUS,state-link wording 'intelligence (service|agency|officers)' with named state,1,RUS,rule
+0625,2019-02-01,undecided,,mixed or weak signals,U,,llm
+0626,2019-02-01,1,CHN,state named next to actor wording,1,CHN,rule
+0627,2019-02-01,undecided,CHN,mixed or weak signals,1,CHN,llm
+0628,2019-01-01,1,RUS,state-link wording 'intelligence (service|agency|officers)' with named state,1,RUS,rule
+0629,2019-01-01,undecided,PRK;USA,mixed or weak signals,1,PRK;USA,llm
+0630,2019-01-01,1,FRA,state named next to actor wording,1,FRA,rule
+0631,2019-01-01,1,USA,state named next to actor wording,1,USA,rule
+0632,2019-01-01,undecided,USA,mixed or weak signals,0,,llm
+0633,2019-01-01,1,IRN,state named next to actor wording,1,IRN,rule
+0634,2019-01-01,1,RUS,state named next to actor wording,1,RUS,rule
+0635,2019-01-01,undecided,KOR,mixed or weak signals,0,,llm
+0636,2019-01-01,undecided,RUS;UKR;USA,mixed or weak signals,0,,llm
+0637,2019-01-01,undecided,IRN,mixed or weak signals,1,IRN,llm
+0638,2019-01-01,undecided,DEU,mixed or weak signals,0,,llm
+0639,2018-12-01,1,CHN,state named next to actor wording,1,CHN,rule
+0640,2018-12-01,1,PRK,state named next to actor wording,1,PRK,rule
+0641,2018-12-01,1,CHN,state named next to actor wording,1,CHN,rule
+0642,2018-12-01,1,PRK,state named next to actor wording,1,PRK,rule
+0643,2018-12-01,1,CHN,state named next to actor wording,1,CHN,rule
+0644,2018-12-01,1,CHN,state named next to actor wording,1,CHN,rule
+0645,2018-12-01,1,RUS,state named next to actor wording,1,RUS,rule
+0646,2018-12-01,1,PAK;RUS;SAU;TUR,state-link wording 'state[- ]sponsored' with named state,U,,llm
+0647,2018-12-01,undecided,ARE;IND;SAU,mixed or weak signals,0,,llm
+0648,2018-12-01,1,PRK,state named next to actor wording,1,PRK,rule
+0649,2018-12-01,1,UKR,state named next to actor wording,1,UKR,rule
+0650,2018-12-01,1,RUS,state-link wording 'intelligence (service|agency|officers)' with named state,1,RUS,rule
+0651,2018-12-01,1,CHN,state named next to actor wording,1,CHN,rule
+0652,2018-11-01,1,RUS,state named next to actor wording,1,RUS,rule
+0653,2018-11-01,1,UKR,state named next to actor wording,1,UKR,rule
+0654,2018-11-01,1,MEX,state named next to actor wording,1,MEX,rule
+0655,2018-11-01,undecided,ARE;LBN,mixed or weak signals,0,,llm
+0656,2018-11-01,undecided,USA,mixed or weak signals,0,,llm
+0657,2018-11-01,undecided,CHN,mixed or weak signals,0,,llm
+0658,2018-11-01,1,PRK,state named next to actor wording,1,PRK,rule
+0659,2018-11-01,1,RUS,state named next to actor wording,1,RUS,rule
+0660,2018-11-01,undecided,UKR,mixed or weak signals,0,,llm
+0661,2018-11-01,1,CHN,state named next to actor wording,1,CHN,rule
+0662,2018-11-01,undecided,PAK,mixed or weak signals,U,,llm
+0663,2018-11-01,1,IRN,state named next to actor wording,1,IRN,rule
+0664,2018-11-01,0,,no attribution wording,0,,rule
+0665,2018-10-01,undecided,IRN,mixed or weak signals,0,,llm
+0666,2018-10-01,1,CHN,state-link wording 'intelligence (service|agency|officers)' with named state,1,CHN,rule
+0667,2018-10-01,1,RUS,state named next to actor wording,1,RUS,rule
+0668,2018-10-01,1,RUS,state named next to actor wording,1,RUS,rule
+0669,2018-10-01,undecided,CHN;RUS;USA,mixed or weak signals,1,CHN;RUS,llm
+0670,2018-10-01,undecided,ISR,mixed or weak signals,0,,llm
+0671,2018-10-01,undecided,USA,mixed or weak signals,0,,llm
+0672,2018-10-01,0,,no attribution wording,0,,rule
+0673,2018-10-01,1,RUS,state named next to actor wording,1,RUS,rule
+0674,2018-10-01,1,USA,state-link wording '\bgru\b' with named state,1,USA,rule
+0675,2018-09-01,1,RUS,state named next to actor wording,1,RUS,rule
+0676,2018-09-01,0,,no attribution wording,0,,rule
+0677,2018-09-01,undecided,FRA;GBR;USA,mixed or weak signals,U,,llm
+0678,2018-09-01,undecided,USA,mixed or weak signals,0,,llm
+0679,2018-09-01,1,RUS,state named next to actor wording,1,RUS,rule
+0680,2018-09-01,1,IRN,state named next to actor wording,1,IRN,rule
+0681,2018-09-01,1,RUS,state named next to actor wording,1,RUS,rule
+0682,2018-09-01,1,RUS,state named next to actor wording,1,RUS,rule
+0683,2018-09-01,1,PRK,state named next to actor wording,1,PRK,rule
+0684,2018-09-01,undecided,VNM,mixed or weak signals,0,,llm
+0685,2018-09-01,1,CHN,state named next to actor wording,1,CHN,rule
+0686,2018-08-01,1,PRK,state named next to actor wording,1,PRK,rule
+0687,2018-08-01,1,IRN,state named next to actor wording,1,IRN,rule
+0688,2018-08-01,1,IRN,state named next to actor wording,1,IRN,rule
+0689,2018-08-01,1,RUS,state named next to actor wording,1,RUS,rule
+0690,2018-07-01,1,IRN,state named next to actor wording,1,IRN,rule
+0691,2018-07-01,1,RUS,state named next to actor wording,1,RUS,rule
+0692,2018-07-01,1,RUS,agency named as the actor,1,RUS,rule
+0693,2018-07-01,undecided,IRN,mixed or weak signals,1,IRN,llm
+0694,2018-07-01,1,RUS,state named next to actor wording,1,RUS,rule
+0695,2018-07-01,1,RUS,state named next to actor wording,1,RUS,rule
+0696,2018-07-01,undecided,CHN,mixed or weak signals,0,,llm
+0697,2018-07-01,undecided,,mixed or weak signals,U,,llm
+0698,2018-07-01,1,UKR,state named next to actor wording,1,UKR,rule
+0699,2018-07-01,1,RUS,state-link wording 'intelligence (service|agency|officers)' with named state,1,RUS,rule
+0700,2018-07-01,1,CHN,state named next to actor wording,1,CHN,rule
+0701,2018-07-01,0,,no attribution wording,0,,rule
+0702,2018-07-01,1,CHN,state named next to actor wording,1,CHN,rule
+0703,2018-06-01,0,,no attribution wording,0,,rule
+0704,2018-06-01,1,RUS,state named next to actor wording,1,RUS,rule
+0705,2018-06-01,1,CHN,state named next to actor wording,1,CHN,rule
+0706,2018-06-01,1,RUS,state named next to actor wording,1,RUS,rule
+0707,2018-06-01,1,CHN,state named next to actor wording,1,CHN,rule
+0708,2018-06-01,1,PRK,state named next to actor wording,1,PRK,rule
+0709,2018-06-01,1,RUS,state named next to actor wording,1,RUS,rule
+0710,2018-06-01,1,CHN,state named next to actor wording,1,CHN,rule
+0711,2018-05-01,1,PRK,state named next to actor wording,1,PRK,rule
+0712,2018-05-01,1,PAK,state named next to actor wording,1,PAK,rule
+0713,2018-05-01,1,TUR,state named next to actor wording,1,TUR,rule
+0714,2018-05-01,undecided,MEX,mixed or weak signals,0,,llm
+0715,2018-05-01,undecided,IRN,mixed or weak signals,1,IRN,llm
+0716,2018-05-01,1,RUS,state-link wording 'intelligence (service|agency|officers)' with named state,1,RUS,rule
+0717,2018-04-01,undecided,CHN;USA,mixed or weak signals,1,CHN,llm
+0718,2018-04-01,1,IND,state named next to actor wording,1,IND,rule
+0719,2018-04-01,1,PRK,state named next to actor wording,1,PRK,rule
+0720,2018-04-01,undecided,ISR,mixed or weak signals,0,,llm
+0721,2018-04-01,1,CHN,state-link wording 'state[- ]sponsored' with named state,1,CHN,rule
+0722,2018-04-01,undecided,GBR;RUS,mixed or weak signals,1,RUS,llm
+0723,2018-04-01,1,GBR,state named next to actor wording,1,GBR,rule
+0724,2018-04-01,1,DEU,state-link wording 'intelligence (service|agency|officers)' with named state,1,DEU,rule
+0725,2018-04-01,1,RUS,state named next to actor wording,1,RUS,rule
+0726,2018-04-01,0,,no attribution wording,0,,rule
+0727,2018-04-01,1,PRK,state named next to actor wording,1,PRK,rule
+0728,2018-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+0729,2018-03-01,0,,no attribution wording,0,,rule
+0730,2018-03-01,0,,no attribution wording,0,,rule
+0731,2018-03-01,undecided,IRN,mixed or weak signals,1,IRN,llm
+0732,2018-03-01,1,RUS,state named next to actor wording,1,RUS,rule
+0733,2018-03-01,0,,no attribution wording,0,,rule
+0734,2018-03-01,0,,no attribution wording,0,,rule
+0735,2018-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+0736,2018-03-01,1,PRK,state named next to actor wording,1,PRK,rule
+0737,2018-03-01,1,PRK,state named next to actor wording,1,PRK,rule
+0738,2018-02-01,1,RUS,state named next to actor wording,1,RUS,rule
+0739,2018-02-01,0,,no attribution wording,0,,rule
+0740,2018-02-01,undecided,GBR;RUS,mixed or weak signals,1,RUS,llm
+0741,2018-02-01,1,RUS,state-link wording '(attributed|attribute[sd]?) (the attack |it )?to' with named state,1,RUS,rule
+0742,2018-02-01,1,RUS,state named next to actor wording,1,RUS,rule
+0743,2018-01-01,1,CHN,state named next to actor wording,1,CHN,rule
+0744,2018-01-01,undecided,CHN,mixed or weak signals,1,CHN,llm
+0745,2018-01-01,0,,no attribution wording,0,,rule
+0746,2018-01-01,0,,no attribution wording,0,,rule
+0747,2018-01-01,undecided,LBN,mixed or weak signals,1,LBN,llm
+0748,2018-01-01,undecided,IND,mixed or weak signals,0,,llm
+0749,2017-12-01,undecided,FRA,mixed or weak signals,U,,llm
+0750,2017-12-01,undecided,CHN,mixed or weak signals,1,CHN,llm
+0751,2017-12-01,1,IRN,state named next to actor wording,1,IRN,rule
+0752,2017-11-01,undecided,CHN,mixed or weak signals,0,,llm
+0753,2017-11-01,0,,no attribution wording,0,,rule
+0754,2017-11-01,0,,no attribution wording,0,,rule
+0755,2017-11-01,1,VNM,state named next to actor wording,1,VNM,rule
+0756,2017-10-01,undecided,RUS;UKR,mixed or weak signals,0,,llm
+0757,2017-10-01,0,,no attribution wording,0,,rule
+0758,2017-10-01,1,RUS,state named next to actor wording,1,RUS,rule
+0759,2017-10-01,1,RUS,state named next to actor wording,1,RUS,rule
+0760,2017-10-01,1,RUS,state named next to actor wording,1,RUS,rule
+0761,2017-10-01,1,PRK,state named next to actor wording,1,PRK,rule
+0762,2017-10-01,1,PRK,state named next to actor wording,1,PRK,rule
+0763,2017-10-01,undecided,CHN;USA,mixed or weak signals,1,CHN,llm
+0764,2017-10-01,0,,no attribution wording,0,,rule
+0765,2017-10-01,1,RUS,state-link wording 'government[- ]backed' with named state,1,RUS,rule
+0766,2017-09-01,1,IRN,state named next to actor wording,1,IRN,rule
+0767,2017-09-01,undecided,RUS,mixed or weak signals,1,RUS,llm
+0768,2017-09-01,1,USA,agency named as the actor,1,USA,rule
+0769,2017-09-01,undecided,CHN,mixed or weak signals,1,CHN,llm
+0770,2017-09-01,0,,"criminal/hacktivist wording 'criminal', no state",0,,rule
+0771,2017-09-01,0,,no attribution wording,0,,rule
+0772,2017-09-01,0,,no attribution wording,0,,rule
+0773,2017-08-01,0,,no attribution wording,0,,rule
+0774,2017-08-01,undecided,KOR;PRK,mixed or weak signals,1,PRK,llm
+0775,2017-08-01,1,IND,state-link wording 'state[- ]sponsored' with named state,1,IND,rule
+0776,2017-08-01,undecided,GBR,mixed or weak signals,0,,llm
+0777,2017-07-01,0,,no attribution wording,0,,rule
+0778,2017-07-01,undecided,CHN,mixed or weak signals,1,CHN,llm
+0779,2017-07-01,1,GBR,state-link wording 'state[- ]sponsored' with named state,1,GBR,rule
+0780,2017-07-01,undecided,DEU;IRN;ISR;SAU;TUR,mixed or weak signals,1,IRN,llm
+0781,2017-07-01,1,RUS,state named next to actor wording,1,RUS,rule
+0782,2017-07-01,undecided,KOR;PRK,mixed or weak signals,1,PRK,llm
+0783,2017-07-01,0,,no attribution wording,0,,rule
+0784,2017-07-01,1,RUS,state named next to actor wording,1,RUS,rule
+0785,2017-07-01,1,QAT,state named next to actor wording,1,QAT,rule
+0786,2017-06-01,1,MEX,state named next to actor wording,1,MEX,rule
+0787,2017-06-01,1,PRK,state named next to actor wording,1,PRK,rule
+0788,2017-06-01,1,RUS,state named next to actor wording,1,RUS,rule
+0789,2017-06-01,0,,no attribution wording,0,,rule
+0790,2017-06-01,1,RUS,state named next to actor wording,1,RUS,rule
+0791,2017-06-01,1,IRN,state named next to actor wording,1,IRN,rule
+0792,2017-05-01,0,,no attribution wording,0,,rule
+0793,2017-05-01,1,IRN,state named next to actor wording,1,IRN,rule
+0794,2017-05-01,0,,no attribution wording,0,,rule
+0795,2017-05-01,undecided,ISR;LBN,mixed or weak signals,1,ISR,llm
+0796,2017-05-01,1,IRN,state named next to actor wording,1,IRN,rule
+0797,2017-05-01,undecided,FRA;RUS,mixed or weak signals,1,RUS,llm
+0798,2017-04-01,1,IRN,state named next to actor wording,1,IRN,rule
+0799,2017-04-01,0,,no attribution wording,0,,rule
+0800,2017-04-01,undecided,PRK,mixed or weak signals,1,PRK,llm
+0801,2017-04-01,undecided,CHN;USA,mixed or weak signals,1,CHN,llm
+0802,2017-04-01,1,RUS,state-link wording 'intelligence (service|agency|officers)' with named state,1,RUS,rule
+0803,2017-04-01,0,,no attribution wording,0,,rule
+0804,2017-04-01,1,CHN,state named next to actor wording,1,CHN,rule
+0805,2017-03-01,1,RUS,state named next to actor wording,1,RUS,rule
+0806,2017-03-01,undecided,RUS;USA,mixed or weak signals,1,RUS,llm
+0807,2017-03-01,undecided,CHN,mixed or weak signals,0,,llm
+0808,2017-03-01,0,,no attribution wording,0,,rule
+0809,2017-02-01,1,IRN,state named next to actor wording,1,IRN,rule
+0810,2017-02-01,1,IRN,state named next to actor wording,1,IRN,rule
+0811,2017-02-01,1,RUS,state named next to actor wording,1,RUS,rule
+0812,2017-02-01,undecided,IND;PAK,mixed or weak signals,1,PAK,llm
+0813,2017-02-01,undecided,,mixed or weak signals,U,,llm
+0814,2017-02-01,undecided,UKR,mixed or weak signals,0,,llm
+0815,2017-01-01,undecided,RUS,mixed or weak signals,1,RUS,llm
+0816,2016-12-01,1,RUS,state named next to actor wording,1,RUS,rule
+0817,2016-12-01,0,,no attribution wording,0,,rule
+0818,2016-12-01,0,,no attribution wording,0,,rule
+0819,2016-11-01,0,,no attribution wording,0,,rule
+0820,2016-11-01,0,,"criminal/hacktivist wording 'criminal', no state",0,,rule
+0821,2016-11-01,1,SAU,state named next to actor wording,1,SAU,rule
+0822,2016-10-01,0,,no attribution wording,0,,rule
+0823,2016-10-01,0,,no attribution wording,0,,rule
+0824,2016-10-01,undecided,RUS;USA,mixed or weak signals,1,RUS,llm
+0825,2016-09-01,0,,no attribution wording,0,,rule
+0826,2016-09-01,undecided,,mixed or weak signals,U,,llm
+0827,2016-08-01,0,,no attribution wording,0,,rule
+0828,2016-08-01,undecided,RUS,mixed or weak signals,0,,llm
+0829,2016-08-01,undecided,RUS,mixed or weak signals,0,,llm
+0830,2016-08-01,1,CHN,state named next to actor wording,1,CHN,rule
+0831,2016-08-01,undecided,FRA;IND,mixed or weak signals,0,,llm
+0832,2016-07-01,1,RUS,state named next to actor wording,1,RUS,rule
+0833,2016-07-01,0,,no attribution wording,0,,rule
+0834,2016-07-01,0,,no attribution wording,0,,rule
+0835,2016-07-01,1,CHN,state named next to actor wording,1,CHN,rule
+0836,2016-05-01,1,RUS,state named next to actor wording,1,RUS,rule
+0837,2016-05-01,1,IRN,state named next to actor wording,1,IRN,rule
+0838,2016-05-01,1,DEU,state-link wording 'intelligence (service|agency|officers)' with named state,1,DEU,rule
+0839,2016-05-01,undecided,IRN;SAU,mixed or weak signals,1,IRN,llm
+0840,2016-04-01,1,CHN,state named next to actor wording,1,CHN,rule
+0841,2016-04-01,1,RUS,state named next to actor wording,1,RUS,rule
+0842,2016-04-01,0,,no attribution wording,0,,rule
+0843,2016-04-01,0,,no attribution wording,0,,rule
+0844,2016-04-01,1,PRK,state named next to actor wording,1,PRK,rule
+0845,2016-03-01,1,PRK,state named next to actor wording,1,PRK,rule
+0846,2016-03-01,0,,no attribution wording,0,,rule
+0847,2016-03-01,0,,no attribution wording,0,,rule
+0848,2016-02-01,1,RUS,state named next to actor wording,1,RUS,rule
+0849,2016-02-01,undecided,USA,mixed or weak signals,0,,llm
+0850,2016-02-01,0,,no attribution wording,0,,rule
+0851,2016-01-01,0,,no attribution wording,0,,rule
+0852,2016-01-01,1,ISR,state named next to actor wording,1,ISR,rule
+0853,2016-01-01,0,,no attribution wording,0,,rule
+0854,2016-01-01,0,,no attribution wording,0,,rule
+0855,2016-01-01,0,,no attribution wording,0,,rule
+0856,2015-12-01,1,RUS,state named next to actor wording,1,RUS,rule
+0857,2015-12-01,undecided,CHN,mixed or weak signals,1,CHN,llm
+0858,2015-10-01,1,PRK,state-link wording 'intelligence (service|agency|officers)' with named state,1,PRK,rule
+0859,2015-10-01,0,,no attribution wording,0,,rule
+0860,2015-11-01,1,IRN,agency named as the actor,1,IRN,rule
+0861,2015-11-01,undecided,DEU;FRA,mixed or weak signals,U,,llm
+0862,2015-11-01,1,CHN,state named next to actor wording,1,CHN,rule
+0863,2015-09-01,0,,no attribution wording,0,,rule
+0864,2015-09-01,1,PAK,state named next to actor wording,1,PAK,rule
+0865,2015-09-01,1,RUS,state named next to actor wording,1,RUS,rule
+0866,2015-08-01,undecided,IRN,mixed or weak signals,0,,llm
+0867,2015-07-01,undecided,CHN,mixed or weak signals,0,,llm
+0868,2015-07-01,undecided,CHN;RUS,mixed or weak signals,1,RUS,llm
+0869,2015-07-01,0,,no attribution wording,0,,rule
+0870,2015-07-01,undecided,ARE;ETH;MAR,mixed or weak signals,0,,llm
+0871,2015-06-01,0,,"criminal/hacktivist wording 'anonymous', no state",0,,rule
+0872,2015-06-01,0,,no attribution wording,0,,rule
+0873,2015-06-01,1,IRN,state named next to actor wording,1,IRN,rule
+0874,2015-06-01,1,USA,state named next to actor wording,1,USA,rule
+0875,2015-06-01,undecided,DEU,mixed or weak signals,1,RUS,llm
+0876,2015-06-01,undecided,CHN,mixed or weak signals,0,,llm
+0877,2015-06-01,undecided,PRK;USA,mixed or weak signals,1,USA,llm
+0878,2015-05-01,0,,no attribution wording,0,,rule
+0879,2015-05-01,1,CHN,state named next to actor wording,1,CHN,rule
+0880,2015-05-01,1,CHN,state-link wording 'intelligence (service|agency|officers)' with named state,1,CHN,rule
+0881,2015-05-01,1,RUS,state named next to actor wording,1,RUS,rule
+0882,2015-05-01,undecided,SAU,mixed or weak signals,0,,llm
+0883,2015-04-01,1,RUS,state named next to actor wording,1,RUS,rule
+0884,2015-04-01,undecided,FRA,mixed or weak signals,0,,llm
+0885,2015-04-01,undecided,USA,mixed or weak signals,0,,llm
+0886,2015-03-01,1,IRN,state named next to actor wording,1,IRN,rule
+0887,2015-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+0888,2015-02-01,undecided,USA,mixed or weak signals,0,,llm
+0889,2015-02-01,1,FRA,state named next to actor wording,1,FRA,rule
+0890,2015-01-01,undecided,DEU,mixed or weak signals,0,,llm
+0891,2014-12-01,1,IRN,state named next to actor wording,1,IRN,rule
+0892,2014-12-01,1,IRN,state named next to actor wording,1,IRN,rule
+0893,2014-11-01,undecided,PRK,mixed or weak signals,1,PRK,llm
+0894,2014-11-01,1,PRK,state named next to actor wording,1,PRK,rule
+0895,2014-11-01,undecided,,mixed or weak signals,U,,llm
+0896,2014-10-01,undecided,USA,mixed or weak signals,0,,llm
+0897,2014-10-01,undecided,USA,mixed or weak signals,0,,llm
+0898,2014-10-01,0,,no attribution wording,0,,rule
+0899,2014-10-01,undecided,CHN,mixed or weak signals,0,,llm
+0900,2014-10-01,0,,no attribution wording,0,,rule
+0901,2014-10-01,1,UKR,state-link wording '(attributed|attribute[sd]?) (the attack |it )?to' with named state,1,UKR,rule
+0902,2014-10-01,0,,no attribution wording,0,,rule
+0903,2014-09-01,0,,no attribution wording,0,,rule
+0904,2014-09-01,undecided,CHN,mixed or weak signals,1,CHN,llm
+0905,2014-09-01,undecided,DEU,mixed or weak signals,0,,llm
+0906,2014-09-01,undecided,USA,mixed or weak signals,0,,llm
+0907,2014-08-01,1,CHN,state named next to actor wording,1,CHN,rule
+0908,2014-08-01,0,,no attribution wording,0,,rule
+0909,2014-07-01,undecided,DEU;FRA;TUR;USA,mixed or weak signals,0,,llm
+0910,2014-07-01,undecided,USA,mixed or weak signals,0,,llm
+0911,2014-07-01,1,CHN,state-link wording '\bpla\b' with named state,1,CHN,rule
+0912,2014-06-01,undecided,USA,mixed or weak signals,1,CHN,llm
+0913,2014-05-01,1,CHN,state named next to actor wording,1,CHN,rule
+0914,2014-05-01,1,CHN,state named next to actor wording,1,CHN,rule
+0915,2014-04-01,1,IRN,state named next to actor wording,1,IRN,rule
+0916,2014-03-01,1,IND,state named next to actor wording,1,IND,rule
+0917,2014-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+0918,2014-03-01,0,,"criminal/hacktivist wording 'criminal', no state",0,,rule
+0919,2014-01-01,undecided,SYR,mixed or weak signals,0,,llm
+0920,2013-11-01,0,,no attribution wording,0,,rule
+0921,2013-10-01,undecided,VNM,mixed or weak signals,0,,llm
+0922,2013-10-01,1,USA,agency named as the actor,1,USA,rule
+0923,2013-09-01,undecided,IRN;USA,mixed or weak signals,1,IRN,llm
+0924,2013-09-01,1,CHN,state named next to actor wording,1,CHN,rule
+0925,2013-09-01,1,CHN,state named next to actor wording,1,CHN,rule
+0926,2013-09-01,undecided,KOR;PRK,mixed or weak signals,1,PRK,llm
+0927,2013-08-01,undecided,RUS;SYR,mixed or weak signals,1,SYR,llm
+0928,2013-08-01,undecided,CHN,mixed or weak signals,0,,llm
+0929,2013-06-01,1,CHN,agency named as the actor,1,CHN,rule
+0930,2013-06-01,1,UKR,state named next to actor wording,1,UKR,rule
+0931,2013-06-01,undecided,RUS;USA,mixed or weak signals,0,,llm
+0932,2013-06-01,undecided,CHN,mixed or weak signals,1,USA,llm
+0933,2013-05-01,1,CHN,state named next to actor wording,1,CHN,rule
+0934,2013-05-01,undecided,ISR;SYR,mixed or weak signals,1,SYR,llm
+0935,2013-05-01,undecided,IRN;USA,mixed or weak signals,1,IRN,llm
+0936,2013-05-01,undecided,IND;PAK,mixed or weak signals,1,IND,llm
+0937,2013-05-01,undecided,SAU;SYR,mixed or weak signals,1,SYR,llm
+0938,2013-05-01,undecided,USA,mixed or weak signals,0,,llm
+0939,2013-05-01,undecided,SAU,mixed or weak signals,0,,llm
+0940,2013-05-01,undecided,ARE;USA,mixed or weak signals,0,,llm
+0941,2013-05-01,1,IRN,state named next to actor wording,1,IRN,rule
+0942,2013-05-01,1,CHN,state named next to actor wording,1,CHN,rule
+0943,2013-04-01,undecided,RUS,mixed or weak signals,0,,llm
+0944,2013-03-01,undecided,SYR,mixed or weak signals,1,SYR,llm
+0945,2013-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+0946,2013-03-01,undecided,CHN;IND,mixed or weak signals,0,,llm
+0947,2013-03-01,undecided,KOR;PRK;USA,mixed or weak signals,1,USA;KOR,llm
+0948,2013-03-01,undecided,KOR;PRK,mixed or weak signals,1,PRK,llm
+0949,2013-02-01,undecided,CHN,mixed or weak signals,1,CHN,llm
+0950,2013-02-01,1,CHN,state named next to actor wording,1,CHN,rule
+0951,2013-01-01,undecided,CHN,mixed or weak signals,1,CHN,llm
+0952,2013-01-01,0,,no attribution wording,0,,rule
+0953,2013-01-01,undecided,IRN,mixed or weak signals,1,IRN,llm
+0954,2013-01-01,1,CHN,state named next to actor wording,1,CHN,rule
+0955,2012-12-01,0,,no attribution wording,0,,rule
+0956,2012-12-01,undecided,USA,mixed or weak signals,0,,llm
+0957,2012-10-01,undecided,RUS,mixed or weak signals,0,,llm
+0958,2012-09-01,1,IRN,state named next to actor wording,1,IRN,rule
+0959,2012-09-01,1,CHN,state named next to actor wording,1,CHN,rule
+0960,2012-08-01,undecided,IRN;QAT;SAU,mixed or weak signals,1,IRN,llm
+0961,2012-08-01,undecided,LBN,mixed or weak signals,0,,llm
+0962,2012-07-01,1,IND,state named next to actor wording,1,IND,rule
+0963,2012-07-01,undecided,USA,mixed or weak signals,0,,llm
+0964,2012-07-01,undecided,CHN;IND,mixed or weak signals,0,,llm
+0965,2012-07-01,undecided,IRN;ISR,mixed or weak signals,0,,llm
+0966,2012-06-01,undecided,GBR,mixed or weak signals,U,,llm
+0967,2012-06-01,0,,no attribution wording,0,,rule
+0968,2012-06-01,undecided,USA,mixed or weak signals,0,,llm
+0969,2012-06-01,1,CHN,agency named as the actor,1,CHN,rule
+0970,2012-06-01,undecided,CHN,mixed or weak signals,1,CHN,llm
+0971,2012-05-01,1,SYR,state named next to actor wording,1,SYR,rule
+0972,2012-05-01,undecided,IRN;ISR;SYR,mixed or weak signals,0,,llm
+0973,2012-05-01,undecided,GBR,mixed or weak signals,0,,llm
+0974,2012-04-01,0,,no attribution wording,0,,rule
+0975,2012-04-01,undecided,IRN,mixed or weak signals,0,,llm
+0976,2012-03-01,undecided,USA,mixed or weak signals,0,,llm
+0977,2012-03-01,undecided,IND;PAK,mixed or weak signals,1,PAK,llm
+0978,2012-03-01,undecided,IRN,mixed or weak signals,1,IRN,llm
+0979,2012-03-01,undecided,CHN,mixed or weak signals,0,,llm
+0980,2012-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+0981,2012-02-01,1,CHN,state named next to actor wording,1,CHN,rule
+0982,2012-01-01,1,QAT,state-link wording 'on behalf of the \w+ (government|state)' with named state,1,QAT,rule
+0983,2011-12-01,undecided,USA,mixed or weak signals,1,CHN,llm
+0984,2011-11-01,0,,no attribution wording,0,,rule
+0985,2011-11-01,1,CHN,state named next to actor wording,1,CHN,rule
+0986,2011-11-01,0,,no attribution wording,0,,rule
+0987,2011-10-01,1,CHN,state-link wording '(attributed|attribute[sd]?) (the attack |it )?to' with named state,1,CHN,rule
+0988,2011-09-01,0,,no attribution wording,0,,rule
+0989,2011-09-01,1,AUS,agency named as the actor,1,AUS,rule
+0990,2011-09-01,0,,no attribution wording,0,,rule
+0991,2011-08-01,1,CHN,state named next to actor wording,1,CHN,rule
+0992,2011-08-01,0,,no attribution wording,0,,rule
+0993,2011-08-01,1,CHN,state named next to actor wording,1,CHN,rule
+0994,2011-07-01,1,KOR,state named next to actor wording,1,KOR,rule
+0995,2011-07-01,undecided,DEU,mixed or weak signals,0,,llm
+0996,2011-07-01,0,,no attribution wording,0,,rule
+0997,2011-06-01,0,,no attribution wording,0,,rule
+0998,2011-06-01,0,,no attribution wording,0,,rule
+0999,2011-05-01,0,,"criminal/hacktivist wording 'criminal', no state",0,,rule
+1000,2011-04-01,0,,no attribution wording,0,,rule
+1001,2011-04-01,undecided,CHN;USA,mixed or weak signals,1,CHN,llm
+1002,2011-03-01,0,,no attribution wording,0,,rule
+1003,2011-03-01,undecided,CHN;USA,mixed or weak signals,0,,llm
+1004,2011-03-01,1,FRA,state named next to actor wording,1,FRA,rule
+1005,2011-03-01,0,,no attribution wording,0,,rule
+1006,2011-01-01,1,FRA,state-link wording 'intelligence (service|agency|officers)' with named state,1,FRA,rule
+1007,2011-01-01,1,CHN,state-link wording '(attributed|attribute[sd]?) (the attack |it )?to' with named state,1,CHN,rule
+1008,2011-01-01,0,,no attribution wording,0,,rule
+1009,2011-01-01,0,,no attribution wording,0,,rule
+1010,2010-12-01,1,IND,state named next to actor wording,1,IND,rule
+1011,2010-12-01,undecided,GBR,mixed or weak signals,U,,llm
+1012,2010-10-01,0,,no attribution wording,0,,rule
+1013,2010-10-01,undecided,GBR,mixed or weak signals,0,,llm
+1014,2010-10-01,undecided,IRN,mixed or weak signals,U,,llm
+1015,2010-10-01,0,,no attribution wording,0,,rule
+1016,2010-07-01,1,RUS,state named next to actor wording,1,RUS,rule
+1017,2010-05-01,undecided,,mixed or weak signals,0,,llm
+1018,2010-05-01,1,CHN,state named next to actor wording,1,CHN,rule
+1019,2010-04-01,undecided,CHN;FRA;USA,mixed or weak signals,0,,llm
+1020,2010-04-01,1,CHN,state named next to actor wording,1,CHN,rule
+1021,2010-03-01,0,,no attribution wording,0,,rule
+1022,2010-03-01,undecided,CHN,mixed or weak signals,0,,llm
+1023,2010-03-01,undecided,VNM,mixed or weak signals,0,,llm
+1024,2010-03-01,undecided,CHN;RUS,mixed or weak signals,1,RUS;CHN,llm
+1025,2010-01-01,0,,no attribution wording,0,,rule
+1026,2010-01-01,undecided,CHN;IRN,mixed or weak signals,1,IRN,llm
+1027,2010-01-01,1,IND,state named next to actor wording,1,IND,rule
+1028,2010-01-01,1,CHN,state named next to actor wording,1,CHN,rule
+1029,2010-01-01,undecided,CHN,mixed or weak signals,1,CHN,llm
+1030,2010-01-01,1,CHN;GBR,state-link wording 'intelligence (service|agency|officers)' with named state,1,CHN,llm
+1031,2010-01-01,1,CHN,agency named as the actor,1,CHN,rule
+1032,2009-12-01,0,,no attribution wording,0,,rule
+1033,2009-12-01,undecided,USA,mixed or weak signals,undecided,USA,rule
+1034,2009-11-01,undecided,RUS,mixed or weak signals,undecided,RUS,rule
+1035,2009-08-01,undecided,ISR;USA,mixed or weak signals,undecided,ISR;USA,rule
+1036,2009-08-01,undecided,RUS;UKR;USA,mixed or weak signals,undecided,RUS;UKR;USA,rule
+1037,2009-07-01,undecided,KOR;PRK;USA,mixed or weak signals,undecided,KOR;PRK;USA,rule
+1038,2009-06-01,undecided,CHN;DEU;RUS,mixed or weak signals,undecided,CHN;DEU;RUS,rule
+1039,2009-06-01,0,,no attribution wording,0,,rule
+1040,2009-05-01,0,,no attribution wording,0,,rule
+1041,2009-05-01,0,,no attribution wording,0,,rule
+1042,2009-04-01,1,CHN,state named next to actor wording,1,CHN,rule
+1043,2009-04-01,undecided,CHN,mixed or weak signals,undecided,CHN,rule
+1044,2009-04-01,undecided,USA,mixed or weak signals,undecided,USA,rule
+1045,2009-03-01,undecided,IRN,mixed or weak signals,undecided,IRN,rule
+1046,2009-03-01,undecided,CHN,mixed or weak signals,undecided,CHN,rule
+1047,2009-03-01,1,DEU,state named next to actor wording,1,DEU,rule
+1048,2009-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+1049,2009-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+1050,2009-02-01,undecided,FRA,mixed or weak signals,undecided,FRA,rule
+1051,2009-02-01,undecided,IND,mixed or weak signals,undecided,IND,rule
+1052,2009-02-01,0,,no attribution wording,0,,rule
+1053,2009-01-01,1,PAK,state named next to actor wording,1,PAK,rule
+1054,2009-01-01,undecided,ISR,mixed or weak signals,undecided,ISR,rule
+1055,2008-01-01,1,CHN,state named next to actor wording,1,CHN,rule
+1056,2008-12-01,0,,no attribution wording,0,,rule
+1057,2008-12-01,0,,no attribution wording,0,,rule
+1058,2008-11-01,0,,no attribution wording,0,,rule
+1059,2008-11-01,0,,no attribution wording,0,,rule
+1060,2008-11-01,1,CHN,state named next to actor wording,1,CHN,rule
+1061,2008-11-01,1,CHN,state named next to actor wording,1,CHN,rule
+1062,2008-11-01,1,CHN,state named next to actor wording,1,CHN,rule
+1063,2008-10-01,undecided,CHN;GBR;PAK,mixed or weak signals,undecided,CHN;GBR;PAK,rule
+1064,2008-08-01,1,RUS,state named next to actor wording,1,RUS,rule
+1065,2008-06-01,0,,no attribution wording,0,,rule
+1066,2008-05-01,undecided,CHN;IND,mixed or weak signals,undecided,CHN;IND,rule
+1067,2008-05-01,undecided,CHN,mixed or weak signals,undecided,CHN,rule
+1068,2008-04-01,undecided,DEU,mixed or weak signals,undecided,DEU,rule
+1069,2008-04-01,1,USA,state named next to actor wording,1,USA,rule
+1070,2008-03-01,undecided,USA,mixed or weak signals,undecided,USA,rule
+1071,2008-03-01,1,CHN,state named next to actor wording,1,CHN,rule
+1072,2008-01-01,0,,no attribution wording,0,,rule
+1073,2007-11-01,undecided,CHN;RUS,mixed or weak signals,undecided,CHN;RUS,rule
+1074,2007-10-01,0,,no attribution wording,0,,rule
+1075,2007-10-01,undecided,CHN,mixed or weak signals,undecided,CHN,rule
+1076,2007-09-01,undecided,CHN;GBR,mixed or weak signals,undecided,CHN;GBR,rule
+1077,2007-09-01,0,,no attribution wording,0,,rule
+1078,2007-09-01,undecided,CHN;FRA,mixed or weak signals,undecided,CHN;FRA,rule
+1079,2007-09-01,undecided,ISR;SYR,mixed or weak signals,undecided,ISR;SYR,rule
+1080,2007-08-01,undecided,CHN;DEU;FRA;GBR,mixed or weak signals,undecided,CHN;DEU;FRA;GBR,rule
+1081,2007-06-01,0,,no attribution wording,0,,rule
+1082,2007-05-01,1,RUS,state named next to actor wording,1,RUS,rule
+1083,2007-05-01,0,,no attribution wording,0,,rule
+1084,2007-04-01,0,,no attribution wording,0,,rule
+1085,2007-01-01,1,CHN,state named next to actor wording,1,CHN,rule
+1086,2006-01-01,1,CHN,state named next to actor wording,1,CHN,rule
+1087,2006-12-01,undecided,USA,mixed or weak signals,undecided,USA,rule
+1088,2006-11-01,undecided,USA,mixed or weak signals,undecided,USA,rule
+1089,2006-08-01,undecided,CHN,mixed or weak signals,undecided,CHN,rule
+1090,2006-05-01,1,CHN,state named next to actor wording,1,CHN,rule
+1091,2005-04-01,1,CHN,state named next to actor wording,1,CHN,rule
+1092,2005-01-01,1,CHN,state named next to actor wording,1,CHN,rule
+1093,2003-01-01,1,CHN,state named next to actor wording,1,CHN,rule

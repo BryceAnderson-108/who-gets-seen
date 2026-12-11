@@ -1,0 +1,20 @@
+frame,victim_type_raw,victim_type5,note
+EUR,State institutions / political system,GOV,
+EUR,Critical infrastructure,CI,
+EUR,Corporate Targets (corporate targets only coded if the respective company is not part of the critical infrastructure definition),PRIV,
+EUR,Education,PRIV,institutions; individuals fall under Social groups or End user(s)
+EUR,Science,PRIV,institutions; individuals fall under Social groups or End user(s)
+EUR,Media,PRIV,media organizations; journalists as individuals fall under Social groups
+EUR,End user(s) / specially protected groups,CIV,
+EUR,Social groups,CIV,
+EUR,International / supranational organization,IO,
+EUR,Other,,uninformative; another listed type is used if present
+EUR,Unknown,,uninformative
+EUR,Not available,,uninformative
+CFR,Government,GOV,
+CFR,Military,GOV,
+CFR,Private sector,PRIV,
+CFR,Civil society,CIV,
+DCID,dcid_targettype_1,PRIV,private / non-state (DCID code from memory; verify against the DCID codebook)
+DCID,dcid_targettype_2,GOV,government non-military (verify)
+DCID,dcid_targettype_3,GOV,government military (verify)

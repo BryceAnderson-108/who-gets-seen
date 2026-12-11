@@ -1,0 +1,255 @@
+item_id,csis_state,perp_states,note
+0396,1,SAU;ARE,Saudi and UAE groups using NSO spyware; two further unnamed governments
+0404,0,,criminal ransomware
+0406,U,,state-sponsored but state unnamed
+0407,0,,commercial SDK data collection; no state operation
+0408,0,,criminal ransomware
+0414,0,,hackers for hire; no state named
+0416,1,USA,US Cyber Command and NSA operations
+0417,0,,Hamas: non-state armed group
+0418,0,,no attribution
+0419,1,IRN,
+0421,0,,statistic; not an incident
+0424,0,,hacktivists
+0432,1,RUS,GRU indictment
+0433,0,,no attribution
+0434,1,USA,US Cyber Command takedown of a criminal botnet
+0435,0,,no attribution
+0436,1,CHN,
+0440,U,,unnamed intelligence service
+0444,0,,criminal ransomware
+0445,0,,criminal ransomware
+0449,1,IRN,IRGC
+0450,0,,criminal ransomware
+0456,1,RUS,
+0466,1,IRN,national-adjective convention
+0467,1,IND,linked to Indian intelligence
+0470,0,,no attribution
+0472,1,RUS,
+0473,1,RUS,
+0474,1,USA,CIA operations
+0475,1,USA,
+0476,1,CHN,originating in China; national-adjective convention
+0477,U,,unnamed government
+0478,0,,backdoor in mandated software; no actor attributed
+0479,0,,no attribution
+0485,0,,unknown group
+0490,1,CHN,
+0492,1,CHN,
+0493,1,CHN,
+0510,0,,mobile operators; no state named
+0512,U,,unnamed nation-state group
+0514,1,USA,CIA alleged by Qihoo 360
+0516,0,,no attribution
+0517,0,,no attribution
+0520,0,,no attribution
+0525,U,,unnamed nation-state hackers
+0527,U,,NSO spyware; client state unnamed
+0529,1,IRN,national-adjective convention
+0534,U,,unnamed foreign government
+0536,1,RUS,
+0539,0,,non-state actor
+0540,U,,spyware vendor; client states unnamed
+0542,1,PRK,
+0552,1,IRN,
+0556,1,USA,
+0564,1,CHN,
+0568,1,RUS,
+0569,1,IND,
+0579,0,,no attribution
+0581,1,IRN;PRK;RUS,aggregate of many attacks (Microsoft); not one operation
+0582,0,,offline arrests; no cyber operation
+0583,U,,unnamed state-sponsored hackers
+0587,1,USA,
+0588,1,USA,alleged CIA-backed network
+0589,1,USA,
+0590,1,RUS,suspected Russian ties
+0591,1,CHN,
+0596,1,IRN,influence network
+0597,0,,Hamas: non-state
+0600,1,RUS,Russia-backed Luhansk group
+0606,1,CHN,
+0607,0,,no attribution
+0614,1,CHN;RUS,
+0618,1,PAK;IND,Pakistani hackers; Indian state counter-operations
+0621,1,PRK,
+0622,1,USA,
+0625,U,,unnamed state-sponsored hackers
+0627,1,CHN,Ministry of State Security
+0629,1,PRK;USA,North Korean botnet; US disruption operation
+0632,0,,fraud indictments; no cyber operation
+0635,0,,unknown hackers
+0636,0,,criminal hackers
+0637,1,IRN,
+0638,0,,individual hacker leak
+0646,U,,state-sponsored Middle Eastern group; state unnamed
+0647,0,,no attribution
+0649,1,RUS,Russian special services
+0652,1,RUS,Russia-linked group
+0655,0,,no attribution
+0656,0,,Iranian nationals indicted for criminal ransomware; no state link stated
+0657,0,,unnamed foreign hackers
+0660,0,,no attribution
+0661,1,CHN,Chinese group using Russia-like techniques
+0662,U,,unnamed nation-state hackers
+0663,1,IRN,Iranian domestic surveillance campaign
+0665,0,,perpetrator not named
+0669,1,CHN;RUS,
+0670,0,,procurement request; no operation
+0671,0,,no attribution
+0673,1,RUS,
+0677,U,,36 unnamed governments (aggregate)
+0678,0,,no attribution
+0684,0,,no attribution
+0688,1,RUS;IRN,influence campaigns by groups in Russia and Iran; national-adjective convention
+0693,1,IRN,
+0696,0,,traffic origin only; no attribution
+0697,U,,unnamed state-sponsored hackers
+0698,1,RUS,
+0714,0,,unknown group; theft
+0715,1,IRN,
+0717,1,CHN,originating in China; national-adjective convention
+0720,0,,Hamas: non-state
+0722,1,RUS,
+0731,1,IRN,
+0732,1,RUS,
+0735,1,CHN,
+0736,1,PRK,
+0740,1,RUS,
+0744,1,CHN,alleged; China denied
+0747,1,LBN,Lebanese General Security
+0748,0,,unknown actors
+0749,U,,unnamed nation-state
+0750,1,CHN,state-owned CASIC
+0752,0,,Chinese nationals at a private firm; no state link stated
+0756,0,,linked to NotPetya creators; no state named in text
+0760,1,RUS,
+0763,1,CHN,
+0767,1,RUS,
+0769,1,CHN,
+0774,1,PRK,
+0775,U,,unnamed state-sponsored campaign
+0776,0,,no attribution
+0778,1,CHN,
+0780,1,IRN,
+0782,1,PRK,
+0795,1,ISR,
+0796,1,IRN,
+0797,1,RUS,
+0798,1,IRN,
+0800,1,PRK,Lazarus Group
+0801,1,CHN,
+0806,1,RUS,Russian intelligence agents
+0807,0,,criminals arrested
+0810,1,IRN,
+0812,1,PAK,
+0813,U,,likely state-sponsored; state unnamed
+0814,0,,no attribution
+0815,1,RUS,
+0824,1,RUS,
+0826,U,,state-sponsored actor unnamed
+0828,0,,criminal gangs
+0829,0,,cybercriminal gang
+0830,1,CHN,
+0831,0,,leak; no attribution
+0839,1,IRN,possibly Iran
+0848,0,,criminal tax fraud operation
+0849,0,,no attribution
+0852,1,USA;GBR,
+0857,1,CHN,
+0860,1,IRN,IRGC
+0861,U,,unnamed spies
+0866,0,,no attribution
+0867,0,,traffic origin only
+0868,1,RUS,officials believe Russia responsible
+0870,0,,hack of Hacking Team; no state attribution
+0873,1,IRN,
+0875,1,RUS,Kremlin primary suspect
+0876,0,,OceanLotus discovered; no state named in text
+0877,1,USA,
+0882,0,,Yemen Cyber Army; no state named in text
+0884,0,,ISIS-claimed; no state named in text
+0885,0,,no attribution
+0888,0,,no attribution
+0890,0,,no attribution
+0892,1,IRN,
+0893,1,PRK,
+0895,U,,unnamed foreign intelligence services
+0896,0,,no attribution
+0897,0,,no attribution
+0899,0,,no actor attributed in text
+0904,1,CHN,likely of Chinese origin
+0905,0,,cyber criminals
+0906,0,,no attribution
+0909,0,,hackers in Eastern Europe; region not a state
+0910,0,,no attribution in text
+0912,1,CHN,PLA Unit 61398
+0919,0,,no attribution
+0921,0,,cyber criminals
+0922,1,USA,NSA
+0923,1,IRN,
+0926,1,PRK,
+0927,1,SYR,Syrian Electronic Army: pro-government group (state-affiliated)
+0928,0,,no attribution
+0930,0,,criminal hackers
+0931,0,,agreement; not an incident
+0932,1,USA,
+0934,1,SYR,Syrian Electronic Army
+0935,1,IRN,
+0936,1,IND,
+0937,1,SYR,Syrian Electronic Army
+0938,0,,unknown hackers
+0939,0,,Anonymous hacktivists
+0940,0,,criminal gang
+0943,0,,no attribution
+0944,1,SYR,Syrian Electronic Army (pro-Assad)
+0946,0,,IP location only
+0947,1,USA;KOR,accused by North Korea
+0948,1,PRK,thought to originate in North Korea
+0949,1,CHN,forensic attribution to China
+0951,1,CHN,presumed to originate in China
+0953,1,IRN,
+0956,0,,no attribution
+0957,0,,no attribution
+0958,1,IRN,group linked to Iran
+0960,1,IRN,group linked to Iran
+0961,0,,no attribution
+0963,0,,statistic; not an incident
+0964,0,,IP destination only
+0965,0,,language strings only
+0966,U,,unnamed state cyberattacks
+0968,0,,no attribution
+0969,1,CHN,PLA Unit 61398
+0970,1,CHN,forensic attribution to China
+0972,0,,no attribution in text
+0973,0,,no attribution
+0975,0,,no attribution
+0976,0,,no attribution
+0977,1,PAK,hacks appeared to originate in Pakistan
+0978,1,IRN,
+0979,0,,IP location only
+0983,1,CHN,ties to the PLA
+0991,0,,server location and code strings only
+0993,1,CHN,
+0995,0,,no attribution
+1001,1,CHN,Google attributes to China
+1003,0,,financial fraud; no state link
+1010,1,PAK,India blames Pakistani hackers
+1011,U,,unnamed foreign power
+1013,0,,criminal Zeus fraud
+1014,U,,speculated government weapon; state unnamed
+1017,0,,memo on trends; not an incident
+1019,0,,accidental route leak
+1022,0,,no attribution
+1023,0,,no attribution
+1024,1,RUS;CHN,aggregate warning; not one operation
+1026,1,IRN,Iranian Cyber Army; national-adjective convention
+1029,1,CHN,Google ascribed to China
+1030,1,CHN,PLA and Ministry of Public Security
+1031,1,CHN,PLA
+0483,1,CHN,"DDoS 'reportedly originating in China' during Galwan tensions (national-origin convention); rule revision 2 made it undecided"
+0527,0,,"NSO spyware vendor named; operating state not named (unnamed-state exclusion)"
+0570,1,IRN,"hackers linked to Iran"
+0821,0,,"Shamoon named but no state attributed in the entry text"
+0874,0,,"OPM breach; no attribution in the entry text"
+0864,0,,"Mallu Cyber Team: Indian hacktivist group, no state link"

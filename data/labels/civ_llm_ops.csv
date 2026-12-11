@@ -1,0 +1,45 @@
+item_id,op_index,name,actor,perp_state,attribution_strength,start_date,start_precision,victim_countries,victim_type5,domestic,overt,note
+CIVR0215,1,Stealth Falcon targeting of UAE dissidents,Stealth Falcon,ARE,suspected,2012-01-01,year,ARE;GBR,CIV,1,0,
+CIVR0214,1,Group5 targeting of the Syrian opposition,Group5,IRN,suspected,2015-01-01,year,SYR,CIV,0,0,
+CIVR0212,1,Trident iPhone zero-day attack on Ahmed Mansoor,Stealth Falcon,ARE,suspected,2016-08-01,month,ARE,CIV,1,0,
+CIVR0203,1,Bitter Sweet: soda-tax supporters targeted with NSO links,RECKLESS-1,MEX,suspected,2016-07-01,month,MEX,CIV,1,0,Reckless series 1
+CIVR0198,1,Reckless Exploit: Mexican journalists and lawyers targeted with NSO spyware,RECKLESS-1,MEX,suspected,2016-01-01,year,MEX,CIV,1,0,Reckless series 2
+CIVR0192,1,Reckless III: GIEI investigators targeted with NSO spyware,RECKLESS-1,MEX,suspected,2016-03-01,month,MEX,CIV,1,0,Reckless series 3
+CIVR0189,1,Reckless IV: lawyers for murdered women's families targeted,RECKLESS-1,MEX,suspected,2015-09-01,month,MEX,CIV,1,0,Reckless series 4
+CIVR0187,1,Reckless V: MCCI anti-corruption director targeted,RECKLESS-1,MEX,suspected,2016-01-01,year,MEX,CIV,1,0,Reckless series 5
+CIVR0181,1,Cyberbit spyware targeting of Ethiopian dissidents,PSS operator (Cyberbit client),ETH,stated,2016-01-01,year,USA;GBR,CIV,0,0,
+CIVR0177,1,Network injection of nation-state spyware in Turkey,StrongPity operator,TUR,suspected,2017-01-01,year,TUR;SYR,CIV,1,0,Egypt ad-injection part excluded (not espionage)
+CIVR0171,1,NSO-linked targeting of an Amnesty researcher and a Saudi dissident,KINGDOM,SAU,suspected,2018-06-01,month,,CIV,0,0,victim location not stated
+CIVR0166,1,Saudi-linked Pegasus infection of Omar Abdulaziz in Canada,KINGDOM,SAU,suspected,2018-06-01,year,CAN,CIV,0,0,
+CIVR0162,1,Reckless VI: Rio Doce journalists targeted after a colleague's killing,RECKLESS-1,MEX,suspected,2017-05-01,month,MEX,CIV,1,0,Reckless series 6
+CIVR0156,1,Reckless VII: Griselda Triana targeted,RECKLESS-1,MEX,suspected,2017-05-01,month,MEX,CIV,1,0,Reckless series 7
+CIVR0314,1,FinFisher targeting of Bahraini activists,FinFisher operator (Bahrain),BHR,suspected,2012-04-01,year,BHR,CIV,1,0,
+CIVR0309,1,Hacking Team RCS targeting of Mamfakinch,Hacking Team RCS operator (Morocco),MAR,suspected,2012-07-01,year,MAR,CIV,1,0,
+CIVR0309,2,Hacking Team RCS compromise of Ahmed Mansoor,Hacking Team RCS operator (UAE),ARE,suspected,2012-07-01,year,ARE,CIV,1,0,
+CIVR0302,1,APT1 GLASSES malware against a Tibetan human rights organization,APT1,CHN,suspected,2010-01-01,year,,CIV,0,0,victim location not stated
+CIVR0300,1,FinSpy targeting of the Ethiopian opposition (Ginbot 7),FinFisher operator (Ethiopia),ETH,suspected,2012-01-01,year,ETH,CIV,1,0,Vietnam sample in the same report not coded (insufficient detail in excerpt)
+CIVR0293,1,Malware attacks on the Syrian opposition (June 2013),Pro-Government Electronic Actors,SYR,suspected,2013-06-01,month,SYR,CIV,1,0,
+CIVR0281,1,Hacking Team RCS targeting of ESAT journalists,INSA (suspected),ETH,suspected,2013-12-01,month,USA,CIV,0,0,
+CIVR0265,1,Hacking Team Android implant in Qatif Saudi Arabia,Hacking Team RCS operator (Saudi Arabia),SAU,suspected,2014-01-01,year,SAU,CIV,1,0,
+CIVR0238,1,ESAT journalists targeted again with Hacking Team spyware,INSA (suspected),ETH,suspected,2014-11-01,month,USA,CIV,0,0,
+CIVR0229,1,South Korea NIS use of Hacking Team RCS,National Intelligence Service (South Korea),KOR,suspected,2015-01-01,year,KOR,CIV,1,0,targets not fully identified
+CIVR0196,1,Reckless Redux: senior Mexican politicians targeted with NSO spyware,RECKLESS-1,MEX,suspected,2016-06-01,month,MEX,GOV,1,0,screen missed: no attribution wording
+CIVR0138,1,KINGDOM Pegasus targeting of NYT journalist Ben Hubbard,KINGDOM,SAU,suspected,2018-06-01,month,,CIV,0,0,victim location not stated
+CIVR0134,1,NSO targeting of reform voices in Togo,REDLIONS,TGO,suspected,2019-01-01,year,TGO,CIV,1,0,
+CIVR0130,1,MONARCHY Pegasus hack of Al Jazeera journalists,MONARCHY,SAU,stated,2020-07-01,month,QAT,CIV,0,0,Great iPwn operator 1
+CIVR0130,2,SNEAKY KESTREL Pegasus hack of Al Jazeera journalists,SNEAKY KESTREL,ARE,stated,2020-07-01,month,QAT,CIV,0,0,Great iPwn operator 2
+CIVR0122,1,LULU Pegasus hacking of Bahraini activists,LULU,BHR,stated,2020-06-01,month,BHR,CIV,1,0,
+CIVR0112,1,TOROGOZ Pegasus hacking of Salvadoran media and civil society,TOROGOZ,SLV,suspected,2020-07-01,month,SLV,CIV,1,0,
+CIVR0109,1,Pegasus hacking of Jordanian human rights defenders and journalists,MANSAF,JOR,suspected,2019-08-01,month,JOR,CIV,1,0,
+CIVR0106,1,CatalanGate Pegasus and Candiru targeting of Catalans,CatalanGate operator,ESP,suspected,2017-01-01,year,ESP,CIV,1,0,
+CIVR0107,1,Pegasus infection at the UK Prime Minister's Office (UAE-linked),UAE-linked Pegasus operator,ARE,suspected,2020-07-01,year,GBR,GOV,0,0,UK officials operator 1
+CIVR0107,2,Pegasus infection at the UK Foreign Office (India-linked),India-linked Pegasus operator,IND,suspected,2020-01-01,year,GBR,GOV,0,0,UK officials operator 2
+CIVR0107,3,Pegasus infection at the UK Foreign Office (Cyprus-linked),Cyprus-linked Pegasus operator,CYP,suspected,2020-01-01,year,GBR,GOV,0,0,UK officials operator 3
+CIVR0107,4,Pegasus infection at the UK Foreign Office (Jordan-linked),Jordan-linked Pegasus operator,JOR,suspected,2020-01-01,year,GBR,GOV,0,0,UK officials operator 4
+CIVR0103,1,GeckoSpy: Pegasus against Thailand's pro-democracy movement,GeckoSpy operator,THA,suspected,2020-10-01,month,THA,CIV,1,0,
+CIVR0100,1,New Pegasus abuses against Mexican journalists and a human rights defender,Pegasus operator (Mexico),MEX,suspected,2019-01-01,year,MEX,CIV,1,0,not attributed to a specific customer; coded like the Reckless series
+CIVR0463,1,NSO-powered targeting of an Amnesty staff member and a Saudi activist,KINGDOM,SAU,suspected,2018-06-01,month,,CIV,0,0,same operation as CIVR0171 (Citizen Lab)
+CIVR0459,1,Phishing wave against Egyptian civil society via third-party apps,Egyptian authorities (suspected),EGY,suspected,2019-01-01,month,EGY,CIV,1,0,
+CIVR0453,1,Pegasus targeting of Moroccan human rights defenders,NSO customer (Morocco),MAR,suspected,2017-01-01,year,MAR,CIV,1,0,
+CIVR0447,1,Network injection attacks on Moroccan journalist Omar Radi,NSO customer (Morocco),MAR,suspected,2019-01-01,year,MAR,CIV,1,0,
+CIVR0474,1,Pegasus surveillance of Salvadoran journalists (Amnesty verification),TOROGOZ,SLV,suspected,2020-07-01,month,SLV,CIV,1,0,same operation as CIVR0112
