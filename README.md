@@ -11,6 +11,12 @@ pip install -r requirements.txt
 Rscript -e 'install.packages(c("dga","LCMCR","coda"))'
 ```
 
+If that second command gives you issues, try:
+
+```bash
+Rscript -e "dir.create(Sys.getenv('R_LIBS_USER'), recursive=TRUE, showWarnings=FALSE); .libPaths(Sys.getenv('R_LIBS_USER')); install.packages(c('dga','LCMCR','coda'), repos='https://cloud.r-project.org')"
+```
+
 1. **Check every number (1 minute).** This rebuilds Tables 3, 5, 6, 9, 12 and 13 and Figures 1 and 3, then compares 92 numbers with the report and slides.
    ```bash
    python3 code/results.py
