@@ -1,0 +1,572 @@
+\documentclass[sigconf]{acmart}
+\settopmatter{printacmref=false}
+\setcopyright{none}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\pagestyle{plain}
+\acmConference[IDC4290]{Projects in Data Science}{Fall 2026}{Tallahassee, FL, USA}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds,calc}
+\usepackage{multirow}
+
+\newcommand{\Nhat}{\widehat{N}}
+\newcommand{\repo}{https://github.com/BryceAnderson-108/who-gets-seen}
+
+\begin{document}
+
+\title{Who Gets Seen? A Capture--Recapture Framework for Estimating Unreported State Cyber Operations}
+
+\author{Bryce Anderson}
+\affiliation{%
+  \institution{Florida State University}
+  \city{Tallahassee}
+  \state{Florida}
+  \country{USA}}
+
+\begin{abstract}
+Public datasets of state cyber operations are compiled from what security vendors, governments, civil-society labs and journalists choose to publish, and in our aggregation of five such datasets (1,608 records describing 1,235 operations, 2010--2020) China, Russia, Iran and North Korea (the ``Big Four'') account for 78\% of operations. Prior work shows that this reporting is skewed, but no study has estimated how many operations went unreported, or whether counting them would change which states appear responsible. Our key idea is to treat each kind of reporter, rather than each dataset, as a separate list of sightings, so that the overlap between reporters carries information about the operations nobody reported. We apply multiple-systems estimation, a capture--recapture method from human-rights statistics, after linking records with a supervised model that reads the archived text of each record's sources, coding whether each source is original evidence, and carrying linkage and coding uncertainty into two Bayesian estimators through 20 imputed versions of the data. Reporters rarely overlap (83\% of captured operations are seen by one kind of reporter), about 3 in 10 operations in the 6 measurable groups went unreported, and the corrected Big Four share does not fall (0.940 observed, 0.944 corrected; change $+0.004$, 95\% interval $[-0.078, +0.022]$).
+\end{abstract}
+
+\begin{CCSXML}
+<ccs2012><concept><concept_id>10002950.10003648.10003688</concept_id><concept_desc>Mathematics of computing~Statistical paradigms</concept_desc><concept_significance>500</concept_significance></concept><concept><concept_id>10002978</concept_id><concept_desc>Security and privacy</concept_desc><concept_significance>300</concept_significance></concept></ccs2012>
+\end{CCSXML}
+\ccsdesc[500]{Mathematics of computing~Statistical paradigms}
+\ccsdesc[300]{Security and privacy}
+
+\keywords{capture--recapture, multiple-systems estimation, record linkage, reporting bias, cyber conflict}
+
+\maketitle
+
+{\let\thefootnote\relax\footnotetext{Code, derived data and the commands that rebuild every table and figure: \url{\repo}. The script \texttt{code/results.py} recomputes every number in this report from the data files.}}
+
+\section{Introduction}
+
+Quantitative research on state cyber conflict rests on a small number of incident datasets, among them the European Repository of Cyber Incidents (EuRepoC), the Council on Foreign Relations (CFR) Cyber Operations Tracker, the list of significant cyber incidents kept by the Center for Strategic and International Studies (CSIS), and the Dyadic Cyber Incident and Dispute dataset (DCID)~\cite{eurepoc2025,cfrtracker,csisincidents,valeriano2014dynamics}. None of these datasets observes cyber operations directly. Each compiles operations that a security vendor, a government, a civil-society lab or a journalist chose to investigate and disclose. In our aggregation of the four datasets and a list we built from civil-society reports, 78\% of the 1,235 operations from 2010--2020 are attributed to the Big Four. If reporters notice some states' operations more readily than others', this share mixes how active states are with how visible they are. This can lead to inaccurate analyses and conclusions drawn from cyber incident data.
+
+Two lines of work in this research area address this data. The first builds and analyses incident datasets, which are widely used to study the dynamics and strategy of cyber conflict~\cite{valeriano2014dynamics,valeriano2018strategy}. The second documents that the reporting process itself is skewed. Maschmeyer et al.~\cite{maschmeyer2021tale} show that commercial threat reports rarely cover threats to civil society, and that the reports that do and that name a culprit blame China, Russia or Iran in 35 of 40 cases (88\%). Oppenheimer~\cite{oppenheimer2024discovering} and Vi\'ci\'c et al.~\cite{vicic2026iceberg} show that the way operations are discovered shapes what datasets contain. Neither line of existing literature estimates how many operations went unreported.
+
+Existing work treats the datasets as independent units of observation. This research instead treats the \emph{reporters} as an independent unit: an operation is ``captured'' by a kind of reporter when that reporter published original evidence about it. In this design, an operation documented by both a vendor and a government counts as a recapture, and the overlap between reporters gives the base to estimate the count of unseen operations in the chosen temporal scope. This is the principle of capture--recapture and of its multi-list form, multiple-systems estimation (MSE), which has been used to estimate unrecorded killings in armed conflicts~\cite{lum2013mse,davenport2002views}. The research question we approach is therefore:
+\begin{quote}
+\textbf{(RQ)} After correcting for operations that no reporter documented, is the share of state cyber operations attributed to the Big Four lower than the reported share?
+\end{quote}
+Our hypothesis is that the reported data overstate the Big Four; the null hypothesis is that correction does not lower the share.
+
+Applying MSE to cyber reporting raises three challenges. \textbf{C1 (sparse overlap):} reporters document largely different operations; vendors and labs share 7 of 414 vendor-documented operations, and with vendors, governments and labs alone none of the 16 analysis groups can be estimated. \textbf{C2 (record linkage):} the same operation appears under different names, actor aliases and dates in different datasets, and a false link would create an artificial overlap that would push the estimate down. \textbf{C3 (uncertain inputs):} both the linkage and the judgment of whether a source is original evidence are imperfect and must be accounted for to handle the uncertainty of any estimate.
+
+To address C1, we recover the text of 1,436 cited documents from the Common Crawl web archive~\cite{commoncrawl}, which lets us code the media as a fourth list of original sightings, and we add a channel-drop rule for reporters that share no operations within a group. To address C2, we train a supervised pair scorer on hand-labelled record pairs, with comparison features that include the similarity of the full text of each record's sources, and we cluster with average linkage to prevent chaining. To address C3, we use multiple imputation~\cite{rubin1987multiple}: 20 plausible versions of the linkage and the coding, each estimated with two Bayesian MSE models, dga~\cite{madigan1997bayesian} and LCMCR~\cite{manrique2016dp}, whose updated estimates are pooled. Our contributions are:
+\begin{itemize}
+\item \emph{Conceptual:} to our knowledge, the first multiple-systems estimate of unreported state cyber operations, with kinds of reporters rather than datasets as the lists.
+\item \emph{Technical:} an MSE pipeline for sparse, noisy event reports that combines supervised linkage with archived source text, originality coding, a channel-drop rule for zero-overlap reporters, and joint imputation of linkage and coding.
+\item \emph{Experimental:} on 1,608 records, the pipeline shows that reporters barely overlap (83\% of captured operations seen by one kind of reporter), that about 3 in 10 operations in the measurable groups went unreported, and that the corrected Big Four share does not fall (change $+0.004$) under any estimator or analysis choice we tested.
+\end{itemize}
+
+\section{Related Work}
+
+\textbf{Cyber incident datasets.} DCID records cyber incidents between rival states~\cite{valeriano2014dynamics,valeriano2018strategy}; EuRepoC, the CFR tracker and the CSIS list compile publicly reported operations with attributions and sources~\cite{eurepoc2025,cfrtracker,csisincidents}. Public attribution can be considered a strategic act because it shapes the discourse around what governments and firms choose to disclose~\cite{egloff2020attribution}. These datasets are built to cover reported events, and they are routinely analysed as if they were the population of operations. Because they do not model the reporting process, they cannot say what share of operations is missing, or how that share differs between attacking states.
+
+\textbf{Reporting bias in event data.} Event data compiled from news reports are known to favour visible, severe and accessible events~\cite{weidmann2016reporting}, and different sources can contribute different information about the same conflict~\cite{davenport2002views}. For cyber operations, Maschmeyer et al.~\cite{maschmeyer2021tale} code commercial and independent threat reports and find that commercial reports underrepresent civil society; Oppenheimer~\cite{oppenheimer2024discovering} shows that the discovery process biases what is known; and Vi\'ci\'c et al.~\cite{vicic2026iceberg} examine the ``missingness'' of cyber events data. These studies document or model the skew, but none estimates the size of the unreported population.
+
+\textbf{Capture--recapture and MSE.} Capture--recapture estimates a population from overlapping incomplete lists~\cite{chapman1951,iwgdmf1995}; log-linear models extend it to several lists and model dependence between them~\cite{fienberg1972multiple,bishop1975discrete}. Bayesian model averaging over decomposable graphs (dga) handles dependence between lists~\cite{madigan1997bayesian,dga2023}, and Dirichlet-process latent-class models (LCMCR) handle heterogeneous capture probabilities~\cite{manrique2016dp}; both are standard in human-rights estimation~\cite{lum2013mse}. MSE requires record linkage~\cite{fellegi1969theory,christen2012datamatching,enamorado2019fastlink,linacre2022splink}, and linkage error biases the estimate~\cite{ding1994dual,diconsiglio2015coverage}. This literature assumes lists that overlap well and records that can be matched on stable identifiers such as names and birth dates, neither of which holds for cyber reporting.
+
+\textbf{Gap.} None of these lines combines the two: cyber datasets do not estimate what is unreported, and MSE has not been applied to cyber operations, where reporters overlap sparsely and both the linkage and the coding of sources are uncertain.
+
+\section{Problem Formulation}
+
+\subsection{Preliminaries: capture--recapture}
+Suppose $N$ units exist and two independent observers see each unit with probabilities $p_1$ and $p_2$. Then $\mathbb{E}[n_1] = Np_1$, $\mathbb{E}[n_2]=Np_2$ and the expected overlap is $\mathbb{E}[m] = Np_1p_2$, so that
+\begin{equation}
+\Nhat = \frac{(n_1+1)(n_2+1)}{m+1} - 1,
+\label{eq:chapman}
+\end{equation}
+Chapman's less biased form of the Lincoln--Petersen estimator $n_1n_2/m$~\cite{chapman1951}. With two observers, there are three assumptions that cannot be checked: the observers are independent, every unit has the same chance of being seen, and units are matched without error. If observers copy each other, or if some units are simply easier for everyone to see, the overlap $m$ is inflated and $\Nhat$ is too small; if $m=0$, $\Nhat$ is unbounded. With three or more lists, dependence between pairs of lists becomes estimable, and only the interaction among all lists jointly must be assumed away~\cite{fienberg1972multiple,iwgdmf1995}.
+
+\begin{table}[t]
+\caption{Notation.}
+\label{tab:notation}
+\small
+\begin{tabular}{ll}
+\toprule
+Symbol & Meaning \\
+\midrule
+$r$, $R$ & record; set of 1,608 records \\
+$o$, $O$ & operation (set of linked records); set of operations \\
+$U(r)$ & source documents cited by record $r$ \\
+$j \in \mathcal J$ & list: $V$ vendors, $G$ governments, $C$ labs, $M$ media \\
+$\mathbf x_o$ & capture history of $o$, $x_{oj}\in\{0,1\}$ \\
+$k$, $K$ & group (stratum); $K=16$ \\
+$n_k$, $N_k$, $\Nhat_k$ & observed, true and estimated operations in $k$ \\
+$\mu_{\mathbf x}$, $\lambda$ & expected count of pattern $\mathbf x$; log-linear terms \\
+$S$, $S_{\mathrm{obs}}$, $\Delta$ & corrected and observed Big Four share; $S - S_{\mathrm{obs}}$ \\
+$\tau$ & linkage threshold (default 0.5) \\
+$m$ & imputation version, $m=1,\dots,20$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Definitions and problem}
+Table~\ref{tab:notation} lists the notation.
+
+\textbf{Definition 1 (Record).} A record $r$ is one entry in a source dataset, with a perpetrator state, an actor, a start date, victim countries and victim type, and a set of cited source documents $U(r)$.
+
+\textbf{Definition 2 (Operation).} An operation $o$ is a set of records that describe the same campaign, i.e., one actor, one objective and overlapping time windows. Linkage maps the records $R$ to a partition into operations $O$.
+
+\textbf{Definition 3 (List and capture).} A list $j \in \mathcal{J} = \{V, G, C, M\}$ is a kind of reporter: vendors (including platforms), governments, civil-society labs and media. Operation $o$ is captured by list $j$, $x_{oj}=1$, if at least one source in $\bigcup_{r\in o} U(r)$ belongs to $j$ and presents original evidence. The vector $\mathbf{x}_o \in \{0,1\}^{4}$ is the capture history of $o$.
+
+\textbf{Definition 4 (Group).} Operations are grouped into $K=16$ strata $k$ by victim type (government, private sector, critical infrastructure, civil society) $\times$ victim-country income (high / not high) $\times$ perpetrator bloc (Big Four / other). $n_k$ is the number of observed operations and $N_k$ the unknown total in group $k$.
+
+\textbf{Definition 5 (Big Four share).} For a set of groups $\mathcal{K}$ with Big Four groups $\mathcal{K}_B$,
+\begin{equation}
+S = \frac{\sum_{k \in \mathcal{K}_{B}} N_k}{\sum_{k\in\mathcal{K}} N_k}, \quad S_{\mathrm{obs}} = \frac{\sum_{k \in \mathcal{K}_B} n_k}{\sum_{k\in\mathcal{K}} n_k}, \quad \Delta = S - S_{\mathrm{obs}}.
+\label{eq:share}
+\end{equation}
+
+\begin{center}
+\fbox{\parbox{0.93\columnwidth}{\textbf{Problem.} \emph{Given} records $R$ from five datasets and the documents they cite, \emph{find} the operations $O$, their capture histories $\mathbf x_o$, and posterior distributions of $N_k$ and $\Delta$, \emph{such that} linkage and coding uncertainty are reflected in the intervals, and the hypothesis that the data overstate the Big Four is decided by a rule fixed in advance.}}
+\end{center}
+
+\textbf{Decision rule.} The hypothesis is supported if the 95\% interval of $\Delta$ lies below 0; we call the result a \emph{robust null} (no meaningful change) if the 90\% interval lies within $\pm 0.05$; otherwise the result is \emph{inconclusive}.
+
+\section{Data and Analysis}
+
+\begin{table}[t]
+\setlength{\tabcolsep}{3.5pt}
+\caption{Source datasets. Raw rows are the downloads; records are the rows kept by the scope rule (start year 2010--2020, attributed to a named state).}
+\label{tab:data}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Dataset & Raw rows & Named state & Records \\
+\midrule
+EuRepoC 1.3.2~\cite{eurepoc2025} & 3,414 & 947 & 479 \\
+CSIS significant incidents~\cite{csisincidents} & 1,093 & 651 & 410 \\
+CFR operations tracker~\cite{cfrtracker} & 845 & 742 & 340 \\
+DCID 2.0~\cite{valeriano2014dynamics} & 433 & 433 & 335 \\
+Citizen Lab + Amnesty (ours) & 259 rep. & -- & 44 \\
+\midrule
+\textbf{Total records} & & & \textbf{1,608} \\
+Operations (default linkage) & & & 1,235 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Datasets and preprocessing.} Table~\ref{tab:data} summarizes the five sources. The scope rule keeps operations that start in 2010--2020 and are attributed to a named state; operations attributed only to an unnamed state are excluded. CSIS entries are one-line descriptions, so state attribution was coded with keyword rules, with undecided entries coded by hand. The civil-society list was built by us from 259 Citizen Lab and Amnesty Security Lab reports, each read for operations with a named perpetrator state, which yields 44 operations. Normalization maps countries to ISO-3 codes, unifies dates with a precision flag, resolves actor names through 2,586 aliases (2,566 from MITRE ATT\&CK and the MISP threat-actor galaxy, 20 added by hand), and assigns victim types and World Bank income groups. Each of the 2,748 cited URLs is assigned to a list by its web domain. Big Four perpetrators account for 1,264 of 1,608 records (78.6\%) and 77.9\% of the 1,235 operations.
+
+\textbf{Observation 1: reporters rarely see the same operations (C1).} Figure~\ref{fig:capture} shows the capture patterns of the 685 operations with at least one original capture: 83\% are seen by only one kind of reporter. Vendors and labs share 7 of the 414 vendor-documented operations, and governments and labs share 1 (Table~\ref{tab:overlap}). The pooled vendor--lab log odds ratio is $-2.70$ $[-3.48, -1.92]$ (Table~\ref{tab:h4}), i.e., vendors and labs document different operations far more often than chance would predict. \emph{Design choice:} with vendors, governments and labs alone, no group passes the estimability rule (Section~\ref{sec:drop}). We therefore code the media as a fourth list from recovered article text, which raises the number of operations seen by two or more reporters from 54 to 117, and we add a channel-drop rule.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/capture_patterns.pdf}
+\caption{Capture patterns of the 685 operations with at least one original capture (default linkage). Blue: seen by one kind of reporter; orange: seen by two or more. Most operations are seen by one reporter only.}
+\Description{Horizontal bar chart: vendors only 328, media only 125, governments only 64, labs only 51; all multi-reporter patterns are 33 or fewer.}
+\label{fig:capture}
+\end{figure}
+
+\begin{table}[t]
+\caption{Pairwise overlap between lists: operations documented with original evidence by both (default linkage, 685 captured operations).}
+\label{tab:overlap}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Pair & Shared & Smaller list & Shared / smaller \\
+\midrule
+Vendors--Governments & 46 & 135 & 34\% \\
+Governments--Media & 42 & 135 & 31\% \\
+Vendors--Media & 50 & 206 & 24\% \\
+Vendors--Labs & 7 & 65 & 11\% \\
+Labs--Media & 7 & 65 & 11\% \\
+Governments--Labs & 1 & 65 & 2\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\caption{Vendor--lab log odds ratio (0.5 added to each cell), pooled and within victim types, with 95\% intervals. Negative values mean that vendors and labs document different operations.}
+\label{tab:h4}
+\small
+\begin{tabular}{lrc}
+\toprule
+Operations & Log odds ratio & 95\% interval \\
+\midrule
+All (pooled) & $-2.70$ & $[-3.48, -1.92]$ \\
+Critical infrastructure & $-0.95$ & $[-4.91, 3.01]$ \\
+Private sector & $-1.58$ & $[-3.46, 0.29]$ \\
+Government & $-1.87$ & $[-3.69, -0.05]$ \\
+Civil society & $-3.03$ & $[-4.02, -2.05]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:overlap} shows that labs are the most isolated list: no other list shares more than 11\% of the smaller list's operations with labs. Table~\ref{tab:h4} shows the specialization behind this: the vendor--lab association weakens within three victim types but stays strongly negative within civil society. This would make sense as civil society is where labs concentrate.
+
+\textbf{Observation 2: the same operation has many names (C2).} Datasets name the same operation differently (e.g., ``Ukraine Power Grid 2'', ``Kiev Power outage\_A'' and ``A compromise causes a power outage in Kiev, Ukraine''), DCID records do not carry descriptions, and one dataset can split an operation into several different records. \emph{Design choice:} The amount of records is too large to manually review, so a supervised scorer that compares actors, dates, victims, shared sources and the full text of the cited documents, rather than names alone, is used.
+
+\textbf{Observation 3: much media coverage is not original (C3).} In a random sample of 120 news articles, 27 (22.5\%) contain original evidence; the rest repeat a vendor or government report. \emph{Design choice:} count only original sources as captures, and carry the coder's error forward through imputation rather than treating its labels as exact.
+
+\begin{table}[t]
+\caption{Cited sources by list: URLs, URLs with recovered archive text, and sources coded as original evidence (machine labels before imputation). Platforms are counted with vendors in the analysis.}
+\label{tab:sources}
+\small
+\begin{tabular}{lrrr}
+\toprule
+List & URLs & With text & Original \\
+\midrule
+Vendors ($V$) & 462 & 296 & 462 \\
+Platforms (counted as $V$) & 21 & 14 & 21 \\
+Governments ($G$) & 158 & 79 & 158 \\
+Civil-society labs ($C$) & 68 & 31 & 68 \\
+Media ($M$) & 1,858 & 1,016 & 248 \\
+Not evidence (home pages, broken) & 181 & -- & 0 \\
+\midrule
+Total (694 domains) & 2,748 & 1,436 & 957 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Observation 4: many operations have no usable source.} Of the 1,235 operations, 550 have no original capture: 313 are listed only by CSIS, whose entries cite no sources; 157 are cited only by news articles that repeat another report; 68 only by news articles whose text could not be recovered; 8 only by links that are not evidence; and 4 have no links for other reasons. \emph{Design choice:} these operations stay in the observed counts but cannot enter our MSE calculation.
+
+\section{Methodology}
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[node distance=4mm and 4.5mm, box/.style={draw, rounded corners, align=center, font=\footnotesize, minimum height=11mm, text width=23mm}, data/.style={box, fill=gray!10}, comp/.style={box, fill=orange!15, draw=orange!70!black}, arr/.style={-{Stealth[length=2mm]}, thick}]
+\node[data] (rec) {Five datasets\\1,608 records};
+\node[data, below=of rec] (src) {2,748 cited URLs};
+\node[comp, right=of rec] (link) {\textbf{C2} Supervised linkage\\pair scorer + text,\\average linkage};
+\node[comp, right=of src] (cc) {\textbf{C1} Common Crawl\\text, originality\\coding};
+\node[box, right=of link] (ops) {Operations\\(20 linkage versions)};
+\node[box, right=of cc] (codes) {Original captures\\(20 coding versions)};
+\node[comp] (ch) at ($(ops.east)!0.5!(codes.east) + (19mm,0)$) {\textbf{C1} Capture histories,\\16 groups,\\channel-drop rule};
+\node[comp, right=of ch] (est) {\textbf{C3} dga + LCMCR\\per group, per version;\\pooled draws};
+\node[data, right=of est] (out) {$N_k$, coverage,\\Big Four share $\Delta$};
+\draw[arr] (rec) -- (link); \draw[arr] (src) -- (cc); \draw[arr] (cc) -- (link);
+\draw[arr] (link) -- (ops); \draw[arr] (cc) -- (codes);
+\draw[arr] (ops) -- (ch); \draw[arr] (codes) -- (ch); \draw[arr] (ch) -- (est); \draw[arr] (est) -- (out);
+\end{tikzpicture}
+\caption{Framework. Orange components answer challenges C1--C3. Archived source text feeds both linkage and originality coding; linkage and coding are each drawn 20 times (multiple imputation), and every version is estimated with two Bayesian MSE models whose draws are pooled.}
+\Description{Flow diagram from datasets and cited URLs through linkage and source coding to capture histories, estimation, and the Big Four share.}
+\label{fig:framework}
+\end{figure*}
+
+Figure~\ref{fig:framework} shows the framework. We describe the final method here; the alternatives we compared against are the baselines in Section~\ref{sec:eval}.
+
+\subsection{Supervised record linkage (C2)}
+
+To address C2, we score every plausible pair of records with a supervised model and group records into operations by clustering the calibrated scores.
+
+\textbf{Candidates.} Pairs of records are blocked on the same perpetrator state or the same primary victim country within one year, or on the same actor within three years. This gives 96,046 candidate pairs, within and across datasets.
+
+\textbf{Features and scorer.} For each pair we compute 19 features: same actor, actor known, same perpetrator state, number of shared source URLs, overlap of source domains, of victim countries, of name tokens and of description tokens, the cosine similarity of TF-IDF (term frequency--inverse document frequency) vectors of name and description, the date gap and date overlap, an actor-profile flag and its interaction with the actor, two same-dataset interactions, a same-dataset flag, and three features computed from the archived text of the records' sources (its cosine similarity, whether both records have text, and their product). A logistic regression on standardized features with an L2 penalty ($C=0.5$) estimates
+\begin{equation}
+P(\text{match}\mid \mathbf{z}) = \sigma(\beta_0 + \boldsymbol\beta^\top \mathbf{z}), \qquad \sigma(t) = 1/(1+e^{-t}).
+\label{eq:lr}
+\end{equation}
+It is trained on 118 pairs labelled by hand by the author and on 112 further pairs labelled by an LLM annotator; evaluation uses only the human labels, and every human pair is scored by a model that did not train on it (Section~\ref{sec:eval}). The largest positive standardized weights belong to the source-text similarity (1.23), the same actor (0.81) and the same perpetrator state (0.60).
+
+\textbf{Calibration and clustering.} Scores are recalibrated with Platt scaling~\cite{platt1999probabilistic},
+\begin{equation}
+\tilde p = \sigma(a\,\mathrm{logit}(p)+b),
+\label{eq:platt}
+\end{equation}
+with $a = 0.894$ and $b = -0.391$ fitted on the cross-fitted predictions. Records are grouped into operations by average-linkage clustering: two groups merge only if the mean calibrated score across their record pairs is at least $\tau$ (default $\tau = 0.5$; we use 0.3 and 0.8 as loose and strict settings). Connected components, by contrast, chain child records (e.g., a group profile) to unrelated operations; average linkage limits these types of merges.
+
+\subsection{Source text and originality coding (C1, C3)}
+
+To address C1, we recover the text of cited sources so that the media can serve as a fourth list, and, to prepare for C3, we code each source as original evidence or not.
+
+\textbf{Archived text.} For each cited URL other than non-evidence links (2,567 sources), we look up archived copies in 22 Common Crawl snapshots~\cite{commoncrawl} by binary search over each snapshot's index and download only the relevant byte ranges; main text is extracted with Trafilatura~\cite{barbaresi2021trafilatura}. This recovers usable text (more than 300 characters) for 1,436 sources (56\%), including 1,016 of 1,858 news articles, without needing to contact any news site.
+
+\textbf{Originality.} Vendor, government and lab documents are original by default. A news article counts as a capture only if it adds its own evidence: its own sources, obtained documents, its own analysis, or the first report of an official attribution. Keyword rules decide clear cases (an article published after an earlier vendor, government or lab source that names that organization or uses derivative phrasing is derivative); the remaining articles are scored by a logistic model on sourcing cues trained on 120 coded articles. The model uses 19 features: counts per 1,000 words of eight own-sourcing patterns (e.g., ``has learned'', ``obtained by'', ``told Reuters'', ``according to officials'') and six derivative patterns (e.g., ``according to a report'', ``said in a blog post'', ``researchers at''), indicators for any own or derivative cue, the log text length, and the two keyword-rule labels. Its weights are readable: ``according to officials'' and ``has learned'' raise the probability of originality, while ``according to a report'' and ``researchers said'' lower it. Articles without recovered text are coded as not original.
+
+\subsection{Capture histories and the channel-drop rule (C1)}
+\label{sec:drop}
+
+To address the remaining part of C1, we decide in each group which lists can enter the estimate. Capture histories $x_{oj}$ follow Definition~3; operations with no original capture (550 at the default threshold) cannot enter MSE and are reported separately. A group is \emph{estimable} if $n_k \ge 20$, at least three lists are active, and every pair of active lists shares at least one operation. When two lists share no operation, their interaction term is unidentified and $N_k$ is unbounded. The channel-drop rule therefore removes, within the group, the list involved in the most zero-overlap pairs (ties: the smaller list), and repeats until no zero-overlap pair remains; the group is estimable if three lists remain. Operations seen only by a dropped list remain in $n_k$, and $N_k$ is floored at $n_k$.
+
+\subsection{Multiple-systems estimation (C3)}
+\label{sec:mse}
+
+With $J$ lists, the expected count of each capture pattern $\mathbf{x}$ follows a log-linear model
+\begin{equation}
+\log \mu_{\mathbf x} = \lambda + \sum_j \lambda_j x_j + \sum_{j<l} \lambda_{jl}x_j x_l, \qquad \mu_{\mathbf 0} = e^{\lambda},
+\label{eq:loglin}
+\end{equation}
+where $\mu_{\mathbf 0}$ is the expected number of unseen operations and $\lambda_{jl}$ captures dependence between lists. As in all MSE, the highest-order interaction is not identifiable and is assumed to be zero. The \emph{independence model} ($\lambda_{jl}=0$) serves as a baseline. \textbf{dga}~\cite{madigan1997bayesian,dga2023} averages the posterior of $\mu_{\mathbf 0}$ over all decomposable graphical models (i.e., all dependence patterns) with a Dirichlet prior ($\delta = 2^{-J}$) and a prior on the total $N$ proportional to $1/N$. \textbf{LCMCR}~\cite{manrique2016dp} assumes latent classes with class-specific capture probabilities and independence within classes, with a stick-breaking prior over up to 10 classes, fitted by Markov chain Monte Carlo; we run two chains and require $\hat R < 1.05$, rerunning longer once if needed. The primary estimate pools the draws of both models with equal weight; if LCMCR does not converge, dga alone is used.
+
+\subsection{Uncertainty propagation (C3)}
+
+To address C3, we impute the two uncertain inputs and estimate on every imputed version.
+
+\textbf{Linkage imputation.} For version $m = 1,\dots,20$, each candidate pair is drawn as a match with probability equal to its calibrated score $\tilde p$, and the drawn matches are clustered with average linkage at 0.5.
+
+\textbf{Coding imputation.} From the coded samples we estimate, separately for media and for other lists, the probability that a source is truly original given its machine label; for each version the rates are drawn from $\mathrm{Beta}(1+s, 1+f)$, where $s$ and $f$ count agreeing and disagreeing labels, and every source without a reference label is redrawn. Version $m$ pairs linkage version $m$ with coding version $m$. Each version is estimated in every estimable group; 200 posterior draws per group and version are pooled into 4,000 draws, and $S$, $S_{\mathrm{obs}}$ and $\Delta$ (Equation~\ref{eq:share}) are computed draw by draw. Stacking posterior draws across imputations approximates the posterior that integrates over linkage and coding~\cite{rubin1987multiple}.
+
+\textbf{Non-estimable groups} enter $S$ only as bounds: at face value ($N_k = n_k$) and scaled by the largest correction factor $\Nhat_k/n_k$ among estimable groups of the same bloc.
+
+\begin{figure}[t]
+\small
+\fbox{\begin{minipage}{0.95\columnwidth}
+\textbf{Algorithm 1: estimation with joint linkage--coding imputation}\\[2pt]
+\textbf{Input:} records $R$, candidate pairs with calibrated scores $\tilde p$, sources with machine and reference labels.\\
+\textbf{for} $m = 1,\dots,20$ \textbf{do}
+\begin{enumerate}\setlength{\itemsep}{0pt}
+\item draw each candidate pair as a match with probability $\tilde p$; cluster the drawn matches by average linkage at 0.5 $\rightarrow O^{(m)}$;
+\item draw originality rates from $\mathrm{Beta}(1+s,1+f)$; redraw each unverified source label;
+\item build capture histories and groups; apply the channel-drop rule;
+\item in each estimable group run dga and two LCMCR chains; keep 200 pooled draws of $N_k$, floored at $n_k$;
+\end{enumerate}
+\textbf{end for}\\
+Stack the $20\times200$ draws; compute $S$, $S_{\mathrm{obs}}$, $\Delta$ per draw; report medians and intervals; apply the decision rule.
+\end{minipage}}
+\Description{Pseudocode of the imputation and estimation loop.}
+\end{figure}
+
+\textbf{Complexity.} Candidate generation is linear in the number of blocked pairs (96,046 here), and the scorer is linear in pairs and features. Average-linkage clustering is quadratic only within connected components of the candidate graph, which hold at most a few dozen records. Estimation cost is dominated by the Markov chains of LCMCR and grows with the number of groups and versions, not with the number of records.
+
+\section{Evaluation}
+\label{sec:eval}
+
+We answer five research questions. \textbf{RQ1} (overall comparison): does each component beat its baselines, i.e., supervised linkage against standard linkage, the cue model against simpler coders, and the pooled estimator against simpler estimators, and what is the corrected Big Four share? \textbf{RQ2} (ablation): what does each component contribute? \textbf{RQ3} (sensitivity): how sensitive is the finding to analysis choices? \textbf{RQ4} (efficiency): what does the pipeline cost? \textbf{RQ5} (case study): how does one operation pass through the pipeline, and where does it fail?
+
+\subsection{Setup}
+
+\textbf{Reference data.} \emph{Linkage:} 120 record pairs were drawn, 30 per score band (certain, high, mid and low) of the first unsupervised linkage run, and labelled by hand by the author; 2 marked ``cannot tell'' are excluded, leaving 118 pairs (49 matches). Because the low band holds 5,229 candidate pairs and the certain band 203, each pair is weighted by its band size over the number of pairs sampled from it. Our scorer is cross-fitted, i.e., each pair is scored only by models that did not train on it (5 folds, repeated 20 times)~\cite{chernozhukov2018double}. \emph{Coding:} 50 fresh CSIS entries, 120 news articles and 50 other sources, coded blind to the machine labels by an LLM annotator. We first checked the annotator against the human pair labels: it agreed on 82\% of 116 decided pairs (Cohen's $\kappa = 0.61$ $[0.46, 0.75]$), so human labels remain the reference wherever they exist. \emph{Estimation:} for each of the 6 estimable groups we fit two generators to its observed table, a log-linear model (dependence between lists) and a two-class latent model (heterogeneous capture probabilities), and simulate 50 tables from each with a known total $N$: $6 \times 2 \times 50 = 600$ tables. \emph{Finding:} the real data, over the 20 imputed versions.
+
+\textbf{Baselines.} \emph{Linkage:} a deterministic rule (link if a source URL and the actor are shared); Splink, an unsupervised Fellegi--Sunter implementation~\cite{fellegi1969theory,linacre2022splink}; and Splink with the perpetrator weight recalibrated on the human labels, linking across datasets only. Splink compares actor, perpetrator, URLs, victims, dates and a name-and-description similarity, but not the archived source text. \emph{Coding:} keyword rules and a word-frequency (TF-IDF) logistic classifier. \emph{Estimation:} the independence model, dga alone and LCMCR alone. \emph{Finding:} the uncorrected share and Chapman's two-list estimator (Equation~\ref{eq:chapman})~\cite{chapman1951}.
+
+\textbf{Metrics.} \emph{Linkage:} band-weighted precision, recall and F1 ($\uparrow$) at $\tau = 0.5$, with 1,000 within-band bootstrap resamples, and the area under the ROC curve (AUC, $\uparrow$). \emph{Coding:} Cohen's $\kappa$~\cite{cohen1960kappa} ($\uparrow$), $\kappa = (p_o - p_e)/(1-p_e)$ with $p_o$ the observed and $p_e$ the chance agreement, with bootstrap intervals. \emph{Estimation:} coverage of the 95\% interval ($\uparrow$, target 85\%), mean absolute relative bias ($\downarrow$) and relative root mean squared error, $\mathrm{RMSE} = \sqrt{\mathrm{mean}((\Nhat - N)/N)^2}$ ($\downarrow$). \emph{Finding:} $\Delta$ with its 95\% and 90\% intervals and the decision rule.
+
+\textbf{Pre-specified targets.} Fixed before the estimation results were seen: linkage F1 $\ge 0.90$, otherwise linkage is imputed; $\kappa \ge 0.80$ with a lower interval bound $\ge 0.67$, otherwise coding is imputed; coverage $\ge 85\%$ in each group under both generators.
+
+\textbf{Implementation.} Python 3.13 with scikit-learn 1.9.1, pandas 3.0.5 and Splink 4.0.17; R 4.3.3 with dga 2.0.2 and LCMCR 0.4.14. All runs used a four-core Intel Xeon (2.3 GHz) with 15 GB memory and fixed seeds (gold draw 20261130; simulation 20261122; imputation version $m$ uses the base seed plus $m$). Splink baselines block like our scorer and estimate parameters by expectation--maximization. The scorer uses an L2-regularized logistic regression ($C=0.5$) on standardized features. dga uses 4,000 posterior draws with an automatically widened grid; LCMCR uses $K=10$, $a_\alpha=b_\alpha=0.25$, 10,000 burn-in iterations, thinning 20 and two chains of 2,000 draws.
+
+\textbf{Reproducibility.} The repository contains the code, the hand labels, and every derived data file needed to rebuild the tables (pair features and scores, capture histories, group tables, posterior draws and simulation results), but not the raw downloads or the archived article text, which it lists with download steps.
+
+\subsection{RQ1: overall comparison}
+
+\begin{table}[t]
+\caption{Linkage quality on 118 human-labelled pairs at $\tau=0.5$ (band-weighted; F1 with 95\% bootstrap interval). Best in bold, second underlined. Last row: our scorer relative to the best baseline on each metric.}
+\label{tab:linkage}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccc}
+\toprule
+Method & Precision $\uparrow$ & Recall $\uparrow$ & F1 $\uparrow$ \\
+\midrule
+Deterministic rule & \underline{0.60} & 0.14 & 0.22 [0.13, 0.37] \\
+Splink, unsupervised & 0.51 & \textbf{0.60} & \underline{0.55} [0.40, 0.72] \\
+Splink + recalibration & 0.53 & 0.34 & 0.42 [0.27, 0.66] \\
+\textbf{Ours} (scorer + text) & \textbf{0.78} & \underline{0.46} & \textbf{0.58} [0.40, 0.80] \\
+\midrule
+Gain vs best baseline & +30\% & $-$22\% & +6\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Linkage.} Table~\ref{tab:linkage} compares the linkage methods. Our scorer has the highest precision (0.78) and F1 (0.58). Over five random cross-fitting seeds, its F1 is $0.569 \pm 0.018$, precision $0.754 \pm 0.019$, recall $0.457 \pm 0.021$ and AUC $0.884 \pm 0.018$ (mean $\pm$ s.d.). The F1 gain over unsupervised Splink is not significant, since the intervals overlap. The clearest gain is in precision (0.78 against 0.51), which is what matters the most for MSE, because a false link would create artificial overlap between lists and shrink $\Nhat$. Splink keeps higher recall because it links many pairs of different operations by the same actor; the deterministic rule is precise but finds few matches. F1 stays below the 0.90 target, so linkage is imputed. Part of this ceiling comes from ambiguity about where one campaign ends and the next begins, and the human labeller and the LLM annotator agreed only at $\kappa = 0.61$. The disagreements were one-sided: in 18 of 21, the human judged two records to describe the same operation and the annotator split them, and this was because the operations were ``siblings'' of one larger named campaign. For this reason, the annotator's pair labels were used only as additional training data.
+
+\begin{table}[t]
+\caption{Coding reliability against blind reference labels (Cohen's $\kappa$, bootstrap 95\% interval). Best per task in bold.}
+\label{tab:coding}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrc}
+\toprule
+Task ($n$) & Method & $\kappa$ $\uparrow$ & 95\% interval \\
+\midrule
+CSIS attribution (44) & Rules + manual & \textbf{0.86} & [0.69, 1.00] \\
+News originality (120) & Word-frequency classifier & 0.30 & [0.09, 0.50] \\
+ & \textbf{Sourcing cues (ours)} & \textbf{0.58} & [0.39, 0.74] \\
+Other sources (50) & Domain rule & \multicolumn{2}{c}{48/50 original} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Coding.} For CSIS state attribution (Table~\ref{tab:coding}), the rules reach $\kappa = 0.86$ $[0.69, 1.00]$ (accuracy 0.93 on the 44 entries that could be scored), with the perpetrator state correct in 24 of 24 attributed entries, which meets the target. News originality is harder. The sourcing-cue model reaches a cross-fitted $\kappa = 0.58$ $[0.39, 0.74]$ (AUC 0.84), against 0.30 for the word-frequency classifier, while the keyword rules decide only clear cases (13 of 13 rule-labelled derivative articles were correct, but only 1 of 3 rule-labelled original ones). Because the target is not met, coding is imputed. Non-media sources were original in 48 of 50 checks.
+
+\begin{table}[t]
+\caption{Estimators on 600 simulated tables with known $N$ (6 groups $\times$ 2 generators $\times$ 50), averaged over the 12 group $\times$ generator settings. Last column: settings meeting the 85\% coverage target, out of 12.}
+\label{tab:sim}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccc}
+\toprule
+Estimator & Coverage $\uparrow$ & $|$Bias$|$ $\downarrow$ & RMSE $\downarrow$ & $\ge$85\% \\
+\midrule
+Independence model & 64\% & \underline{23.4\%} & 34.6\% & 7 \\
+LCMCR & 76\% & 25.9\% & \underline{31.6\%} & 8 \\
+dga & \textbf{82\%} & \textbf{23.0\%} & 33.2\% & \textbf{9} \\
+\textbf{Mixture (ours)} & \textbf{82\%} & 24.1\% & \textbf{31.1\%} & \textbf{9} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Estimators.} Table~\ref{tab:sim} shows that dga and the mixture cover the true total in 82\% of tables, against 64\% for the independence model, and that the mixture has the lowest error (RMSE 31\%). The target is met in 4 of the 6 groups. It fails in the two government-victim Big Four groups: in the high-income group the mixture covers 72\% and 38\% of tables under the two generators, and in the non-high-income group 94\% and 0\% (Table~\ref{tab:simgroup}). In both, every estimator \emph{underestimates} the total when capture probabilities are strongly heterogeneous. Estimation failed on 7 of the 600 simulated tables, and these count as misses for every estimator.
+
+\begin{table}[t]
+\caption{Coverage (\%) of 95\% intervals by group and simulation generator (log-linear / latent-class), 50 tables each. The target is 85\% under both generators.}
+\label{tab:simgroup}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccc}
+\toprule
+Group & Mixture & dga & Indep. \\
+\midrule
+Gov., high, Big Four & 72 / 38 & 68 / 40 & 2 / 0 \\
+Gov., not high, Big Four & 94 / 0 & 94 / 0 & 88 / 0 \\
+Private, high, Big Four & 100 / 100 & 100 / 100 & 96 / 96 \\
+Crit. infra., high, Big Four & 96 / 98 & 98 / 98 & 92 / 92 \\
+Civil soc., high, Big Four & 90 / 100 & 94 / 100 & 60 / 94 \\
+Civil soc., high, other & 96 / 100 & 94 / 100 & 94 / 52 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\caption{Estimable groups, pooled over 20 imputation versions: observed operations $n_k$ (median), estimated total $\Nhat_k$ (median, 95\% interval) and coverage $n_k/\Nhat_k$.}
+\label{tab:coverage}
+\small
+\begin{tabular}{lrrc}
+\toprule
+Group & $n_k$ & $\Nhat_k$ & Coverage \\
+\midrule
+Gov., high inc., Big Four & 134 & 192 [153, 291] & 0.70 \\
+Private, high inc., Big Four & 113 & 163 [130, 231] & 0.70 \\
+Gov., not high, Big Four & 48 & 65 [43, 130] & 0.74 \\
+Civil soc., high inc., Big Four & 32.5 & 40 [27, 89] & 0.78 \\
+Crit. infra., high inc., Big Four & 29 & 35 [24, 57] & 0.83 \\
+Civil soc., high inc., other & 23 & 30 [20, 84] & 0.75 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Finding.} Six of the 16 groups are estimable, covering 438 of the 591 captured operations that could be assigned to a group (74\%). With vendors, governments and labs only, none of the groups were estimable; adding the media made 2 groups estimable and the channel-drop rule 4 more (Table~\ref{tab:estimability}). Table~\ref{tab:coverage} reports coverage of 0.70--0.83: in these groups, about 3 in 10 operations went unreported (pooled coverage 0.72). Kish's effective sample size is 378 of 379, so no group dominates the weights.
+
+The observed Big Four share in the estimable groups is 0.940, and the corrected share is 0.944 [0.858, 0.965]. The change is $\Delta = +0.004$, with 95\% interval $[-0.078, +0.022]$ and 90\% interval $[-0.051, +0.020]$. By the pre-specified rule the result is \emph{inconclusive}, because the 90\% interval misses the robust-null band ($\pm 0.05$) by 0.001; there is, however, no evidence that the data overstate the Big Four. Also, this was supported by the simpler estimators. On a single linkage version, the observed share in the estimation tables is 0.954, and the corrected share is 0.967 with Chapman's estimator, 0.968 with the independence model and 0.970 with the mixture. Table~\ref{tab:bounds} adds the 10 non-estimable groups as bounds: at face value the corrected share is 0.815, and with the largest correction factor of each bloc 0.784, against 0.773 observed. Neither bound moves the share down, and removing the largest group from the estimable set gives a corrected share of 0.91.
+
+\begin{table}[t]
+\caption{Big Four share observed and corrected, in the estimable groups and with non-estimable groups added as bounds (pooled draws; median and 95\% interval).}
+\label{tab:bounds}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccc}
+\toprule
+Groups & Observed & Corrected & $\Delta$ \\
+\midrule
+6 estimable & 0.940 & 0.944 [0.858, 0.965] & $+0.004$ [$-0.078$, $+0.022$] \\
+All 16, face value & 0.773 & 0.815 [0.753, 0.855] & $+0.040$ [$-0.021$, $+0.077$] \\
+All 16, scaled & 0.773 & 0.784 [0.728, 0.828] & $+0.009$ [$-0.046$, $+0.050$] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table*}[t]
+\caption{Estimability of the 16 groups at the default linkage threshold: observed operations, lists kept and dropped by the channel-drop rule, operations seen only by dropped lists (lost), and status. Groups fail when fewer than 20 operations or fewer than three overlapping lists remain.}
+\label{tab:estimability}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrllrl|lrllrl}
+\toprule
+Group & $n_k$ & Kept & Dropped & Lost & Status & Group & $n_k$ & Kept & Dropped & Lost & Status \\
+\midrule
+Gov., high, Big Four & 158 & V,G,M & C & 2 & estimable & Gov., high, other & 15 & V,G & C,M & 5 & $n<20$ \\
+Gov., not high, Big Four & 51 & V,G,M & -- & 0 & estimable & Gov., not high, other & 34 & V,M & G,C & 1 & 2 lists \\
+Private, high, Big Four & 132 & V,G,M & C & 0 & estimable & Private, high, other & 6 & V,C & G & 1 & $n<20$ \\
+Private, not high, Big Four & 14 & V,G,M & -- & 0 & $n<20$ & Private, not high, other & 7 & V,G & M & 5 & $n<20$ \\
+Crit. infra., high, Big Four & 33 & V,G,M & -- & 0 & estimable & Crit. infra., high, other & 4 & M & V & 2 & $n<20$ \\
+Crit. infra., not high, Big Four & 10 & V,G,M & -- & 0 & $n<20$ & Crit. infra., not high, other & 5 & V,M & -- & 0 & $n<20$ \\
+Civil soc., high, Big Four & 42 & V,G,M & C & 3 & estimable & Civil soc., high, other & 22 & V,C,M & G & 2 & estimable \\
+Civil soc., not high, Big Four & 28 & V,C & M & 2 & 2 lists & Civil soc., not high, other & 30 & C,M & V & 3 & 2 lists \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Table~\ref{tab:estimability} lists every group. The non-estimable groups are mostly non-Big-Four groups: the lists that document them either share no operations or leave fewer than 20 operations. Two secondary hypotheses from our plan can be reported briefly. The hypothesis that civil-society and non-high-income groups are covered less completely cannot be tested as specified, because no civil-society, non-high-income group is estimable; among the estimable groups, $P(\text{civil-society coverage} < \text{other}) = 0.41$ and $P(\text{non-high} < \text{high}) = 0.39$. For overt (disruptive) operations, the share falls from 0.152 observed to 0.095 corrected, $\Delta = -0.057$ $[-0.090, 0.000]$; since the 95\% interval touches 0, this result is also inconclusive, although the estimate suggests that disruptive operations are over-represented in the reported data.
+
+\subsection{RQ2: ablation}
+
+Removing each component in turn (Figure~\ref{fig:framework}) changes the result:
+\begin{itemize}
+\item \emph{w/o media list} (C1): no group is estimable (0 of 16), so there is no estimate at all.
+\item \emph{w/o archived source text} (C2): linkage F1 falls from 0.58 to 0.51 and precision from 0.78 to 0.57. Ranking quality is unchanged (band-weighted AUC 0.894 without text, 0.890 with), so the text helps at the decision threshold rather than in ordering pairs.
+\item \emph{w/o imputation} (C3): the 95\% interval of $\Delta$ narrows from 0.10 to 0.03 wide, about three times narrower, and the result would be declared a robust null. The narrower interval reflects false confidence: carrying linkage and coding uncertainty is what keeps the verdict cautious.
+\end{itemize}
+
+\subsection{RQ3: sensitivity}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/sensitivity.pdf}
+\caption{Change in the Big Four share under one-at-a-time analysis choices (dot: median; line: 95\% interval). Orange: primary analysis with 20 imputation versions. Shaded: changes too small to matter ($\pm 0.05$). No choice moves the estimate below zero.}
+\Description{Dot-and-interval plot; all medians between +0.004 and +0.029; only the primary interval extends past -0.05.}
+\label{fig:sens}
+\end{figure}
+
+\begin{table}[t]
+\caption{Sensitivity to the linkage threshold $\tau$: cross-fitted linkage quality on the human pairs (band-weighted), number of operations, and the change in Big Four share on a single linkage version (median, 95\% interval).}
+\label{tab:tau}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lccccc}
+\toprule
+$\tau$ & Prec. & Recall & F1 & Operations & $\Delta$ \\
+\midrule
+0.3 (loose) & 0.43 & 0.50 & 0.46 & 1,027 & $+0.018$ [$-0.014$, $+0.034$] \\
+0.5 (default) & 0.78 & 0.46 & 0.58 & 1,235 & $+0.022$ [$-0.001$, $+0.032$] \\
+0.8 (strict) & 0.81 & 0.25 & 0.38 & 1,448 & $+0.023$ [$-0.002$, $+0.035$] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:tau} varies the key hyperparameter, the linkage threshold $\tau$. Lower thresholds merge more records (1,027 operations at 0.3 against 1,448 at 0.8) and trade precision for recall; 0.5 gives the best F1 and is therefore the default. The estimate of $\Delta$ barely moves across thresholds. Figure~\ref{fig:sens} varies one analysis choice at a time: strict and loose linkage, each estimator alone, a flat prior on $N$, a dga prior with $\delta = 1$, excluding 25 records with contested attribution, and imputing originality for news articles without text. Every single-version run has a median between $+0.011$ and $+0.029$ and meets the robust-null rule; only the primary analysis, which carries linkage and coding uncertainty, is wide enough to be inconclusive.
+
+\subsection{RQ4: efficiency}
+
+\begin{table}[t]
+\caption{Wall-clock time on the hardware described in the setup (single runs).}
+\label{tab:eff}
+\small
+\begin{tabular}{lr}
+\toprule
+Step & Time \\
+\midrule
+Archive lookup + download (network-bound) & 32.5 min \\
+Splink train + predict (baseline; 2.7 GB peak) & 5.9 s \\
+Ours: candidates + features (96,046 pairs) & 3.0 s \\
+Ours: one 5-fold cross-fit & 0.17 s \\
+Ours: full evaluation (100 cross-fits) & 37.6 s \\
+Clustering; 20 linkage imputations & 0.7 s; 1.2 s \\
+MSE: 20 versions $\times$ 6 groups & 82 s \\
+Simulation, 600 tables & 6.5 min \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:eff} reports run times. Apart from the network-bound archive access, the whole pipeline runs in minutes on a laptop-class machine, and the scorer's peak memory (0.8 GB) is below that of Splink (2.7 GB). The total compute for the project was about 1.2 hours, and every tool used is free.
+
+\subsection{RQ5: case study and failure case}
+
+\textbf{One operation, end to end.} The December 2016 power outage in Kiev appears in four datasets as five records: CFR (``A compromise causes a power outage in Kiev, Ukraine''), CSIS (a one-line entry), DCID (``Kiev Power outage\_A'' and ``\_B'', one operation split by dyad) and EuRepoC (``Ukraine Power Grid 2''). Linkage merges them into one operation with 30 cited sources; it is captured by vendors, governments and media but not by labs ($\mathbf x = (1,1,0,1)$). The case also shows a limitation: the datasets disagree on the victim type, and majority coding places an attack on a power grid in the private-sector group rather than with critical infrastructure.
+
+\textbf{Failure case.} With connected components at $\tau = 0.5$, chains of pairwise links merge 20 records (12 attributed to Sandworm and 8 to unnamed Russian actors) into a single group spanning several years. Average linkage splits this chain, and its largest group has 7 records. Umbrella records, i.e., a group profile or a multi-year campaign summary, remain the main source of linkage error.
+
+\section{Discussion}
+
+\textbf{Why the share does not fall.} The Big Four share would fall if Big Four operations were seen more completely than those of other states. Among the groups we can measure, coverage is similar (0.70--0.83), so correction scales the Big Four groups by similar factors and leaves the share nearly unchanged. It is the same issue but with a larger record count. The groups that would decide the question, those dominated by other states and by civil-society victims in non-high-income countries, are the ones the reporting system documents in fragments: their lists share too few operations for any estimator to bound $N_k$. This would make sense because if we identify that certain factors influence who gets reported on, they are going to be the minority without any influential factors or resources put towards reporting. The bias we can demonstrate is therefore not in the counts of the measurable groups but in which groups the reporting system leaves measurable. Better collection systems would need to be in place.
+
+\textbf{Implications for users of incident data.} The primary implication is that conclusions drawn from any single dataset rest largely on one kind of reporter, since 83\% of captured operations are seen by only one. Second, even the best-covered groups are undercounted by about 30\%, so counts should not be read as totals. Third, absence from the data is not evidence of absence for non-Big-Four states: for most of their groups, the data simply cannot say how much is missing.
+
+\textbf{Threats to validity.} MSE assumes a closed population (our temporal scope is 2010--2020) and that the highest-order interaction among lists is zero. Operations attributed to unnamed states are excluded, so the population is ``operations publicly attributed to a named state''. The simulation shows underestimation in two Big Four groups under strong heterogeneity; if the real data behave like that, the Big Four totals are underestimated, which would not lower the share, although the simulation cannot actually show that the true share is higher.
+
+\textbf{A lesson from the process.} The overlap structure may have been premature to decide upon before looking at the data and seeing how many of these channels would overlap. A better fitting framework could have been used, especially when sparse overlap is an issue that MSE would struggle with. Additionally, it could have been derived that if bias were in the datasets in the first place, it likely is due to the lack of reporting and large fragmentation of information. Additionally, working in a larger group would have helped me get more quality results by relying on more human coded qualitative pairs, and could surface what this project did not. Overall, this was an intensive project for performing qualitative work, and a cheap project for quantitative.
+
+\section{Conclusion}
+
+We estimated how many state cyber operations went unreported by treating the different kinds of reporters as capture lists, and asked whether correcting for these operations changes which states appear responsible. The design combines supervised linkage with archived source text, originality coding of the media, a channel-drop rule for reporters that never overlap, and multiple imputation over linkage and coding with two Bayesian MSE estimators. Reporters overlap very little (83\% of captured operations are seen by one kind of reporter; vendors and labs share 7 of 414). In the six measurable groups, about 3 in 10 operations went unreported, yet the corrected Big Four share is unchanged (0.940 to 0.944, $\Delta = +0.004$), and was not lowered by the estimator or analysis choices.
+
+\textbf{Limitations.} There are several limitations to our work. First, only 6 of 16 groups are estimable, and the non-Big-Four operations lie mostly in groups too fragmented to estimate, so their missing share remains unknown. Second, the coding reference labels, other than the human pair labels, were produced by an LLM annotator that was checked against human labels ($\kappa = 0.61$) rather than by a second human coder. Third, only 41\% of original sources carry a publication date, so we could not test estimates made at a past cutoff against operations revealed later, and 44\% of the looked-up sources could not be recovered from the archive.
+
+\textbf{Future work.} Three directions follow directly. (1) Find sources for the 313 operations listed only by CSIS. (2) Label about 100 more record pairs in the low-score band, the main source of linkage uncertainty, and have a second human code the originality sample. (3) Recover publication dates and test estimates made at a past cutoff against operations revealed later.
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{refs}
+
+\end{document}
