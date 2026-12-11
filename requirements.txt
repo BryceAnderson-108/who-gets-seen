@@ -1,0 +1,12 @@
+pandas==3.0.5
+numpy
+scipy
+scikit-learn==1.9.1
+pyarrow
+networkx
+matplotlib
+openpyxl
+pycountry
+requests
+surt
+trafilatura
