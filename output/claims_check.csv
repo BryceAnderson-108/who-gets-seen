@@ -1,0 +1,93 @@
+where,claim,printed,recomputed,ok
+slide 2 / Table 2,records from EUR,479,479,True
+slide 2 / Table 2,records from CSIS,410,410,True
+slide 2 / Table 2,records from CFR,340,340,True
+slide 2 / Table 2,records from DCID,335,335,True
+slide 2 / Table 2,records from CIV,44,44,True
+slide 2 / Table 2,records in total,"1,608","1,608",True
+report Sec. 4,records attributed to the Big Four,"1,264","1,264",True
+slide 1 / Table 2,operations at default linkage (tau 0.5),"1,235","1,235",True
+slide 1,share of operations attributed to the Big Four,78%,78%,True
+report Sec. 4,share of operations attributed to the Big Four (1 decimal),77.9%,77.9%,True
+slide 2,actor aliases (MITRE ATT&CK + MISP + hand),"2,586","2,586",True
+slide 2 / Table 5,"cited source URLs, each coded to a channel","2,748","2,748",True
+Table 5,media URLs,"1,858","1,858",True
+report Sec. 5.2,sources looked up in Common Crawl (all except non-evidence links),"2,567","2,567",True
+slide 2 / Table 5,sources with usable archived text (>300 characters),"1,436","1,436",True
+slide 2,share of looked-up sources with usable text,56%,56%,True
+slide 8,share of looked-up sources without usable text,44%,44%,True
+slide 2 / Table 5,news articles with usable text,"1,016","1,016",True
+slide 2 / Def. 4,strata (victim type x income x bloc),16,16,True
+slide 3,operations with at least one original capture,685,685,True
+slide 3,captured operations seen by one channel,83%,83%,True
+slide 3,operations seen by 2+ channels without media,54,54,True
+slide 3,operations seen by 2+ channels with media,117,117,True
+slide 3,vendor-documented operations,414,414,True
+slide 3,vendor-documented operations also documented by labs,7,7,True
+slide 3,government-documented operations also documented by labs,1,1,True
+Table 4,pooled vendor-lab log odds ratio,-2.70,-2.70,True
+report Sec. 4,operations with no original capture,550,550,True
+report Sec. 4,operations that could be grouped into a stratum,591,591,True
+slide 5,human-labelled pairs used for evaluation,118,118,True
+slide 6 / Table 6,deterministic rule: precision,0.60,0.60,True
+slide 6 / Table 6,deterministic rule: recall,0.14,0.14,True
+slide 6 / Table 6,deterministic rule: F1,0.22,0.22,True
+slide 6 / Table 6,Splink unsupervised: precision,0.51,0.51,True
+slide 6 / Table 6,Splink unsupervised: recall,0.60,0.60,True
+slide 6 / Table 6,Splink unsupervised: F1,0.55,0.55,True
+slide 6 / Table 6,Splink + recalibration: precision,0.53,0.53,True
+slide 6 / Table 6,Splink + recalibration: recall,0.34,0.34,True
+slide 6 / Table 6,Splink + recalibration: F1,0.42,0.42,True
+slide 6 / Table 6,ours: scorer + text: precision,0.78,0.78,True
+slide 6 / Table 6,ours: scorer + text: recall,0.46,0.46,True
+slide 6 / Table 6,ours: scorer + text: F1,0.58,0.58,True
+slide 6 / Table 6,ours without source text: precision,0.57,0.57,True
+slide 6 / Table 6,ours without source text: F1,0.51,0.51,True
+Table 6,ours: F1 95% interval,"[0.40, 0.80]","[0.40, 0.80]",True
+Table 6,Splink unsupervised: F1 95% interval,"[0.40, 0.72]","[0.40, 0.72]",True
+report Sec. 6.2,"F1 over 5 seeds (mean, s.d.)",0.569 +- 0.018,0.569 +- 0.018,True
+report Sec. 6.2,"precision over 5 seeds (mean, s.d.)",0.754 +- 0.019,0.754 +- 0.019,True
+report Sec. 6.6,"largest group, connected components",20,20,True
+report Sec. 6.6,"largest group, average linkage",7,7,True
+Table 13,operations at tau 0.3,"1,027","1,027",True
+Table 13,operations at tau 0.5,"1,235","1,235",True
+Table 13,operations at tau 0.8,"1,448","1,448",True
+slide 5 / Table 7,CSIS attribution kappa,0.86,0.86,True
+slide 5 / Table 7,"news originality kappa, sourcing-cue model",0.58,0.58,True
+slide 5 / Table 7,"news originality kappa, word-frequency classifier",0.30,0.30,True
+report Sec. 4,news articles in the gold sample,120,120,True
+report Sec. 4,gold news articles with original evidence,27,27,True
+slide 5,simulated tables (strata x generators x replicates),600,600,True
+slide 6 / Table 8,floor: coverage,64%,64%,True
+slide 6 / Table 8,floor: mean |bias|,23%,23%,True
+slide 6 / Table 8,floor: RMSE,35%,35%,True
+slide 6 / Table 8,lcmcr: coverage,76%,76%,True
+slide 6 / Table 8,lcmcr: mean |bias|,26%,26%,True
+slide 6 / Table 8,lcmcr: RMSE,32%,32%,True
+slide 6 / Table 8,dga: coverage,82%,82%,True
+slide 6 / Table 8,dga: mean |bias|,23%,23%,True
+slide 6 / Table 8,dga: RMSE,33%,33%,True
+slide 6 / Table 8,mixture: coverage,82%,82%,True
+slide 6 / Table 8,mixture: mean |bias|,24%,24%,True
+slide 6 / Table 8,mixture: RMSE,31%,31%,True
+slide 5,strata where mixture coverage >= 85% under both generators,4,4,True
+report Sec. 6.2,simulated tables on which estimation failed,7,7,True
+slide 6 / Table 11,"observed Big Four share, estimable strata",0.940,0.940,True
+slide 6 / Table 11,corrected Big Four share (median),0.944,0.944,True
+slide 5,"change in share, median",+0.004,+0.004,True
+slides 5-6 / Table 11,"change in share, 95% interval","[-0.078, +0.022]","[-0.078, +0.022]",True
+slides 5-6,"change in share, 90% interval","[-0.051, +0.020]","[-0.051, +0.020]",True
+report Sec. 6.2,pre-specified decision,inconclusive,inconclusive,True
+Table 11,"observed share, all 16 strata",0.773,0.773,True
+Table 11,"corrected share, all strata at face value",0.815,0.815,True
+Table 11,"corrected share, all strata scaled",0.784,0.784,True
+slide 8 / Table 10,estimable strata,6,6,True
+report Sec. 6.2,captured operations in estimable strata,438,438,True
+report Sec. 6.2,"pooled coverage, estimable strata",0.72,0.72,True
+slide 6,single run: observed share,0.954,0.954,True
+slide 6,single run: Chapman,0.967,0.967,True
+slide 6,single run: independence floor,0.968,0.968,True
+slide 7,estimable strata without the media channel,0,0,True
+slide 7,"95% interval width, primary (20 versions)",0.10,0.10,True
+slide 7,"95% interval width, single linkage (no imputation)",0.03,0.03,True
+slide 7,sensitivity runs whose median change is below zero,0,0,True

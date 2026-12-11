@@ -1,0 +1,105 @@
+{
+ "linkage_seeds": [
+  {
+   "seed": 11,
+   "precision": 0.7569,
+   "recall": 0.4816,
+   "f1": 0.5886,
+   "auc": 0.9033
+  },
+  {
+   "seed": 22,
+   "precision": 0.7684,
+   "recall": 0.4572,
+   "f1": 0.5733,
+   "auc": 0.8635
+  },
+  {
+   "seed": 33,
+   "precision": 0.7305,
+   "recall": 0.4648,
+   "f1": 0.5681,
+   "auc": 0.8743
+  },
+  {
+   "seed": 44,
+   "precision": 0.776,
+   "recall": 0.4572,
+   "f1": 0.5754,
+   "auc": 0.9026
+  },
+  {
+   "seed": 55,
+   "precision": 0.7401,
+   "recall": 0.4236,
+   "f1": 0.5388,
+   "auc": 0.8769
+  }
+ ],
+ "linkage_seed_summary": {
+  "precision": [
+   0.754,
+   0.019
+  ],
+  "recall": [
+   0.457,
+   0.021
+  ],
+  "f1": [
+   0.569,
+   0.018
+  ],
+  "auc": [
+   0.884,
+   0.018
+  ]
+ },
+ "scorer_seconds_per_crossfit": 0.04,
+ "connected_components_largest": 20,
+ "connected_components_largest_actors": {
+  "Sandworm Team": 12,
+  "UNKNOWN_RUS": 8
+ },
+ "average_linkage_largest": 7,
+ "case": {
+  "op_id": "OP00001",
+  "frames": "CFR;CSIS;DCID;EUR",
+  "n_records": 5,
+  "n_sources": 30,
+  "perp": "RUS",
+  "stratum": "PRIV_NH_BIG4",
+  "capture": {
+   "V": 1,
+   "G": 1,
+   "C": 0,
+   "M": 1
+  },
+  "records": [
+   {
+    "id": "CFR_a-compromise-causes-a-power-outage-in-kiev-ukraine",
+    "name": "A compromise causes a power outage in Kiev, Ukraine",
+    "start": "2016-12-01"
+   },
+   {
+    "id": "CSIS_0816",
+    "name": "",
+    "start": "2016-12-01"
+   },
+   {
+    "id": "DCID_219",
+    "name": "Kiev Power outage_A",
+    "start": "2016-12-17"
+   },
+   {
+    "id": "DCID_220",
+    "name": "Kiev Power outage_B",
+    "start": "2016-12-17"
+   },
+   {
+    "id": "EUR_947",
+    "name": "Ukraine Power Grid 2",
+    "start": "2016-12-17"
+   }
+  ]
+ }
+}

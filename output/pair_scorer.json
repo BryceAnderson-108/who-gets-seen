@@ -1,0 +1,57 @@
+{
+ "best_tau": 0.5,
+ "best": {
+  "train": "human+llm",
+  "tau": 0.5,
+  "precision": 0.7788646516725253,
+  "recall": 0.4647735911356149,
+  "f1": 0.5821559818698427,
+  "f1_lo": 0.3962099198315415,
+  "f1_hi": 0.8122220720163816,
+  "p_lo": 0.6525123345589109,
+  "p_hi": 0.8927252325189395,
+  "r_lo": 0.2740486052613213,
+  "r_hi": 0.8281305125615545
+ },
+ "within_cross_at_best": {
+  "cross": {
+   "precision": 0.8213634563326712,
+   "recall": 0.5979497151190638,
+   "f1": 0.692072834385067
+  },
+  "within": {
+   "precision": 0.6981053443471338,
+   "recall": 0.3102716151772756,
+   "f1": 0.42960575548380553
+  }
+ },
+ "coefficients_std": {
+  "same_frame": -0.5,
+  "actor_known": 0.0,
+  "actor_same": 0.809,
+  "perp_same": 0.604,
+  "url_shared": 0.328,
+  "dom_jac": -0.086,
+  "vic_jac": 0.41,
+  "name_jac": 0.207,
+  "desc_jac": 0.111,
+  "cos": 0.549,
+  "date_gap_yr": -0.248,
+  "date_overlap": 0.528,
+  "profile_any": -0.219,
+  "profile_x_actor": 0.0,
+  "frame_x_name": 0.093,
+  "frame_x_actor": -0.754,
+  "etext_cos": 1.23,
+  "etext_both": -0.339,
+  "etext_cos_both": -0.144
+ },
+ "n_candidates": 96046,
+ "n_p_ge_best": 627,
+ "platt": {
+  "a": 0.8939561308892944,
+  "b": -0.3910209032041571
+ },
+ "expected_matches_raw": 4970.235350781243,
+ "expected_matches_cal": 4444.984970970708
+}
